@@ -1,0 +1,2406 @@
+data,região,mercado,custo,impressoes,cliques,conversoes,canal
+2026-04-01,alagoas,nacional,0.01,14,0,0,google
+2026-04-01,amazonas,nacional,0,16,0,0,google
+2026-04-01,bahia,nacional,0.96,83,3,0,google
+2026-04-01,ceara,nacional,0.01,49,0,0,google
+2026-04-01,distrito federal,nacional,1.29,23,2,0,google
+2026-04-01,espirito santo,nacional,3.48,64,6,1,google
+2026-04-01,goias,nacional,0.59,65,4,0,google
+2026-04-01,maranhao,internacional,1.29,28,3,0,google
+2026-04-01,minas gerais,nacional,41.3,430,50,7,google
+2026-04-01,mato grosso do sul,nacional,1.6,41,3,0,google
+2026-04-01,mato grosso,nacional,0.8,53,7,0,google
+2026-04-01,para,nacional,0.49,64,4,0,google
+2026-04-01,paraiba,nacional,0.41,33,1,0,google
+2026-04-01,pernambuco,nacional,18.72,155,16,0,google
+2026-04-01,piaui,nacional,0.22,14,1,0,google
+2026-04-01,parana,nacional,138.86,629,89,7,google
+2026-04-01,rio de janeiro,nacional,0.06,110,0,0,google
+2026-04-01,rio grande do norte,nacional,0.32,22,2,0,google
+2026-04-01,rio grande do sul,nacional,1.22,120,9,0,google
+2026-04-01,santa catarina,nacional,0.66,95,3,1,google
+2026-04-01,sao paulo,nacional,89.76,946,98,3,google
+2026-04-01,amapa,nacional,0,5,0,0,google
+2026-04-01,rondonia,nacional,0.48,36,3,0,google
+2026-04-01,roraima,nacional,0.37,15,1,0,google
+2026-04-01,sergipe,nacional,1.1,9,2,0,google
+2026-04-01,tocantins,nacional,0.01,15,0,0,google
+2026-04-01,acre,nacional,0,5,0,0,google
+2026-04-01,canindeyu department,internacional,0,2,0,0,google
+2026-04-02,alagoas,nacional,0.07,21,1,0,google
+2026-04-02,amazonas,nacional,0.05,14,1,0,google
+2026-04-02,bahia,nacional,0.79,79,4,0,google
+2026-04-02,ceara,nacional,0.42,46,3,0,google
+2026-04-02,distrito federal,nacional,0.65,32,5,0,google
+2026-04-02,espirito santo,nacional,4.72,75,7,1,google
+2026-04-02,goias,nacional,0.77,91,5,0,google
+2026-04-02,maranhao,internacional,0.02,23,0,0,google
+2026-04-02,minas gerais,nacional,57.81,474,52,2,google
+2026-04-02,mato grosso do sul,nacional,2.37,68,5,0,google
+2026-04-02,mato grosso,nacional,0.2,46,4,0,google
+2026-04-02,para,nacional,0.7,70,3,1,google
+2026-04-02,paraiba,nacional,0.2,16,2,0,google
+2026-04-02,pernambuco,nacional,12.3,119,9,2,google
+2026-04-02,piaui,nacional,0.01,13,0,0,google
+2026-04-02,parana,nacional,90.27,827,86,3,google
+2026-04-02,rio de janeiro,nacional,1.05,120,4,0,google
+2026-04-02,rio grande do norte,nacional,0.09,26,1,0,google
+2026-04-02,rio grande do sul,nacional,0.98,175,9,0,google
+2026-04-02,santa catarina,nacional,3.12,100,11,0,google
+2026-04-02,sao paulo,nacional,146.26,1202,119,6,google
+2026-04-02,aichi,internacional,0,1,0,0,google
+2026-04-02,amapa,nacional,0,4,0,0,google
+2026-04-02,rondonia,nacional,0.71,21,2,0,google
+2026-04-02,roraima,nacional,0,6,0,0,google
+2026-04-02,sergipe,nacional,0.45,11,1,0,google
+2026-04-02,tocantins,nacional,0.1,18,1,0,google
+2026-04-02,acre,nacional,0.25,7,1,0,google
+2026-04-02,lazio,internacional,0.39,1,1,0,google
+2026-04-02,muharraq governorate,internacional,0,2,0,0,google
+2026-04-02,tbilisi,internacional,0,1,0,0,google
+2026-04-02,cordillera department,internacional,1.68,2,1,0,google
+2026-04-02,amambay department,internacional,0,1,0,0,google
+2026-04-02,comuna 2,internacional,0,2,0,0,google
+2026-04-03,alagoas,nacional,0.09,13,1,0,google
+2026-04-03,amazonas,nacional,0.07,38,1,0,google
+2026-04-03,bahia,nacional,1.02,105,4,0,google
+2026-04-03,ceara,nacional,0.68,50,3,1,google
+2026-04-03,distrito federal,nacional,0.77,31,6,0,google
+2026-04-03,espirito santo,nacional,0.58,69,3,0,google
+2026-04-03,goias,nacional,0.29,79,4,0,google
+2026-04-03,maranhao,internacional,0.02,25,0,0,google
+2026-04-03,minas gerais,nacional,58.27,549,60,4,google
+2026-04-03,mato grosso do sul,nacional,2.77,50,4,0,google
+2026-04-03,mato grosso,nacional,0.11,61,1,0,google
+2026-04-03,para,nacional,0.95,66,4,1,google
+2026-04-03,paraiba,nacional,0.02,22,0,0,google
+2026-04-03,pernambuco,nacional,20.51,143,16,0,google
+2026-04-03,piaui,nacional,1.17,13,3,1,google
+2026-04-03,parana,nacional,113.11,671,79,7,google
+2026-04-03,rio de janeiro,nacional,1.87,134,12,0,google
+2026-04-03,rio grande do norte,nacional,0.03,17,0,0,google
+2026-04-03,rio grande do sul,nacional,1.6,171,16,1,google
+2026-04-03,santa catarina,nacional,1.09,111,11,0,google
+2026-04-03,sao paulo,nacional,147.59,1177,144,8,google
+2026-04-03,england,internacional,5.74,1,1,0,google
+2026-04-03,amapa,nacional,0.01,7,0,0,google
+2026-04-03,rondonia,nacional,0.01,20,0,0,google
+2026-04-03,roraima,nacional,0.05,10,1,0,google
+2026-04-03,sergipe,nacional,0.02,11,0,0,google
+2026-04-03,tocantins,nacional,0.61,20,2,0,google
+2026-04-03,acre,nacional,0,6,0,0,google
+2026-04-03,retalhuleu department,internacional,0.7,2,1,0,google
+2026-04-04,alagoas,nacional,1.31,19,3,0,google
+2026-04-04,amazonas,nacional,0.08,32,1,1,google
+2026-04-04,bahia,nacional,1.27,82,6,0,google
+2026-04-04,ceara,nacional,0.14,45,2,0,google
+2026-04-04,distrito federal,nacional,0.02,16,0,0,google
+2026-04-04,espirito santo,nacional,1.31,87,4,0,google
+2026-04-04,goias,nacional,1,74,2,0,google
+2026-04-04,maranhao,internacional,1.36,31,4,0,google
+2026-04-04,minas gerais,nacional,72.15,569,76,5,google
+2026-04-04,mato grosso do sul,nacional,2.55,49,4,0,google
+2026-04-04,mato grosso,nacional,0.74,52,3,0,google
+2026-04-04,para,nacional,0.01,47,0,0,google
+2026-04-04,paraiba,nacional,0.81,20,4,0,google
+2026-04-04,pernambuco,nacional,18.5,136,15,5,google
+2026-04-04,piaui,nacional,0,7,0,0,google
+2026-04-04,parana,nacional,187.78,695,97,10,google
+2026-04-04,rio de janeiro,nacional,0.28,84,2,0,google
+2026-04-04,rio grande do norte,nacional,0.16,19,1,0,google
+2026-04-04,rio grande do sul,nacional,0.83,165,5,0,google
+2026-04-04,santa catarina,nacional,2.85,113,7,1,google
+2026-04-04,sao paulo,nacional,141.99,1109,124,13,google
+2026-04-04,community of madrid,internacional,1.22,2,1,0,google
+2026-04-04,wales,internacional,0,3,0,0,google
+2026-04-04,lisbon,internacional,0,1,0,0,google
+2026-04-04,viana do castelo district,internacional,0,1,0,0,google
+2026-04-04,amapa,nacional,0,1,0,0,google
+2026-04-04,rondonia,nacional,1.35,24,6,0,google
+2026-04-04,roraima,nacional,0,6,0,0,google
+2026-04-04,sergipe,nacional,0.81,16,2,0,google
+2026-04-04,tocantins,nacional,0,12,0,0,google
+2026-04-04,acre,nacional,0,4,0,0,google
+2026-04-04,alto parana department,internacional,3.97,2,2,0,google
+2026-04-04,luanda province,internacional,0.28,5,1,0,google
+2026-04-04,horta of valencia,internacional,2.84,2,2,0,google
+2026-04-04,montevideo department,internacional,0.26,2,1,0,google
+2026-04-04,troms og finnmark fylke,internacional,1.84,2,1,0,google
+2026-04-05,alagoas,nacional,0.18,13,2,0,google
+2026-04-05,amazonas,nacional,0.15,20,1,0,google
+2026-04-05,bahia,nacional,2.74,96,12,0,google
+2026-04-05,ceara,nacional,1.51,57,4,0,google
+2026-04-05,distrito federal,nacional,2.2,26,3,0,google
+2026-04-05,espirito santo,nacional,0.91,77,4,0,google
+2026-04-05,goias,nacional,1.09,75,4,0,google
+2026-04-05,maranhao,internacional,0.05,26,0,0,google
+2026-04-05,minas gerais,nacional,59.18,603,61,3,google
+2026-04-05,mato grosso do sul,nacional,0.91,47,5,0,google
+2026-04-05,mato grosso,nacional,0.05,50,0,0,google
+2026-04-05,para,nacional,0.1,48,1,0,google
+2026-04-05,paraiba,nacional,0.27,22,1,0,google
+2026-04-05,pernambuco,nacional,16.04,184,18,4,google
+2026-04-05,piaui,nacional,0.01,21,0,0,google
+2026-04-05,parana,nacional,145.28,1068,106,13,google
+2026-04-05,rio de janeiro,nacional,1.51,95,6,0,google
+2026-04-05,rio grande do norte,nacional,0.01,20,0,0,google
+2026-04-05,rio grande do sul,nacional,1.12,146,6,1,google
+2026-04-05,santa catarina,nacional,4.53,154,13,0,google
+2026-04-05,sao paulo,nacional,151.01,1294,152,17,google
+2026-04-05,ile-de-france,internacional,0,2,0,0,google
+2026-04-05,shiga,internacional,1.43,1,1,0,google
+2026-04-05,mexico city,internacional,0,2,0,0,google
+2026-04-05,georgia,internacional,0,2,0,0,google
+2026-04-05,amapa,nacional,0,5,0,0,google
+2026-04-05,rondonia,nacional,0.01,13,0,0,google
+2026-04-05,roraima,nacional,0,5,0,0,google
+2026-04-05,sergipe,nacional,0.26,15,1,0,google
+2026-04-05,tocantins,nacional,0.9,33,2,0,google
+2026-04-05,acre,nacional,0.58,8,1,0,google
+2026-04-05,alto parana department,internacional,0,1,0,0,google
+2026-04-06,alagoas,nacional,0.39,16,1,0,google
+2026-04-06,amazonas,nacional,0.04,26,1,0,google
+2026-04-06,bahia,nacional,1.39,85,4,0,google
+2026-04-06,ceara,nacional,1.14,41,4,0,google
+2026-04-06,distrito federal,nacional,0.04,26,1,0,google
+2026-04-06,espirito santo,nacional,0.27,78,4,0,google
+2026-04-06,goias,nacional,0.09,46,1,0,google
+2026-04-06,maranhao,internacional,0.53,26,2,0,google
+2026-04-06,minas gerais,nacional,59.18,544,49,4,google
+2026-04-06,mato grosso do sul,nacional,1.95,51,4,0,google
+2026-04-06,mato grosso,nacional,0.03,43,0,0,google
+2026-04-06,para,nacional,0.19,36,1,0,google
+2026-04-06,paraiba,nacional,1.48,24,4,1,google
+2026-04-06,pernambuco,nacional,9.23,206,16,1,google
+2026-04-06,piaui,nacional,0,21,0,0,google
+2026-04-06,parana,nacional,136.1,933,89,8,google
+2026-04-06,rio de janeiro,nacional,0.58,87,9,0,google
+2026-04-06,rio grande do norte,nacional,0.07,29,1,0,google
+2026-04-06,rio grande do sul,nacional,0.95,140,7,1,google
+2026-04-06,santa catarina,nacional,1.48,132,7,0,google
+2026-04-06,sao paulo,nacional,124.8,1123,118,9,google
+2026-04-06,catalonia,internacional,0,1,0,0,google
+2026-04-06,england,internacional,0,2,0,0,google
+2026-04-06,massachusetts,internacional,0,1,0,0,google
+2026-04-06,amapa,nacional,0,2,0,0,google
+2026-04-06,rondonia,nacional,0.12,15,3,0,google
+2026-04-06,roraima,nacional,0,5,0,0,google
+2026-04-06,sergipe,nacional,0,9,0,0,google
+2026-04-06,tocantins,nacional,0.03,16,0,0,google
+2026-04-06,acre,nacional,0,2,0,0,google
+2026-04-06,alto parana department,internacional,0,1,0,0,google
+2026-04-06,encamp,internacional,0,2,0,0,google
+2026-04-06,arrondissement of palaiseau,internacional,0,3,0,0,google
+2026-04-06,iguazu department,internacional,0,1,0,0,google
+2026-04-07,french guiana,internacional,0.36,1,2,0,google
+2026-04-07,alagoas,nacional,2.4,36,7,1,google
+2026-04-07,amazonas,nacional,0.37,26,1,0,google
+2026-04-07,bahia,nacional,0.41,89,3,0,google
+2026-04-07,ceara,nacional,1.26,56,4,0,google
+2026-04-07,distrito federal,nacional,0.51,21,4,0,google
+2026-04-07,espirito santo,nacional,2.9,90,8,0,google
+2026-04-07,goias,nacional,0.64,69,3,0,google
+2026-04-07,maranhao,internacional,0.09,22,1,0,google
+2026-04-07,minas gerais,nacional,48.9,449,48,3,google
+2026-04-07,mato grosso do sul,nacional,0.76,59,3,0,google
+2026-04-07,mato grosso,nacional,0.53,53,7,0,google
+2026-04-07,para,nacional,0.54,49,5,0,google
+2026-04-07,paraiba,nacional,0.09,45,1,0,google
+2026-04-07,pernambuco,nacional,12,183,18,1,google
+2026-04-07,piaui,nacional,1.78,15,3,1,google
+2026-04-07,parana,nacional,101.58,618,75,4,google
+2026-04-07,rio de janeiro,nacional,0.53,85,4,0,google
+2026-04-07,rio grande do norte,nacional,0.66,35,2,0,google
+2026-04-07,rio grande do sul,nacional,0.6,153,7,1,google
+2026-04-07,santa catarina,nacional,2.21,147,12,1,google
+2026-04-07,sao paulo,nacional,119.89,967,93,15,google
+2026-04-07,bogota,internacional,0,1,0,0,google
+2026-04-07,massachusetts,internacional,0,2,0,0,google
+2026-04-07,amapa,nacional,0,11,0,0,google
+2026-04-07,rondonia,nacional,0.34,16,3,0,google
+2026-04-07,roraima,nacional,0,4,0,0,google
+2026-04-07,sergipe,nacional,0.25,14,1,0,google
+2026-04-07,tocantins,nacional,0.24,25,3,1,google
+2026-04-07,acre,nacional,0.91,10,2,0,google
+2026-04-07,flanders,internacional,0.84,2,1,0,google
+2026-04-07,county dublin,internacional,0,2,0,0,google
+2026-04-07,new territories,internacional,0,1,0,0,google
+2026-04-07,alto parana department,internacional,0,2,0,0,google
+2026-04-08,alagoas,nacional,0.43,17,2,0,google
+2026-04-08,amazonas,nacional,0.13,21,1,0,google
+2026-04-08,bahia,nacional,1.27,87,6,0,google
+2026-04-08,ceara,nacional,0.44,32,2,1,google
+2026-04-08,distrito federal,nacional,0,29,0,0,google
+2026-04-08,espirito santo,nacional,0.63,81,5,0,google
+2026-04-08,goias,nacional,0.46,65,5,0,google
+2026-04-08,maranhao,internacional,0.03,27,1,0,google
+2026-04-08,minas gerais,nacional,59.8,607,62,7,google
+2026-04-08,mato grosso do sul,nacional,1.33,53,4,0,google
+2026-04-08,mato grosso,nacional,0.19,54,2,0,google
+2026-04-08,para,nacional,0.19,75,3,0,google
+2026-04-08,paraiba,nacional,0.04,34,1,0,google
+2026-04-08,pernambuco,nacional,7.58,229,11,0,google
+2026-04-08,piaui,nacional,0.01,18,0,0,google
+2026-04-08,parana,nacional,126.45,908,91,11,google
+2026-04-08,rio de janeiro,nacional,0.96,112,10,0,google
+2026-04-08,rio grande do norte,nacional,0.45,34,3,0,google
+2026-04-08,rio grande do sul,nacional,0.92,164,10,0,google
+2026-04-08,santa catarina,nacional,0.96,129,8,0,google
+2026-04-08,sao paulo,nacional,105.99,800,103,14,google
+2026-04-08,england,internacional,1.09,1,1,0,google
+2026-04-08,lisbon,internacional,1.08,1,1,0,google
+2026-04-08,amapa,nacional,0,3,0,0,google
+2026-04-08,rondonia,nacional,0.08,26,2,0,google
+2026-04-08,roraima,nacional,0,7,0,0,google
+2026-04-08,sergipe,nacional,0.2,19,2,0,google
+2026-04-08,tocantins,nacional,0,14,0,0,google
+2026-04-08,la capital department,internacional,0,1,0,0,google
+2026-04-09,alagoas,nacional,1.7,49,4,0,google
+2026-04-09,amazonas,nacional,0.19,68,1,0,google
+2026-04-09,bahia,nacional,1.28,195,10,0,google
+2026-04-09,ceara,nacional,0.35,91,4,0,google
+2026-04-09,distrito federal,nacional,0.34,71,3,0,google
+2026-04-09,espirito santo,nacional,0.75,195,7,1,google
+2026-04-09,goias,nacional,0.53,167,3,0,google
+2026-04-09,maranhao,internacional,0.61,76,5,0,google
+2026-04-09,minas gerais,nacional,56.13,836,68,6,google
+2026-04-09,mato grosso do sul,nacional,0.99,126,7,0,google
+2026-04-09,mato grosso,nacional,1.5,102,4,0,google
+2026-04-09,para,nacional,1.53,141,12,0,google
+2026-04-09,paraiba,nacional,1.04,76,6,0,google
+2026-04-09,pernambuco,nacional,10.05,293,14,0,google
+2026-04-09,piaui,nacional,2.92,49,4,0,google
+2026-04-09,parana,nacional,105.5,1300,91,5,google
+2026-04-09,rio de janeiro,nacional,1.9,257,14,1,google
+2026-04-09,rio grande do norte,nacional,1.2,66,6,0,google
+2026-04-09,rio grande do sul,nacional,3.34,406,27,0,google
+2026-04-09,santa catarina,nacional,4.26,329,19,1,google
+2026-04-09,sao paulo,nacional,158.64,1460,130,10,google
+2026-04-09,amapa,nacional,0,9,0,0,google
+2026-04-09,rondonia,nacional,0.03,52,0,0,google
+2026-04-09,roraima,nacional,0.08,16,1,0,google
+2026-04-09,sergipe,nacional,1.64,33,3,1,google
+2026-04-09,tocantins,nacional,0.26,32,3,0,google
+2026-04-09,acre,nacional,0,19,0,0,google
+2026-04-10,alagoas,nacional,0.1,66,0,0,google
+2026-04-10,amazonas,nacional,1.91,111,6,1,google
+2026-04-10,bahia,nacional,3.45,280,13,0,google
+2026-04-10,ceara,nacional,1.48,143,4,1,google
+2026-04-10,distrito federal,nacional,1.55,79,4,0,google
+2026-04-10,espirito santo,nacional,4.59,254,9,1,google
+2026-04-10,goias,nacional,1.93,209,5,1,google
+2026-04-10,maranhao,internacional,0.64,95,6,1,google
+2026-04-10,minas gerais,nacional,73.86,1268,85,6,google
+2026-04-10,mato grosso do sul,nacional,2.57,182,12,0,google
+2026-04-10,mato grosso,nacional,0.86,177,9,1,google
+2026-04-10,para,nacional,1.44,171,5,1,google
+2026-04-10,paraiba,nacional,1.76,102,6,0,google
+2026-04-10,pernambuco,nacional,22.42,393,33,2,google
+2026-04-10,piaui,nacional,0.05,42,0,0,google
+2026-04-10,parana,nacional,164.78,1264,106,4,google
+2026-04-10,rio de janeiro,nacional,6.69,417,26,0,google
+2026-04-10,rio grande do norte,nacional,2.79,80,7,1,google
+2026-04-10,rio grande do sul,nacional,2.89,515,19,0,google
+2026-04-10,santa catarina,nacional,3.26,400,14,0,google
+2026-04-10,sao paulo,nacional,154.64,1567,135,13,google
+2026-04-10,england,internacional,1.29,2,1,0,google
+2026-04-10,setubal,internacional,0,1,0,0,google
+2026-04-10,viseu district,internacional,0,2,0,0,google
+2026-04-10,amapa,nacional,0.42,22,2,0,google
+2026-04-10,rondonia,nacional,0.02,73,0,0,google
+2026-04-10,roraima,nacional,0.01,14,0,0,google
+2026-04-10,sergipe,nacional,0.39,55,1,0,google
+2026-04-10,tocantins,nacional,1.54,46,5,0,google
+2026-04-10,acre,nacional,0,9,0,0,google
+2026-04-10,madrid,internacional,0,1,0,0,google
+2026-04-10,lombardy,internacional,0,2,0,0,google
+2026-04-11,alagoas,nacional,4.31,63,9,1,google
+2026-04-11,amazonas,nacional,0.17,43,2,0,google
+2026-04-11,bahia,nacional,4.33,226,13,2,google
+2026-04-11,ceara,nacional,3.27,105,11,0,google
+2026-04-11,distrito federal,nacional,1.76,50,5,0,google
+2026-04-11,espirito santo,nacional,2.08,165,8,0,google
+2026-04-11,goias,nacional,0.97,133,6,0,google
+2026-04-11,maranhao,internacional,0.55,79,4,0,google
+2026-04-11,minas gerais,nacional,58.12,1148,80,4,google
+2026-04-11,mato grosso do sul,nacional,1.92,113,11,0,google
+2026-04-11,mato grosso,nacional,0.24,94,1,0,google
+2026-04-11,para,nacional,2.32,118,10,2,google
+2026-04-11,paraiba,nacional,2.36,97,8,1,google
+2026-04-11,pernambuco,nacional,19.55,490,29,1,google
+2026-04-11,piaui,nacional,0.02,27,0,0,google
+2026-04-11,parana,nacional,123.73,1231,96,7,google
+2026-04-11,rio de janeiro,nacional,7.1,243,20,0,google
+2026-04-11,rio grande do norte,nacional,0.98,61,6,0,google
+2026-04-11,rio grande do sul,nacional,1.35,282,10,0,google
+2026-04-11,santa catarina,nacional,4.24,249,15,1,google
+2026-04-11,sao paulo,nacional,167.26,1520,153,11,google
+2026-04-11,bogota,internacional,0.25,2,1,0,google
+2026-04-11,berlin,internacional,0,1,0,0,google
+2026-04-11,england,internacional,1.22,3,1,0,google
+2026-04-11,aichi,internacional,0,1,0,0,google
+2026-04-11,faro district,internacional,0,1,0,0,google
+2026-04-11,leiria district,internacional,0,1,0,0,google
+2026-04-11,lisbon,internacional,1.37,2,1,1,google
+2026-04-11,amapa,nacional,0.02,11,0,0,google
+2026-04-11,rondonia,nacional,0.33,46,2,0,google
+2026-04-11,roraima,nacional,0.84,10,2,0,google
+2026-04-11,sergipe,nacional,0.01,18,0,0,google
+2026-04-11,tocantins,nacional,1.01,32,2,0,google
+2026-04-11,acre,nacional,0.28,13,2,0,google
+2026-04-12,alagoas,nacional,3,82,6,0,google
+2026-04-12,amazonas,nacional,0.85,55,2,0,google
+2026-04-12,bahia,nacional,3.46,255,7,1,google
+2026-04-12,ceara,nacional,2.01,120,8,0,google
+2026-04-12,distrito federal,nacional,1.05,54,3,0,google
+2026-04-12,espirito santo,nacional,4.58,212,14,0,google
+2026-04-12,goias,nacional,1.54,135,7,0,google
+2026-04-12,maranhao,internacional,0.14,73,3,0,google
+2026-04-12,minas gerais,nacional,87.07,1066,94,2,google
+2026-04-12,mato grosso do sul,nacional,3.19,122,10,0,google
+2026-04-12,mato grosso,nacional,1.94,100,6,0,google
+2026-04-12,para,nacional,1.68,120,6,1,google
+2026-04-12,paraiba,nacional,1.49,81,4,0,google
+2026-04-12,pernambuco,nacional,32.63,382,35,5,google
+2026-04-12,piaui,nacional,0.47,33,3,0,google
+2026-04-12,parana,nacional,123.56,1339,106,3,google
+2026-04-12,rio de janeiro,nacional,8.29,299,26,2,google
+2026-04-12,rio grande do norte,nacional,1.99,76,6,2,google
+2026-04-12,rio grande do sul,nacional,5.39,428,25,0,google
+2026-04-12,santa catarina,nacional,5.29,347,18,1,google
+2026-04-12,sao paulo,nacional,169.48,1582,161,7,google
+2026-04-12,chiba,internacional,0,2,0,0,google
+2026-04-12,aichi,internacional,0,2,0,0,google
+2026-04-12,north holland,internacional,0,2,0,0,google
+2026-04-12,guarda district,internacional,0.59,2,1,0,google
+2026-04-12,leiria district,internacional,0,1,0,0,google
+2026-04-12,amapa,nacional,0.31,23,1,0,google
+2026-04-12,rondonia,nacional,1.04,36,2,0,google
+2026-04-12,roraima,nacional,1.07,17,2,1,google
+2026-04-12,sergipe,nacional,2.24,50,7,0,google
+2026-04-12,tocantins,nacional,0.4,36,1,0,google
+2026-04-12,acre,nacional,0.4,15,1,0,google
+2026-04-12,alto parana department,internacional,0,2,0,0,google
+2026-04-13,rio negro province,internacional,0,1,0,0,google
+2026-04-13,alagoas,nacional,0.48,100,4,1,google
+2026-04-13,amazonas,nacional,0.04,88,0,0,google
+2026-04-13,bahia,nacional,2.23,356,5,1,google
+2026-04-13,ceara,nacional,2.47,214,13,0,google
+2026-04-13,distrito federal,nacional,0.28,101,2,0,google
+2026-04-13,espirito santo,nacional,1.62,254,14,1,google
+2026-04-13,goias,nacional,4.55,216,16,1,google
+2026-04-13,maranhao,internacional,0.25,120,6,0,google
+2026-04-13,minas gerais,nacional,141.01,1292,98,10,google
+2026-04-13,mato grosso do sul,nacional,4.2,169,12,1,google
+2026-04-13,mato grosso,nacional,1.25,155,9,0,google
+2026-04-13,para,nacional,2.65,161,7,0,google
+2026-04-13,paraiba,nacional,2.83,144,7,1,google
+2026-04-13,pernambuco,nacional,45.19,506,33,4,google
+2026-04-13,piaui,nacional,0.03,60,0,0,google
+2026-04-13,parana,nacional,162.59,1867,107,5,google
+2026-04-13,rio de janeiro,nacional,2.48,426,17,1,google
+2026-04-13,rio grande do norte,nacional,1.61,120,7,0,google
+2026-04-13,rio grande do sul,nacional,4.57,492,35,1,google
+2026-04-13,santa catarina,nacional,6.03,514,26,2,google
+2026-04-13,sao paulo,nacional,124.28,1891,124,9,google
+2026-04-13,shiga,internacional,0.62,2,1,0,google
+2026-04-13,leiria district,internacional,1.3,1,1,0,google
+2026-04-13,porto district,internacional,0,1,0,0,google
+2026-04-13,amapa,nacional,0.52,11,1,0,google
+2026-04-13,rondonia,nacional,0.08,50,1,0,google
+2026-04-13,roraima,nacional,0.1,13,1,0,google
+2026-04-13,sergipe,nacional,1.13,62,2,0,google
+2026-04-13,tocantins,nacional,0.24,38,1,0,google
+2026-04-13,acre,nacional,0,19,0,0,google
+2026-04-13,alto parana department,internacional,0,1,0,0,google
+2026-04-13,amambay department,internacional,0,1,0,0,google
+2026-04-13,confluencia department,internacional,0,1,0,0,google
+2026-04-14,corrientes province,internacional,0,1,0,0,google
+2026-04-14,alagoas,nacional,0.97,51,4,1,google
+2026-04-14,amazonas,nacional,0.82,71,4,1,google
+2026-04-14,bahia,nacional,3.16,217,18,0,google
+2026-04-14,ceara,nacional,0.22,120,2,0,google
+2026-04-14,distrito federal,nacional,0.47,55,4,0,google
+2026-04-14,espirito santo,nacional,1.11,155,8,1,google
+2026-04-14,goias,nacional,1.76,179,9,0,google
+2026-04-14,maranhao,internacional,1.32,86,7,0,google
+2026-04-14,minas gerais,nacional,140.85,910,68,5,google
+2026-04-14,mato grosso do sul,nacional,0.58,122,7,0,google
+2026-04-14,mato grosso,nacional,0.66,107,4,0,google
+2026-04-14,para,nacional,1.45,124,7,0,google
+2026-04-14,paraiba,nacional,0.56,76,2,0,google
+2026-04-14,pernambuco,nacional,27.73,298,16,1,google
+2026-04-14,piaui,nacional,0,41,0,0,google
+2026-04-14,parana,nacional,175.59,1021,89,6,google
+2026-04-14,rio de janeiro,nacional,1.48,284,9,0,google
+2026-04-14,rio grande do norte,nacional,0.65,57,5,0,google
+2026-04-14,rio grande do sul,nacional,2.11,365,14,1,google
+2026-04-14,santa catarina,nacional,3.71,329,17,1,google
+2026-04-14,sao paulo,nacional,94.62,1427,94,13,google
+2026-04-14,coimbra district,internacional,0,2,0,0,google
+2026-04-14,lisbon,internacional,0,1,0,0,google
+2026-04-14,amapa,nacional,0.21,10,1,0,google
+2026-04-14,rondonia,nacional,0.45,57,1,0,google
+2026-04-14,roraima,nacional,0.2,16,2,0,google
+2026-04-14,sergipe,nacional,0.97,31,2,0,google
+2026-04-14,tocantins,nacional,0.47,30,2,0,google
+2026-04-14,acre,nacional,0.05,27,1,0,google
+2026-04-14,alto parana department,internacional,0,2,0,0,google
+2026-04-15,alagoas,nacional,3.27,51,7,1,google
+2026-04-15,amazonas,nacional,0.42,65,2,0,google
+2026-04-15,bahia,nacional,2.36,211,12,0,google
+2026-04-15,ceara,nacional,0.28,107,4,0,google
+2026-04-15,distrito federal,nacional,0.71,71,3,0,google
+2026-04-15,espirito santo,nacional,2.72,155,13,1,google
+2026-04-15,goias,nacional,1.17,150,9,1,google
+2026-04-15,maranhao,internacional,0.44,65,3,0,google
+2026-04-15,minas gerais,nacional,116.63,722,61,5,google
+2026-04-15,mato grosso do sul,nacional,0.24,104,3,0,google
+2026-04-15,mato grosso,nacional,1.49,107,6,1,google
+2026-04-15,para,nacional,2.9,135,4,1,google
+2026-04-15,paraiba,nacional,1.23,108,5,0,google
+2026-04-15,pernambuco,nacional,36.77,288,17,0,google
+2026-04-15,piaui,nacional,1.95,59,3,0,google
+2026-04-15,parana,nacional,132.46,904,78,3,google
+2026-04-15,rio de janeiro,nacional,6.09,289,23,3,google
+2026-04-15,rio grande do norte,nacional,0.49,63,9,1,google
+2026-04-15,rio grande do sul,nacional,1.92,321,14,1,google
+2026-04-15,santa catarina,nacional,1.28,271,6,0,google
+2026-04-15,sao paulo,nacional,138.32,1295,133,15,google
+2026-04-15,amapa,nacional,0,12,0,0,google
+2026-04-15,rondonia,nacional,0,43,0,0,google
+2026-04-15,roraima,nacional,0,21,0,0,google
+2026-04-15,sergipe,nacional,0.17,44,2,0,google
+2026-04-15,tocantins,nacional,0.66,38,2,0,google
+2026-04-15,acre,nacional,0,13,0,0,google
+2026-04-15,wallonia,internacional,0,1,0,0,google
+2026-04-16,alagoas,nacional,0.47,54,3,0,google
+2026-04-16,amazonas,nacional,0.59,56,3,0,google
+2026-04-16,bahia,nacional,4.81,178,13,0,google
+2026-04-16,ceara,nacional,0.79,106,4,0,google
+2026-04-16,distrito federal,nacional,0.9,53,6,1,google
+2026-04-16,espirito santo,nacional,3.18,132,15,2,google
+2026-04-16,goias,nacional,1.89,125,10,0,google
+2026-04-16,maranhao,internacional,0.78,55,3,0,google
+2026-04-16,minas gerais,nacional,133.8,849,75,4,google
+2026-04-16,mato grosso do sul,nacional,2.03,106,8,1,google
+2026-04-16,mato grosso,nacional,0.78,79,8,0,google
+2026-04-16,para,nacional,2.04,115,10,1,google
+2026-04-16,paraiba,nacional,1.47,110,9,0,google
+2026-04-16,pernambuco,nacional,18.93,314,18,0,google
+2026-04-16,piaui,nacional,0.31,46,2,0,google
+2026-04-16,parana,nacional,158.32,1114,96,6,google
+2026-04-16,rio de janeiro,nacional,1.43,246,10,0,google
+2026-04-16,rio grande do norte,nacional,0.26,68,1,0,google
+2026-04-16,rio grande do sul,nacional,3.13,326,24,0,google
+2026-04-16,santa catarina,nacional,3.82,217,7,0,google
+2026-04-16,sao paulo,nacional,163.32,1362,139,6,google
+2026-04-16,bolivar,internacional,0,2,0,0,google
+2026-04-16,amapa,nacional,0.31,7,1,0,google
+2026-04-16,rondonia,nacional,0.37,40,2,0,google
+2026-04-16,roraima,nacional,0.02,15,0,0,google
+2026-04-16,sergipe,nacional,0.39,33,2,0,google
+2026-04-16,tocantins,nacional,0.25,19,1,0,google
+2026-04-16,acre,nacional,0,8,0,0,google
+2026-04-16,canindeyu department,internacional,0,2,0,0,google
+2026-04-17,alagoas,nacional,0.02,60,0,0,google
+2026-04-17,amazonas,nacional,0.88,68,5,0,google
+2026-04-17,bahia,nacional,4.54,316,10,1,google
+2026-04-17,ceara,nacional,1.44,154,8,0,google
+2026-04-17,distrito federal,nacional,0.15,98,2,0,google
+2026-04-17,espirito santo,nacional,3.68,184,12,1,google
+2026-04-17,goias,nacional,1.89,167,8,0,google
+2026-04-17,maranhao,internacional,0.25,101,3,0,google
+2026-04-17,minas gerais,nacional,163.91,1127,85,6,google
+2026-04-17,mato grosso do sul,nacional,1.04,132,8,0,google
+2026-04-17,mato grosso,nacional,2.35,158,8,1,google
+2026-04-17,para,nacional,2.69,128,9,1,google
+2026-04-17,paraiba,nacional,0.36,96,1,0,google
+2026-04-17,pernambuco,nacional,20.64,408,18,0,google
+2026-04-17,piaui,nacional,0.01,49,0,0,google
+2026-04-17,parana,nacional,140.24,1105,84,3,google
+2026-04-17,rio de janeiro,nacional,3.08,381,20,0,google
+2026-04-17,rio grande do norte,nacional,0.14,82,2,0,google
+2026-04-17,rio grande do sul,nacional,7.2,417,21,0,google
+2026-04-17,santa catarina,nacional,3.83,364,19,1,google
+2026-04-17,sao paulo,nacional,161.81,1774,124,8,google
+2026-04-17,lucerne,internacional,0,1,0,0,google
+2026-04-17,coimbra district,internacional,0,1,0,0,google
+2026-04-17,amapa,nacional,0,20,0,0,google
+2026-04-17,rondonia,nacional,0.59,45,3,0,google
+2026-04-17,roraima,nacional,0.2,19,1,0,google
+2026-04-17,sergipe,nacional,0.37,44,3,0,google
+2026-04-17,tocantins,nacional,0.8,43,4,0,google
+2026-04-17,acre,nacional,0,15,0,0,google
+2026-04-18,victoria,internacional,0.48,2,1,0,google
+2026-04-18,alagoas,nacional,2.63,59,3,0,google
+2026-04-18,amazonas,nacional,0.01,76,0,0,google
+2026-04-18,bahia,nacional,1.29,258,7,0,google
+2026-04-18,ceara,nacional,2.24,137,7,1,google
+2026-04-18,distrito federal,nacional,1.27,58,6,2,google
+2026-04-18,espirito santo,nacional,2.34,144,13,1,google
+2026-04-18,goias,nacional,1.12,137,8,1,google
+2026-04-18,maranhao,internacional,1.04,88,3,1,google
+2026-04-18,minas gerais,nacional,130.85,926,79,4,google
+2026-04-18,mato grosso do sul,nacional,1.84,104,6,1,google
+2026-04-18,mato grosso,nacional,2.01,108,9,0,google
+2026-04-18,para,nacional,3,138,12,2,google
+2026-04-18,paraiba,nacional,2.2,73,5,0,google
+2026-04-18,pernambuco,nacional,32.43,404,29,1,google
+2026-04-18,piaui,nacional,0.95,41,3,0,google
+2026-04-18,parana,nacional,90.75,1396,84,8,google
+2026-04-18,rio de janeiro,nacional,5.21,242,13,0,google
+2026-04-18,rio grande do norte,nacional,1.73,76,5,1,google
+2026-04-18,rio grande do sul,nacional,2.92,278,12,2,google
+2026-04-18,santa catarina,nacional,4.14,309,9,0,google
+2026-04-18,sao paulo,nacional,201.68,1604,163,9,google
+2026-04-18,baden-wurttemberg,internacional,1.05,1,1,0,google
+2026-04-18,shizuoka,internacional,0,2,0,0,google
+2026-04-18,lisbon,internacional,0.67,3,1,0,google
+2026-04-18,amapa,nacional,0.48,18,2,0,google
+2026-04-18,rondonia,nacional,0.44,42,1,0,google
+2026-04-18,roraima,nacional,0.45,12,2,0,google
+2026-04-18,sergipe,nacional,0.29,27,2,0,google
+2026-04-18,tocantins,nacional,0.41,29,2,0,google
+2026-04-18,acre,nacional,0.16,19,1,0,google
+2026-04-19,alagoas,nacional,1.86,108,6,0,google
+2026-04-19,amazonas,nacional,0.67,132,4,1,google
+2026-04-19,bahia,nacional,1.31,395,10,0,google
+2026-04-19,ceara,nacional,2.59,263,7,2,google
+2026-04-19,distrito federal,nacional,1.79,94,2,0,google
+2026-04-19,espirito santo,nacional,2.39,220,15,0,google
+2026-04-19,goias,nacional,3.06,232,14,2,google
+2026-04-19,maranhao,internacional,0.62,185,6,0,google
+2026-04-19,minas gerais,nacional,151.13,1247,86,10,google
+2026-04-19,mato grosso do sul,nacional,2.08,151,7,1,google
+2026-04-19,mato grosso,nacional,1.31,162,10,0,google
+2026-04-19,para,nacional,0.75,211,8,0,google
+2026-04-19,paraiba,nacional,0.94,125,7,0,google
+2026-04-19,pernambuco,nacional,20.56,467,28,0,google
+2026-04-19,piaui,nacional,0.97,65,3,0,google
+2026-04-19,parana,nacional,163.89,1311,121,10,google
+2026-04-19,rio de janeiro,nacional,4.32,401,20,3,google
+2026-04-19,rio grande do norte,nacional,0.41,98,4,0,google
+2026-04-19,rio grande do sul,nacional,1.79,388,13,1,google
+2026-04-19,santa catarina,nacional,5.69,392,17,2,google
+2026-04-19,sao paulo,nacional,177.54,1644,150,10,google
+2026-04-19,amapa,nacional,0.09,18,2,0,google
+2026-04-19,rondonia,nacional,0.39,65,2,0,google
+2026-04-19,roraima,nacional,0.36,32,2,0,google
+2026-04-19,sergipe,nacional,0.84,76,6,0,google
+2026-04-19,tocantins,nacional,0.9,55,3,0,google
+2026-04-19,acre,nacional,0,15,0,0,google
+2026-04-20,alagoas,nacional,1.63,72,2,0,google
+2026-04-20,amazonas,nacional,0.63,77,5,0,google
+2026-04-20,bahia,nacional,3.88,343,18,2,google
+2026-04-20,ceara,nacional,1.67,174,10,1,google
+2026-04-20,distrito federal,nacional,1.56,112,10,1,google
+2026-04-20,espirito santo,nacional,1.72,235,11,1,google
+2026-04-20,goias,nacional,1.43,227,8,1,google
+2026-04-20,maranhao,internacional,1.1,109,2,0,google
+2026-04-20,minas gerais,nacional,107.27,1340,79,3,google
+2026-04-20,mato grosso do sul,nacional,0.68,160,4,0,google
+2026-04-20,mato grosso,nacional,3.45,202,11,1,google
+2026-04-20,para,nacional,1.24,158,5,0,google
+2026-04-20,paraiba,nacional,0.89,100,5,1,google
+2026-04-20,pernambuco,nacional,20.41,419,28,3,google
+2026-04-20,piaui,nacional,1.21,46,4,0,google
+2026-04-20,parana,nacional,149.3,1817,133,13,google
+2026-04-20,rio de janeiro,nacional,7.77,452,35,3,google
+2026-04-20,rio grande do norte,nacional,0.35,69,2,0,google
+2026-04-20,rio grande do sul,nacional,4.3,551,28,1,google
+2026-04-20,santa catarina,nacional,7.32,504,32,2,google
+2026-04-20,sao paulo,nacional,143.27,2527,186,15,google
+2026-04-20,amapa,nacional,0.07,20,1,0,google
+2026-04-20,rondonia,nacional,0.17,54,3,0,google
+2026-04-20,roraima,nacional,0.06,26,1,0,google
+2026-04-20,sergipe,nacional,1.35,60,5,0,google
+2026-04-20,tocantins,nacional,0.39,43,2,0,google
+2026-04-20,acre,nacional,0.1,17,1,0,google
+2026-04-20,hai phong,internacional,0.22,1,1,1,google
+2026-04-21,alagoas,nacional,0.56,112,5,0,google
+2026-04-21,amazonas,nacional,1.5,88,8,0,google
+2026-04-21,bahia,nacional,1.35,336,15,0,google
+2026-04-21,ceara,nacional,0.65,202,5,0,google
+2026-04-21,distrito federal,nacional,2.38,140,10,0,google
+2026-04-21,espirito santo,nacional,2.1,199,14,0,google
+2026-04-21,goias,nacional,3.42,244,15,0,google
+2026-04-21,maranhao,internacional,0.02,104,0,0,google
+2026-04-21,minas gerais,nacional,69.25,1589,77,3,google
+2026-04-21,mato grosso do sul,nacional,3.62,159,11,1,google
+2026-04-21,mato grosso,nacional,1.74,146,6,0,google
+2026-04-21,para,nacional,1.72,182,11,1,google
+2026-04-21,paraiba,nacional,1.04,177,4,0,google
+2026-04-21,pernambuco,nacional,31.7,924,50,0,google
+2026-04-21,piaui,nacional,2.64,56,6,0,google
+2026-04-21,parana,nacional,137.87,1974,129,4,google
+2026-04-21,rio de janeiro,nacional,3.05,424,14,1,google
+2026-04-21,rio grande do norte,nacional,0.69,108,2,0,google
+2026-04-21,rio grande do sul,nacional,3.09,525,28,0,google
+2026-04-21,santa catarina,nacional,7.9,549,24,2,google
+2026-04-21,sao paulo,nacional,150.36,1916,163,15,google
+2026-04-21,amapa,nacional,1.14,23,2,0,google
+2026-04-21,rondonia,nacional,0.07,49,1,0,google
+2026-04-21,roraima,nacional,0,19,0,0,google
+2026-04-21,sergipe,nacional,0.61,66,6,1,google
+2026-04-21,tocantins,nacional,2.02,57,8,1,google
+2026-04-21,acre,nacional,0.13,14,1,0,google
+2026-04-21,aragon,internacional,1.35,1,1,0,google
+2026-04-22,alagoas,nacional,0.14,106,3,0,google
+2026-04-22,amazonas,nacional,0.65,110,3,0,google
+2026-04-22,bahia,nacional,6.2,384,32,1,google
+2026-04-22,ceara,nacional,0.61,184,5,1,google
+2026-04-22,distrito federal,nacional,0.49,104,2,0,google
+2026-04-22,espirito santo,nacional,1.9,289,23,1,google
+2026-04-22,goias,nacional,1.2,232,9,0,google
+2026-04-22,maranhao,internacional,2.48,131,14,1,google
+2026-04-22,minas gerais,nacional,80.4,1362,81,2,google
+2026-04-22,mato grosso do sul,nacional,1.98,215,9,0,google
+2026-04-22,mato grosso,nacional,2.09,191,11,0,google
+2026-04-22,para,nacional,2.01,196,11,0,google
+2026-04-22,paraiba,nacional,1.8,131,5,0,google
+2026-04-22,pernambuco,nacional,32.29,600,28,2,google
+2026-04-22,piaui,nacional,0.19,65,5,0,google
+2026-04-22,parana,nacional,146.6,1814,110,5,google
+2026-04-22,rio de janeiro,nacional,4.13,506,25,0,google
+2026-04-22,rio grande do norte,nacional,4.97,112,9,1,google
+2026-04-22,rio grande do sul,nacional,6.48,606,37,2,google
+2026-04-22,santa catarina,nacional,7.42,577,24,0,google
+2026-04-22,sao paulo,nacional,150.22,2354,169,12,google
+2026-04-22,zurich,internacional,1.44,2,1,0,google
+2026-04-22,faro district,internacional,0,3,0,0,google
+2026-04-22,leiria district,internacional,0,1,0,0,google
+2026-04-22,lisbon,internacional,2.39,1,1,0,google
+2026-04-22,amapa,nacional,0.02,17,1,0,google
+2026-04-22,rondonia,nacional,0.88,64,5,1,google
+2026-04-22,roraima,nacional,0.02,30,0,0,google
+2026-04-22,sergipe,nacional,2.47,51,5,1,google
+2026-04-22,tocantins,nacional,0.46,49,3,0,google
+2026-04-22,acre,nacional,0.72,23,2,0,google
+2026-04-23,alagoas,nacional,1.24,97,4,0,google
+2026-04-23,amazonas,nacional,1.18,93,5,0,google
+2026-04-23,bahia,nacional,2.24,362,17,0,google
+2026-04-23,ceara,nacional,2.68,219,12,1,google
+2026-04-23,distrito federal,nacional,2.08,109,8,1,google
+2026-04-23,espirito santo,nacional,5.19,268,13,0,google
+2026-04-23,goias,nacional,1.54,231,10,0,google
+2026-04-23,maranhao,internacional,2.16,104,8,1,google
+2026-04-23,minas gerais,nacional,69.97,1695,81,5,google
+2026-04-23,mato grosso do sul,nacional,2.29,224,8,0,google
+2026-04-23,mato grosso,nacional,1.81,196,6,0,google
+2026-04-23,para,nacional,2.31,138,8,0,google
+2026-04-23,paraiba,nacional,0.81,165,4,0,google
+2026-04-23,pernambuco,nacional,20.09,784,32,2,google
+2026-04-23,piaui,nacional,0.56,65,3,1,google
+2026-04-23,parana,nacional,135.75,1755,118,11,google
+2026-04-23,rio de janeiro,nacional,6.48,540,27,1,google
+2026-04-23,rio grande do norte,nacional,8.32,125,14,1,google
+2026-04-23,rio grande do sul,nacional,3.01,649,17,0,google
+2026-04-23,santa catarina,nacional,9.38,628,29,1,google
+2026-04-23,sao paulo,nacional,134.63,2215,142,9,google
+2026-04-23,aveiro district,internacional,0,1,0,0,google
+2026-04-23,amapa,nacional,0.35,24,1,0,google
+2026-04-23,rondonia,nacional,0.07,60,1,0,google
+2026-04-23,roraima,nacional,0.4,34,1,0,google
+2026-04-23,sergipe,nacional,1,72,3,0,google
+2026-04-23,tocantins,nacional,0.62,39,3,0,google
+2026-04-23,acre,nacional,0,19,0,0,google
+2026-04-23,lunda sul province,internacional,0,2,0,0,google
+2026-04-24,alagoas,nacional,1.85,72,5,0,google
+2026-04-24,amazonas,nacional,0.31,56,1,0,google
+2026-04-24,bahia,nacional,2.3,284,10,0,google
+2026-04-24,ceara,nacional,2.34,149,8,0,google
+2026-04-24,distrito federal,nacional,0.01,75,0,0,google
+2026-04-24,espirito santo,nacional,2.13,185,6,1,google
+2026-04-24,goias,nacional,2.07,174,6,0,google
+2026-04-24,maranhao,internacional,0.35,56,2,0,google
+2026-04-24,minas gerais,nacional,48.85,957,68,5,google
+2026-04-24,mato grosso do sul,nacional,2.44,169,5,0,google
+2026-04-24,mato grosso,nacional,1.13,113,1,0,google
+2026-04-24,para,nacional,1,101,4,0,google
+2026-04-24,paraiba,nacional,1.32,106,8,0,google
+2026-04-24,pernambuco,nacional,15.91,375,19,4,google
+2026-04-24,piaui,nacional,0,34,0,0,google
+2026-04-24,parana,nacional,97.21,1483,108,5,google
+2026-04-24,rio de janeiro,nacional,7.08,471,20,3,google
+2026-04-24,rio grande do norte,nacional,2.13,95,4,1,google
+2026-04-24,rio grande do sul,nacional,2.88,564,16,1,google
+2026-04-24,santa catarina,nacional,4.75,500,15,1,google
+2026-04-24,sao paulo,nacional,114.7,1806,132,11,google
+2026-04-24,mie,internacional,0,2,0,0,google
+2026-04-24,federal territory of kuala lumpur,internacional,0,1,0,0,google
+2026-04-24,porto district,internacional,0,1,0,0,google
+2026-04-24,massachusetts,internacional,0,2,0,0,google
+2026-04-24,amapa,nacional,0,13,0,0,google
+2026-04-24,rondonia,nacional,1.05,52,7,0,google
+2026-04-24,roraima,nacional,0.1,22,1,0,google
+2026-04-24,sergipe,nacional,0,42,0,0,google
+2026-04-24,tocantins,nacional,0.07,29,1,0,google
+2026-04-24,acre,nacional,0.04,13,1,0,google
+2026-04-25,alagoas,nacional,0.72,135,3,1,google
+2026-04-25,amazonas,nacional,1.02,68,3,0,google
+2026-04-25,bahia,nacional,4.78,435,21,1,google
+2026-04-25,ceara,nacional,1.72,225,7,1,google
+2026-04-25,distrito federal,nacional,1.79,126,6,0,google
+2026-04-25,espirito santo,nacional,2.12,277,7,0,google
+2026-04-25,goias,nacional,2.62,212,7,0,google
+2026-04-25,maranhao,internacional,1.89,109,9,0,google
+2026-04-25,minas gerais,nacional,40.46,1486,69,5,google
+2026-04-25,mato grosso do sul,nacional,2.03,241,8,0,google
+2026-04-25,mato grosso,nacional,3.68,193,11,1,google
+2026-04-25,para,nacional,1.31,173,6,0,google
+2026-04-25,paraiba,nacional,0.03,173,0,0,google
+2026-04-25,pernambuco,nacional,12.27,655,23,4,google
+2026-04-25,piaui,nacional,0.44,59,3,0,google
+2026-04-25,parana,nacional,78.31,1624,97,9,google
+2026-04-25,rio de janeiro,nacional,7.11,592,27,2,google
+2026-04-25,rio grande do norte,nacional,2,133,1,0,google
+2026-04-25,rio grande do sul,nacional,5.7,696,24,0,google
+2026-04-25,santa catarina,nacional,4.06,640,10,0,google
+2026-04-25,sao paulo,nacional,93.2,2580,141,15,google
+2026-04-25,aveiro district,internacional,0,2,0,0,google
+2026-04-25,leiria district,internacional,1.8,1,1,0,google
+2026-04-25,setubal,internacional,0,1,0,0,google
+2026-04-25,massachusetts,internacional,0.8,1,1,0,google
+2026-04-25,amapa,nacional,0,15,0,0,google
+2026-04-25,rondonia,nacional,0.21,56,2,0,google
+2026-04-25,roraima,nacional,0.01,25,1,0,google
+2026-04-25,sergipe,nacional,0.09,49,1,0,google
+2026-04-25,tocantins,nacional,0.5,41,2,1,google
+2026-04-25,acre,nacional,2.07,16,2,0,google
+2026-04-25,canindeyu department,internacional,0,2,0,0,google
+2026-04-25,alto parana department,internacional,0.76,5,1,1,google
+2026-04-26,alagoas,nacional,1.19,130,4,0,google
+2026-04-26,amazonas,nacional,0.13,81,1,0,google
+2026-04-26,bahia,nacional,2.87,482,12,0,google
+2026-04-26,ceara,nacional,2.04,283,11,0,google
+2026-04-26,distrito federal,nacional,1.29,136,5,0,google
+2026-04-26,espirito santo,nacional,2.9,296,12,0,google
+2026-04-26,goias,nacional,4.84,289,12,0,google
+2026-04-26,maranhao,internacional,0.47,174,4,0,google
+2026-04-26,minas gerais,nacional,78,1641,96,2,google
+2026-04-26,mato grosso do sul,nacional,3.24,199,7,1,google
+2026-04-26,mato grosso,nacional,1.03,223,6,1,google
+2026-04-26,para,nacional,1.72,220,12,0,google
+2026-04-26,paraiba,nacional,1.21,144,8,0,google
+2026-04-26,pernambuco,nacional,27.97,499,30,2,google
+2026-04-26,piaui,nacional,0.24,72,3,0,google
+2026-04-26,parana,nacional,114.89,1896,138,10,google
+2026-04-26,rio de janeiro,nacional,7.45,643,28,1,google
+2026-04-26,rio grande do norte,nacional,0.45,132,3,2,google
+2026-04-26,rio grande do sul,nacional,5.62,669,26,0,google
+2026-04-26,santa catarina,nacional,8.67,789,37,1,google
+2026-04-26,sao paulo,nacional,113.53,3091,176,11,google
+2026-04-26,santiago metropolitan region,internacional,0,1,0,0,google
+2026-04-26,braga,internacional,0,1,0,0,google
+2026-04-26,faro district,internacional,0,1,0,0,google
+2026-04-26,florida,internacional,0,1,0,0,google
+2026-04-26,amapa,nacional,0,11,0,0,google
+2026-04-26,rondonia,nacional,0.06,84,1,0,google
+2026-04-26,roraima,nacional,0.06,22,1,0,google
+2026-04-26,sergipe,nacional,0.56,75,3,0,google
+2026-04-26,tocantins,nacional,0.08,54,1,0,google
+2026-04-26,acre,nacional,0,11,0,0,google
+2026-04-27,alagoas,nacional,0.39,79,1,0,google
+2026-04-27,amazonas,nacional,0.59,74,3,0,google
+2026-04-27,bahia,nacional,6.55,444,19,1,google
+2026-04-27,ceara,nacional,2.04,237,11,1,google
+2026-04-27,distrito federal,nacional,1.37,118,8,1,google
+2026-04-27,espirito santo,nacional,3.67,334,15,0,google
+2026-04-27,goias,nacional,5.73,197,11,1,google
+2026-04-27,maranhao,internacional,0.49,126,2,0,google
+2026-04-27,minas gerais,nacional,62.46,1462,70,2,google
+2026-04-27,mato grosso do sul,nacional,1.58,269,4,0,google
+2026-04-27,mato grosso,nacional,1.08,166,6,0,google
+2026-04-27,para,nacional,2.13,177,7,0,google
+2026-04-27,paraiba,nacional,1.76,95,7,0,google
+2026-04-27,pernambuco,nacional,16.07,477,19,3,google
+2026-04-27,piaui,nacional,2.67,64,2,0,google
+2026-04-27,parana,nacional,87.83,2535,128,6,google
+2026-04-27,rio de janeiro,nacional,5,681,28,3,google
+2026-04-27,rio grande do norte,nacional,0.96,112,4,0,google
+2026-04-27,rio grande do sul,nacional,5.41,734,30,0,google
+2026-04-27,santa catarina,nacional,6.64,829,26,0,google
+2026-04-27,sao paulo,nacional,119.9,3339,167,7,google
+2026-04-27,setubal,internacional,0,1,0,0,google
+2026-04-27,amapa,nacional,0.43,21,1,0,google
+2026-04-27,rondonia,nacional,0.53,83,2,0,google
+2026-04-27,roraima,nacional,0.04,20,1,0,google
+2026-04-27,sergipe,nacional,1.36,83,7,0,google
+2026-04-27,tocantins,nacional,0.5,47,2,0,google
+2026-04-27,acre,nacional,0,27,0,0,google
+2026-04-27,lazio,internacional,0,1,0,0,google
+2026-04-27,alto parana department,internacional,0,1,0,0,google
+2026-04-28,alagoas,nacional,0.26,54,2,0,google
+2026-04-28,amazonas,nacional,0.73,65,3,0,google
+2026-04-28,bahia,nacional,4.66,358,12,0,google
+2026-04-28,ceara,nacional,0.91,137,6,0,google
+2026-04-28,distrito federal,nacional,1.19,110,7,0,google
+2026-04-28,espirito santo,nacional,2.74,229,16,1,google
+2026-04-28,goias,nacional,1.35,181,10,0,google
+2026-04-28,maranhao,internacional,0.02,82,0,0,google
+2026-04-28,minas gerais,nacional,52.91,1137,66,5,google
+2026-04-28,mato grosso do sul,nacional,2.3,170,9,0,google
+2026-04-28,mato grosso,nacional,1.21,102,6,0,google
+2026-04-28,para,nacional,0.71,129,6,0,google
+2026-04-28,paraiba,nacional,0.09,99,1,0,google
+2026-04-28,pernambuco,nacional,13.78,280,19,0,google
+2026-04-28,piaui,nacional,1.4,39,5,0,google
+2026-04-28,parana,nacional,129.96,2272,147,7,google
+2026-04-28,rio de janeiro,nacional,6.01,551,25,0,google
+2026-04-28,rio grande do norte,nacional,2.08,72,5,0,google
+2026-04-28,rio grande do sul,nacional,4.46,479,30,2,google
+2026-04-28,santa catarina,nacional,8.33,550,21,2,google
+2026-04-28,sao paulo,nacional,93.26,2578,155,7,google
+2026-04-28,santiago metropolitan region,internacional,0,2,0,0,google
+2026-04-28,aveiro district,internacional,0,1,0,0,google
+2026-04-28,minnesota,internacional,0,2,0,0,google
+2026-04-28,amapa,nacional,0,13,0,0,google
+2026-04-28,rondonia,nacional,0.85,48,3,0,google
+2026-04-28,roraima,nacional,0.01,8,1,0,google
+2026-04-28,sergipe,nacional,1.24,51,4,0,google
+2026-04-28,tocantins,nacional,0.23,34,3,0,google
+2026-04-28,acre,nacional,0,12,0,0,google
+2026-04-28,alto parana department,internacional,0,2,0,0,google
+2026-04-29,alagoas,nacional,0.03,48,0,0,google
+2026-04-29,amazonas,nacional,0.51,32,1,1,google
+2026-04-29,bahia,nacional,0.56,169,3,0,google
+2026-04-29,ceara,nacional,0.83,102,3,0,google
+2026-04-29,distrito federal,nacional,0.23,84,1,0,google
+2026-04-29,espirito santo,nacional,1.48,182,7,0,google
+2026-04-29,goias,nacional,2.8,134,11,1,google
+2026-04-29,maranhao,internacional,0.94,45,2,0,google
+2026-04-29,minas gerais,nacional,47.91,870,62,8,google
+2026-04-29,mato grosso do sul,nacional,3.37,112,9,1,google
+2026-04-29,mato grosso,nacional,1.15,90,5,0,google
+2026-04-29,para,nacional,2.2,96,7,0,google
+2026-04-29,paraiba,nacional,1.57,51,3,0,google
+2026-04-29,pernambuco,nacional,7.92,270,12,0,google
+2026-04-29,piaui,nacional,0,22,0,0,google
+2026-04-29,parana,nacional,81.84,1788,83,6,google
+2026-04-29,rio de janeiro,nacional,5.37,371,21,1,google
+2026-04-29,rio grande do norte,nacional,0.4,42,2,0,google
+2026-04-29,rio grande do sul,nacional,3.25,383,20,0,google
+2026-04-29,santa catarina,nacional,9.63,411,27,2,google
+2026-04-29,sao paulo,nacional,91.65,1947,130,7,google
+2026-04-29,tokyo,internacional,2.32,1,2,0,google
+2026-04-29,amapa,nacional,0.55,6,1,0,google
+2026-04-29,rondonia,nacional,1.69,36,3,2,google
+2026-04-29,roraima,nacional,0.1,14,1,0,google
+2026-04-29,sergipe,nacional,0.44,30,2,0,google
+2026-04-29,tocantins,nacional,0.06,23,1,0,google
+2026-04-29,acre,nacional,0.46,5,1,0,google
+2026-04-29,comuna 3,internacional,0,3,0,0,google
+2026-04-30,french guiana,internacional,0,2,0,0,google
+2026-04-30,buenos aires,nacional,0,1,0,0,google
+2026-04-30,alagoas,nacional,1.89,142,6,0,google
+2026-04-30,amazonas,nacional,1.22,88,3,0,google
+2026-04-30,bahia,nacional,2.39,522,12,2,google
+2026-04-30,ceara,nacional,0.16,185,3,0,google
+2026-04-30,distrito federal,nacional,0.67,119,4,0,google
+2026-04-30,espirito santo,nacional,3.95,318,13,0,google
+2026-04-30,goias,nacional,1.58,259,3,0,google
+2026-04-30,maranhao,internacional,1.24,106,3,1,google
+2026-04-30,minas gerais,nacional,43.43,1447,75,2,google
+2026-04-30,mato grosso do sul,nacional,2.13,257,5,0,google
+2026-04-30,mato grosso,nacional,1.22,180,4,0,google
+2026-04-30,para,nacional,1.26,172,5,0,google
+2026-04-30,paraiba,nacional,0.64,219,2,0,google
+2026-04-30,pernambuco,nacional,15.46,674,29,2,google
+2026-04-30,piaui,nacional,0.18,44,1,0,google
+2026-04-30,parana,nacional,55.2,1921,92,4,google
+2026-04-30,rio de janeiro,nacional,8.82,654,21,0,google
+2026-04-30,rio grande do norte,nacional,0.29,135,2,1,google
+2026-04-30,rio grande do sul,nacional,3.2,647,20,3,google
+2026-04-30,santa catarina,nacional,4.15,656,14,0,google
+2026-04-30,sao paulo,nacional,91.56,3597,153,4,google
+2026-04-30,catalonia,internacional,0,1,0,0,google
+2026-04-30,england,internacional,1.88,1,1,0,google
+2026-04-30,amapa,nacional,0.76,27,2,0,google
+2026-04-30,rondonia,nacional,0.11,82,1,0,google
+2026-04-30,roraima,nacional,0.82,37,2,1,google
+2026-04-30,sergipe,nacional,0.68,70,4,0,google
+2026-04-30,tocantins,nacional,0.02,54,0,0,google
+2026-04-30,acre,nacional,0.21,25,2,0,google
+2026-04-30,county dublin,internacional,0,1,0,0,google
+2026-04-30,alto parana department,internacional,0,1,0,0,google
+2026-05-01,alagoas,nacional,2.01,139,6,0,google
+2026-05-01,amazonas,nacional,0.58,77,3,0,google
+2026-05-01,bahia,nacional,3.52,470,11,1,google
+2026-05-01,ceara,nacional,2.44,286,11,0,google
+2026-05-01,distrito federal,nacional,0.87,117,4,0,google
+2026-05-01,espirito santo,nacional,2.79,317,11,1,google
+2026-05-01,goias,nacional,5.44,204,14,3,google
+2026-05-01,maranhao,internacional,0.23,87,4,0,google
+2026-05-01,minas gerais,nacional,42.46,1500,67,4,google
+2026-05-01,mato grosso do sul,nacional,0.37,179,3,0,google
+2026-05-01,mato grosso,nacional,2.69,163,8,1,google
+2026-05-01,para,nacional,3.97,160,11,0,google
+2026-05-01,paraiba,nacional,1.85,267,7,0,google
+2026-05-01,pernambuco,nacional,41.25,1107,42,0,google
+2026-05-01,piaui,nacional,0.02,60,0,0,google
+2026-05-01,parana,nacional,79.26,1690,102,7,google
+2026-05-01,rio de janeiro,nacional,8.53,617,22,2,google
+2026-05-01,rio grande do norte,nacional,1.1,190,5,0,google
+2026-05-01,rio grande do sul,nacional,4.3,720,18,1,google
+2026-05-01,santa catarina,nacional,8.17,634,22,0,google
+2026-05-01,sao paulo,nacional,111.36,3811,158,10,google
+2026-05-01,amapa,nacional,0.05,12,1,0,google
+2026-05-01,rondonia,nacional,0.97,69,2,0,google
+2026-05-01,roraima,nacional,0.28,17,1,0,google
+2026-05-01,sergipe,nacional,2.5,83,7,2,google
+2026-05-01,tocantins,nacional,0.04,49,0,0,google
+2026-05-01,acre,nacional,0,15,0,0,google
+2026-05-01,alto parana department,internacional,0,2,0,0,google
+2026-05-01,diamante department,internacional,0,1,0,0,google
+2026-05-02,alagoas,nacional,1.62,154,5,0,google
+2026-05-02,amazonas,nacional,0.77,80,2,0,google
+2026-05-02,bahia,nacional,3.37,529,17,0,google
+2026-05-02,ceara,nacional,2.12,330,11,0,google
+2026-05-02,distrito federal,nacional,2.94,154,14,0,google
+2026-05-02,espirito santo,nacional,2.08,321,9,0,google
+2026-05-02,goias,nacional,3.11,326,13,0,google
+2026-05-02,maranhao,internacional,2.41,157,7,0,google
+2026-05-02,minas gerais,nacional,50.61,1731,74,6,google
+2026-05-02,mato grosso do sul,nacional,2.36,259,10,0,google
+2026-05-02,mato grosso,nacional,2.46,195,8,0,google
+2026-05-02,para,nacional,2.95,215,9,2,google
+2026-05-02,paraiba,nacional,1.8,253,7,1,google
+2026-05-02,pernambuco,nacional,23.44,770,38,2,google
+2026-05-02,piaui,nacional,0,67,0,0,google
+2026-05-02,parana,nacional,111.31,1914,121,6,google
+2026-05-02,rio de janeiro,nacional,3.25,690,16,0,google
+2026-05-02,rio grande do norte,nacional,1.23,133,5,0,google
+2026-05-02,rio grande do sul,nacional,5.46,739,29,0,google
+2026-05-02,santa catarina,nacional,10.33,757,23,0,google
+2026-05-02,sao paulo,nacional,124.18,3291,196,8,google
+2026-05-02,ile-de-france,internacional,0.85,1,1,0,google
+2026-05-02,england,internacional,0,1,0,0,google
+2026-05-02,tokyo,internacional,0,1,0,0,google
+2026-05-02,porto district,internacional,0,1,0,0,google
+2026-05-02,massachusetts,internacional,3.56,2,2,1,google
+2026-05-02,amapa,nacional,0,26,0,0,google
+2026-05-02,rondonia,nacional,0.61,72,4,0,google
+2026-05-02,roraima,nacional,0,9,0,0,google
+2026-05-02,sergipe,nacional,0.39,76,2,0,google
+2026-05-02,tocantins,nacional,0.57,59,2,0,google
+2026-05-02,acre,nacional,0.05,13,1,0,google
+2026-05-02,county limerick,internacional,0,1,0,0,google
+2026-05-03,alagoas,nacional,2.07,245,9,0,google
+2026-05-03,amazonas,nacional,0.04,87,0,0,google
+2026-05-03,bahia,nacional,3.78,603,20,2,google
+2026-05-03,ceara,nacional,1.96,349,13,1,google
+2026-05-03,distrito federal,nacional,0.44,159,3,0,google
+2026-05-03,espirito santo,nacional,3.72,392,14,1,google
+2026-05-03,goias,nacional,5.18,412,24,1,google
+2026-05-03,maranhao,internacional,0.82,154,9,0,google
+2026-05-03,minas gerais,nacional,54.23,2201,107,6,google
+2026-05-03,mato grosso do sul,nacional,2.39,295,8,1,google
+2026-05-03,mato grosso,nacional,2.72,277,8,1,google
+2026-05-03,para,nacional,0.67,270,4,0,google
+2026-05-03,paraiba,nacional,3.31,259,7,0,google
+2026-05-03,pernambuco,nacional,16.36,1470,40,0,google
+2026-05-03,piaui,nacional,0.1,83,1,0,google
+2026-05-03,parana,nacional,87.95,1982,112,13,google
+2026-05-03,rio de janeiro,nacional,10.1,901,32,0,google
+2026-05-03,rio grande do norte,nacional,2.08,133,4,0,google
+2026-05-03,rio grande do sul,nacional,5.68,693,26,2,google
+2026-05-03,santa catarina,nacional,8.75,756,23,1,google
+2026-05-03,sao paulo,nacional,124.14,3326,184,9,google
+2026-05-03,rhineland-palatinate,internacional,0,2,0,0,google
+2026-05-03,setubal,internacional,0,1,0,0,google
+2026-05-03,viseu district,internacional,0,1,0,0,google
+2026-05-03,amapa,nacional,0,30,0,0,google
+2026-05-03,rondonia,nacional,0.19,75,2,0,google
+2026-05-03,roraima,nacional,0.02,18,0,0,google
+2026-05-03,sergipe,nacional,0.54,109,5,0,google
+2026-05-03,tocantins,nacional,0.71,48,1,0,google
+2026-05-03,acre,nacional,0,14,0,0,google
+2026-05-03,alto parana department,internacional,0,2,0,0,google
+2026-05-04,french guiana,internacional,0,1,0,0,google
+2026-05-04,buenos aires province,internacional,0,1,0,0,google
+2026-05-04,buenos aires,nacional,0,3,0,0,google
+2026-05-04,alagoas,nacional,1.72,184,6,0,google
+2026-05-04,amazonas,nacional,1.3,107,5,0,google
+2026-05-04,bahia,nacional,3.96,570,15,1,google
+2026-05-04,ceara,nacional,2.99,358,15,0,google
+2026-05-04,distrito federal,nacional,3.05,170,10,1,google
+2026-05-04,espirito santo,nacional,5.36,318,15,1,google
+2026-05-04,goias,nacional,2.32,336,12,1,google
+2026-05-04,maranhao,internacional,0.92,175,2,1,google
+2026-05-04,minas gerais,nacional,59.44,1722,64,8,google
+2026-05-04,mato grosso do sul,nacional,0.53,227,5,0,google
+2026-05-04,mato grosso,nacional,0.92,260,3,0,google
+2026-05-04,para,nacional,1.05,237,9,0,google
+2026-05-04,paraiba,nacional,3.06,232,9,0,google
+2026-05-04,pernambuco,nacional,19.54,1336,44,1,google
+2026-05-04,piaui,nacional,0.22,82,2,0,google
+2026-05-04,parana,nacional,96.34,1718,118,5,google
+2026-05-04,rio de janeiro,nacional,7.27,643,33,3,google
+2026-05-04,rio grande do norte,nacional,1.77,155,9,0,google
+2026-05-04,rio grande do sul,nacional,2.9,551,16,0,google
+2026-05-04,santa catarina,nacional,9.51,589,27,0,google
+2026-05-04,sao paulo,nacional,95.01,2455,154,7,google
+2026-05-04,santiago metropolitan region,internacional,0,2,0,0,google
+2026-05-04,faro district,internacional,0,1,0,0,google
+2026-05-04,new jersey,internacional,0,1,0,0,google
+2026-05-04,new york,internacional,1.56,1,1,0,google
+2026-05-04,amapa,nacional,0.74,21,2,0,google
+2026-05-04,rondonia,nacional,0.44,83,2,0,google
+2026-05-04,roraima,nacional,0.25,24,1,0,google
+2026-05-04,sergipe,nacional,1.49,121,6,0,google
+2026-05-04,tocantins,nacional,1.11,62,5,0,google
+2026-05-04,acre,nacional,0,25,0,0,google
+2026-05-04,san justo department,internacional,0,1,0,0,google
+2026-05-05,alagoas,nacional,1.4,114,4,0,google
+2026-05-05,amazonas,nacional,0,79,0,0,google
+2026-05-05,bahia,nacional,4.22,368,13,0,google
+2026-05-05,ceara,nacional,1.23,206,7,0,google
+2026-05-05,distrito federal,nacional,1.77,143,8,0,google
+2026-05-05,espirito santo,nacional,2.91,293,16,0,google
+2026-05-05,goias,nacional,1.05,265,6,1,google
+2026-05-05,maranhao,internacional,0.04,76,1,0,google
+2026-05-05,minas gerais,nacional,52.04,1497,71,3,google
+2026-05-05,mato grosso do sul,nacional,1.13,199,5,0,google
+2026-05-05,mato grosso,nacional,0.67,202,5,0,google
+2026-05-05,para,nacional,1.47,193,7,0,google
+2026-05-05,paraiba,nacional,2.47,155,6,0,google
+2026-05-05,pernambuco,nacional,16.37,717,29,1,google
+2026-05-05,piaui,nacional,0.19,41,1,0,google
+2026-05-05,parana,nacional,99.28,2083,110,7,google
+2026-05-05,rio de janeiro,nacional,4.68,531,15,1,google
+2026-05-05,rio grande do norte,nacional,0.69,116,3,1,google
+2026-05-05,rio grande do sul,nacional,4.05,619,19,2,google
+2026-05-05,santa catarina,nacional,6.19,679,18,1,google
+2026-05-05,sao paulo,nacional,82.72,2539,141,9,google
+2026-05-05,england,internacional,0,1,0,0,google
+2026-05-05,amapa,nacional,0,8,0,0,google
+2026-05-05,rondonia,nacional,0.17,66,3,0,google
+2026-05-05,roraima,nacional,0.15,22,2,0,google
+2026-05-05,sergipe,nacional,0.68,51,3,0,google
+2026-05-05,tocantins,nacional,0,48,0,0,google
+2026-05-05,acre,nacional,0.04,19,1,0,google
+2026-05-05,central department,internacional,0,1,0,0,google
+2026-05-06,alagoas,nacional,1.19,80,7,0,google
+2026-05-06,amazonas,nacional,1.13,82,4,0,google
+2026-05-06,bahia,nacional,0.74,389,6,0,google
+2026-05-06,ceara,nacional,0.19,165,1,0,google
+2026-05-06,distrito federal,nacional,2.18,129,7,1,google
+2026-05-06,espirito santo,nacional,4.57,286,15,0,google
+2026-05-06,goias,nacional,1.73,270,8,0,google
+2026-05-06,maranhao,internacional,0.19,152,2,0,google
+2026-05-06,minas gerais,nacional,108.57,1254,87,3,google
+2026-05-06,mato grosso do sul,nacional,0.52,149,4,0,google
+2026-05-06,mato grosso,nacional,1.14,193,9,1,google
+2026-05-06,para,nacional,0.72,188,6,1,google
+2026-05-06,paraiba,nacional,0,95,0,0,google
+2026-05-06,pernambuco,nacional,30.23,371,15,2,google
+2026-05-06,piaui,nacional,0,64,0,0,google
+2026-05-06,parana,nacional,157.28,1557,125,16,google
+2026-05-06,rio de janeiro,nacional,6.24,444,20,1,google
+2026-05-06,rio grande do norte,nacional,0.79,95,3,0,google
+2026-05-06,rio grande do sul,nacional,4.71,378,20,0,google
+2026-05-06,santa catarina,nacional,5.99,413,19,0,google
+2026-05-06,sao paulo,nacional,84,2152,113,11,google
+2026-05-06,amapa,nacional,0,11,0,0,google
+2026-05-06,rondonia,nacional,0.98,75,2,1,google
+2026-05-06,roraima,nacional,0.66,20,2,1,google
+2026-05-06,sergipe,nacional,0.19,54,2,0,google
+2026-05-06,tocantins,nacional,1.22,74,3,1,google
+2026-05-06,acre,nacional,0.39,23,1,0,google
+2026-05-06,county dublin,internacional,0,1,0,0,google
+2026-05-06,alto parana department,internacional,0,1,0,0,google
+2026-05-06,indonesia urban,internacional,0,1,0,0,google
+2026-05-07,alagoas,nacional,0.38,67,2,0,google
+2026-05-07,amazonas,nacional,0.35,62,4,2,google
+2026-05-07,bahia,nacional,1.06,304,9,0,google
+2026-05-07,ceara,nacional,0.94,200,6,0,google
+2026-05-07,distrito federal,nacional,1.3,102,6,1,google
+2026-05-07,espirito santo,nacional,0.8,238,4,0,google
+2026-05-07,goias,nacional,0.72,216,6,0,google
+2026-05-07,maranhao,internacional,0.58,121,4,0,google
+2026-05-07,minas gerais,nacional,110.68,1250,87,5,google
+2026-05-07,mato grosso do sul,nacional,1.56,151,7,0,google
+2026-05-07,mato grosso,nacional,2.83,166,11,0,google
+2026-05-07,para,nacional,1.32,143,6,0,google
+2026-05-07,paraiba,nacional,5.53,77,8,1,google
+2026-05-07,pernambuco,nacional,46.41,341,20,1,google
+2026-05-07,piaui,nacional,0.1,50,2,0,google
+2026-05-07,parana,nacional,173.9,1487,119,4,google
+2026-05-07,rio de janeiro,nacional,4.44,454,22,2,google
+2026-05-07,rio grande do norte,nacional,2.09,77,5,1,google
+2026-05-07,rio grande do sul,nacional,4.18,452,17,1,google
+2026-05-07,santa catarina,nacional,6.11,431,18,3,google
+2026-05-07,sao paulo,nacional,98.38,2359,158,11,google
+2026-05-07,england,internacional,8.31,3,4,1,google
+2026-05-07,mexico,internacional,0,2,0,0,google
+2026-05-07,amapa,nacional,0.09,21,1,0,google
+2026-05-07,rondonia,nacional,3.67,59,6,1,google
+2026-05-07,roraima,nacional,0,24,0,0,google
+2026-05-07,sergipe,nacional,1.04,49,4,0,google
+2026-05-07,tocantins,nacional,0.17,35,1,0,google
+2026-05-07,acre,nacional,0.52,20,1,0,google
+2026-05-07,balearic islands,internacional,4.18,1,2,0,google
+2026-05-07,alto parana department,internacional,0,2,0,0,google
+2026-05-08,alagoas,nacional,1.01,130,4,0,google
+2026-05-08,amazonas,nacional,0.69,135,6,0,google
+2026-05-08,bahia,nacional,5.78,698,14,0,google
+2026-05-08,ceara,nacional,5.63,292,11,0,google
+2026-05-08,distrito federal,nacional,0.78,198,4,1,google
+2026-05-08,espirito santo,nacional,3.96,387,12,0,google
+2026-05-08,goias,nacional,1.52,506,8,0,google
+2026-05-08,maranhao,internacional,4.79,219,6,0,google
+2026-05-08,minas gerais,nacional,154.82,1918,92,7,google
+2026-05-08,mato grosso do sul,nacional,0.44,269,6,0,google
+2026-05-08,mato grosso,nacional,2.12,350,9,0,google
+2026-05-08,para,nacional,0.64,340,7,0,google
+2026-05-08,paraiba,nacional,1.56,169,5,0,google
+2026-05-08,pernambuco,nacional,29.51,569,17,1,google
+2026-05-08,piaui,nacional,0.31,91,1,0,google
+2026-05-08,parana,nacional,185.37,1605,106,8,google
+2026-05-08,rio de janeiro,nacional,7.23,746,22,3,google
+2026-05-08,rio grande do norte,nacional,1.33,131,5,0,google
+2026-05-08,rio grande do sul,nacional,4.72,766,30,2,google
+2026-05-08,santa catarina,nacional,4.44,727,18,1,google
+2026-05-08,sao paulo,nacional,115.4,2387,137,13,google
+2026-05-08,setubal,internacional,0,2,0,0,google
+2026-05-08,california,internacional,0,2,0,0,google
+2026-05-08,amapa,nacional,0,12,0,0,google
+2026-05-08,rondonia,nacional,0,132,0,0,google
+2026-05-08,roraima,nacional,0,33,0,0,google
+2026-05-08,sergipe,nacional,0.01,90,1,0,google
+2026-05-08,tocantins,nacional,0.7,92,3,1,google
+2026-05-08,acre,nacional,0.01,26,0,0,google
+2026-05-08,balearic islands,internacional,0,2,0,0,google
+2026-05-09,alagoas,nacional,1.47,59,4,0,google
+2026-05-09,amazonas,nacional,0.33,72,1,0,google
+2026-05-09,bahia,nacional,4.67,287,9,0,google
+2026-05-09,ceara,nacional,0.14,133,1,0,google
+2026-05-09,distrito federal,nacional,0.97,100,4,0,google
+2026-05-09,espirito santo,nacional,3.95,297,16,2,google
+2026-05-09,goias,nacional,1.8,208,9,0,google
+2026-05-09,maranhao,internacional,3.65,86,9,3,google
+2026-05-09,minas gerais,nacional,133.14,1392,97,6,google
+2026-05-09,mato grosso do sul,nacional,2.24,228,7,0,google
+2026-05-09,mato grosso,nacional,1.04,137,5,0,google
+2026-05-09,para,nacional,1.09,132,5,1,google
+2026-05-09,paraiba,nacional,1.68,76,8,0,google
+2026-05-09,pernambuco,nacional,29.13,290,23,0,google
+2026-05-09,piaui,nacional,1.31,38,2,0,google
+2026-05-09,parana,nacional,209.32,1206,123,5,google
+2026-05-09,rio de janeiro,nacional,3.96,438,14,0,google
+2026-05-09,rio grande do norte,nacional,0.82,53,2,0,google
+2026-05-09,rio grande do sul,nacional,3.2,479,17,1,google
+2026-05-09,santa catarina,nacional,6.77,502,20,0,google
+2026-05-09,sao paulo,nacional,137.7,5611,216,12,google
+2026-05-09,ishikawa,internacional,0,1,0,0,google
+2026-05-09,lisbon,internacional,0.33,1,1,0,google
+2026-05-09,maryland,internacional,0,1,0,0,google
+2026-05-09,amapa,nacional,0,7,0,0,google
+2026-05-09,rondonia,nacional,0,54,0,0,google
+2026-05-09,roraima,nacional,0,17,0,0,google
+2026-05-09,sergipe,nacional,0.55,46,3,0,google
+2026-05-09,tocantins,nacional,0.38,31,2,0,google
+2026-05-09,acre,nacional,0,12,0,0,google
+2026-05-09,hanoi,internacional,0.88,1,1,0,google
+2026-05-09,alto parana department,internacional,0,2,0,0,google
+2026-05-10,alagoas,nacional,0.47,127,2,0,google
+2026-05-10,amazonas,nacional,0.19,122,2,0,google
+2026-05-10,bahia,nacional,3.58,566,19,0,google
+2026-05-10,ceara,nacional,1.92,364,13,0,google
+2026-05-10,distrito federal,nacional,1.5,208,6,0,google
+2026-05-10,espirito santo,nacional,5.4,370,9,0,google
+2026-05-10,goias,nacional,2.41,467,16,0,google
+2026-05-10,maranhao,internacional,2.12,245,6,0,google
+2026-05-10,minas gerais,nacional,123.57,1929,113,6,google
+2026-05-10,mato grosso do sul,nacional,3.45,246,7,0,google
+2026-05-10,mato grosso,nacional,1.82,255,8,0,google
+2026-05-10,para,nacional,1.6,252,8,0,google
+2026-05-10,paraiba,nacional,1.42,140,8,0,google
+2026-05-10,pernambuco,nacional,50.05,516,26,0,google
+2026-05-10,piaui,nacional,0.34,109,1,0,google
+2026-05-10,parana,nacional,166.25,3342,167,5,google
+2026-05-10,rio de janeiro,nacional,5.2,698,28,0,google
+2026-05-10,rio grande do norte,nacional,1.69,164,3,0,google
+2026-05-10,rio grande do sul,nacional,4.97,554,23,0,google
+2026-05-10,santa catarina,nacional,6.72,880,26,0,google
+2026-05-10,sao paulo,nacional,129.93,6102,248,18,google
+2026-05-10,tarapaca,internacional,0,1,0,0,google
+2026-05-10,aichi,internacional,0.59,2,1,0,google
+2026-05-10,mie,internacional,1.44,1,2,0,google
+2026-05-10,connecticut,internacional,0,1,0,0,google
+2026-05-10,amapa,nacional,0.41,21,2,0,google
+2026-05-10,rondonia,nacional,0.9,104,4,2,google
+2026-05-10,roraima,nacional,0.44,24,1,0,google
+2026-05-10,sergipe,nacional,0.25,92,3,0,google
+2026-05-10,tocantins,nacional,0.04,88,1,0,google
+2026-05-10,acre,nacional,0.01,18,1,0,google
+2026-05-10,filingue,internacional,0,1,0,0,google
+2026-05-11,alagoas,nacional,1.75,155,6,0,google
+2026-05-11,amazonas,nacional,0.1,135,2,0,google
+2026-05-11,bahia,nacional,3.66,692,22,2,google
+2026-05-11,ceara,nacional,2.44,412,12,0,google
+2026-05-11,distrito federal,nacional,2.1,287,8,1,google
+2026-05-11,espirito santo,nacional,1.86,383,12,1,google
+2026-05-11,goias,nacional,3.05,560,17,1,google
+2026-05-11,maranhao,internacional,0.95,238,11,0,google
+2026-05-11,minas gerais,nacional,81.75,1855,88,3,google
+2026-05-11,mato grosso do sul,nacional,1.11,235,7,0,google
+2026-05-11,mato grosso,nacional,1.27,278,8,1,google
+2026-05-11,para,nacional,1.77,302,13,1,google
+2026-05-11,paraiba,nacional,2.14,178,13,1,google
+2026-05-11,pernambuco,nacional,16.16,544,18,0,google
+2026-05-11,piaui,nacional,0.76,107,6,0,google
+2026-05-11,parana,nacional,186.84,1393,106,11,google
+2026-05-11,rio de janeiro,nacional,6.79,795,37,1,google
+2026-05-11,rio grande do norte,nacional,1.46,137,8,0,google
+2026-05-11,rio grande do sul,nacional,2.39,565,13,1,google
+2026-05-11,santa catarina,nacional,3.53,576,15,0,google
+2026-05-11,sao paulo,nacional,99.25,3016,141,9,google
+2026-05-11,ontario,internacional,0.68,1,1,0,google
+2026-05-11,amapa,nacional,0,24,0,0,google
+2026-05-11,rondonia,nacional,1.17,102,3,0,google
+2026-05-11,roraima,nacional,0.07,31,1,0,google
+2026-05-11,sergipe,nacional,0.11,113,2,0,google
+2026-05-11,tocantins,nacional,2.07,109,6,2,google
+2026-05-11,acre,nacional,0.11,21,1,0,google
+2026-05-11,madrid,internacional,0,1,0,0,google
+2026-05-11,normandy,internacional,0,1,0,0,google
+2026-05-12,alagoas,nacional,0.58,69,3,1,google
+2026-05-12,amazonas,nacional,0.11,66,0,0,google
+2026-05-12,bahia,nacional,2.57,306,9,0,google
+2026-05-12,ceara,nacional,1.45,149,6,0,google
+2026-05-12,distrito federal,nacional,2.04,161,9,0,google
+2026-05-12,espirito santo,nacional,3.36,198,13,2,google
+2026-05-12,goias,nacional,3.01,245,16,1,google
+2026-05-12,maranhao,internacional,0.9,93,7,0,google
+2026-05-12,minas gerais,nacional,46.29,1032,59,1,google
+2026-05-12,mato grosso do sul,nacional,1.75,157,8,0,google
+2026-05-12,mato grosso,nacional,7.25,200,9,0,google
+2026-05-12,para,nacional,0.42,141,2,0,google
+2026-05-12,paraiba,nacional,5.13,91,10,2,google
+2026-05-12,pernambuco,nacional,36.28,313,26,2,google
+2026-05-12,piaui,nacional,0.16,54,2,0,google
+2026-05-12,parana,nacional,119.41,1012,74,5,google
+2026-05-12,rio de janeiro,nacional,3.28,403,20,1,google
+2026-05-12,rio grande do norte,nacional,0.29,52,3,0,google
+2026-05-12,rio grande do sul,nacional,1.7,430,12,0,google
+2026-05-12,santa catarina,nacional,4.73,357,12,0,google
+2026-05-12,sao paulo,nacional,71.51,2220,117,6,google
+2026-05-12,ontario,internacional,0,2,0,0,google
+2026-05-12,ile-de-france,internacional,0,1,0,0,google
+2026-05-12,england,internacional,2.43,3,1,0,google
+2026-05-12,nagano,internacional,0.86,1,1,0,google
+2026-05-12,gifu,internacional,0.59,2,1,0,google
+2026-05-12,aichi,internacional,3.15,3,3,0,google
+2026-05-12,amapa,nacional,0,17,0,0,google
+2026-05-12,rondonia,nacional,1.06,60,4,0,google
+2026-05-12,roraima,nacional,1.23,24,3,0,google
+2026-05-12,sergipe,nacional,0.15,46,1,0,google
+2026-05-12,tocantins,nacional,0.54,44,2,0,google
+2026-05-12,acre,nacional,0,18,0,0,google
+2026-05-12,alto parana department,internacional,0,2,0,0,google
+2026-05-13,alagoas,nacional,0.14,54,2,0,google
+2026-05-13,amazonas,nacional,0.92,61,5,0,google
+2026-05-13,bahia,nacional,1.88,265,9,0,google
+2026-05-13,ceara,nacional,0.55,114,5,1,google
+2026-05-13,distrito federal,nacional,3.45,126,18,0,google
+2026-05-13,espirito santo,nacional,3.37,260,14,1,google
+2026-05-13,goias,nacional,2.22,233,12,1,google
+2026-05-13,maranhao,internacional,0.32,76,3,0,google
+2026-05-13,minas gerais,nacional,38.58,1066,53,7,google
+2026-05-13,mato grosso do sul,nacional,7.4,198,8,1,google
+2026-05-13,mato grosso,nacional,20.7,248,20,1,google
+2026-05-13,para,nacional,1.1,116,7,0,google
+2026-05-13,paraiba,nacional,2.41,89,5,1,google
+2026-05-13,pernambuco,nacional,21.19,296,18,1,google
+2026-05-13,piaui,nacional,0.08,33,1,0,google
+2026-05-13,parana,nacional,84.51,986,72,4,google
+2026-05-13,rio de janeiro,nacional,3.67,447,21,2,google
+2026-05-13,rio grande do norte,nacional,0.09,57,1,0,google
+2026-05-13,rio grande do sul,nacional,2.73,454,16,0,google
+2026-05-13,santa catarina,nacional,2.33,365,12,0,google
+2026-05-13,sao paulo,nacional,74.08,1793,115,6,google
+2026-05-13,new jersey,internacional,1.49,2,1,0,google
+2026-05-13,amapa,nacional,0.16,14,1,0,google
+2026-05-13,rondonia,nacional,1.47,46,3,1,google
+2026-05-13,roraima,nacional,0,11,0,0,google
+2026-05-13,sergipe,nacional,0.18,35,2,0,google
+2026-05-13,tocantins,nacional,0.72,31,2,1,google
+2026-05-13,acre,nacional,0,11,0,0,google
+2026-05-14,alagoas,nacional,1.05,121,2,0,google
+2026-05-14,amazonas,nacional,0.08,118,1,0,google
+2026-05-14,bahia,nacional,4.43,569,21,1,google
+2026-05-14,ceara,nacional,0.63,253,7,0,google
+2026-05-14,distrito federal,nacional,0.49,209,4,0,google
+2026-05-14,espirito santo,nacional,2.88,400,17,3,google
+2026-05-14,goias,nacional,2.3,446,12,0,google
+2026-05-14,maranhao,internacional,0.03,187,1,0,google
+2026-05-14,minas gerais,nacional,43.82,1753,62,3,google
+2026-05-14,mato grosso do sul,nacional,11.22,285,12,1,google
+2026-05-14,mato grosso,nacional,10.75,339,13,2,google
+2026-05-14,para,nacional,0.23,231,4,0,google
+2026-05-14,paraiba,nacional,1.11,138,2,1,google
+2026-05-14,pernambuco,nacional,24.23,483,23,2,google
+2026-05-14,piaui,nacional,0.6,82,1,1,google
+2026-05-14,parana,nacional,125.98,1490,91,9,google
+2026-05-14,rio de janeiro,nacional,4.55,670,27,1,google
+2026-05-14,rio grande do norte,nacional,1.51,120,4,2,google
+2026-05-14,rio grande do sul,nacional,1.55,640,13,0,google
+2026-05-14,santa catarina,nacional,5.38,564,16,1,google
+2026-05-14,sao paulo,nacional,101.54,2197,123,10,google
+2026-05-14,england,internacional,1.43,2,1,0,google
+2026-05-14,kanagawa,internacional,0,1,0,0,google
+2026-05-14,faro district,internacional,1,4,1,0,google
+2026-05-14,colorado,internacional,0,1,0,0,google
+2026-05-14,amapa,nacional,0.58,15,1,0,google
+2026-05-14,rondonia,nacional,0.22,108,4,0,google
+2026-05-14,roraima,nacional,0,15,0,0,google
+2026-05-14,sergipe,nacional,1.17,83,6,0,google
+2026-05-14,tocantins,nacional,0.5,74,4,1,google
+2026-05-14,acre,nacional,0,18,0,0,google
+2026-05-14,madrid,internacional,0,2,0,0,google
+2026-05-14,bie province,internacional,0,1,0,0,google
+2026-05-14,horta of valencia,internacional,1.54,1,1,0,google
+2026-05-14,los lagos department,internacional,0.67,2,1,0,google
+2026-05-15,alagoas,nacional,2.6,65,3,2,google
+2026-05-15,amazonas,nacional,1.15,78,3,1,google
+2026-05-15,bahia,nacional,2.68,393,10,1,google
+2026-05-15,ceara,nacional,1.12,171,5,0,google
+2026-05-15,distrito federal,nacional,2.48,150,6,1,google
+2026-05-15,espirito santo,nacional,0.74,298,8,0,google
+2026-05-15,goias,nacional,0.65,253,6,0,google
+2026-05-15,maranhao,internacional,0.01,108,0,0,google
+2026-05-15,minas gerais,nacional,53.66,1254,57,1,google
+2026-05-15,mato grosso do sul,nacional,19.7,276,14,2,google
+2026-05-15,mato grosso,nacional,16.99,292,17,0,google
+2026-05-15,para,nacional,1.08,187,5,0,google
+2026-05-15,paraiba,nacional,0.34,88,2,0,google
+2026-05-15,pernambuco,nacional,31.88,449,28,0,google
+2026-05-15,piaui,nacional,0.34,52,3,0,google
+2026-05-15,parana,nacional,163.94,1401,104,7,google
+2026-05-15,rio de janeiro,nacional,3.32,622,15,0,google
+2026-05-15,rio grande do norte,nacional,0.3,71,2,0,google
+2026-05-15,rio grande do sul,nacional,4.3,577,28,0,google
+2026-05-15,santa catarina,nacional,4.71,535,14,1,google
+2026-05-15,sao paulo,nacional,104.18,2139,139,8,google
+2026-05-15,guangdong province,internacional,0,1,0,0,google
+2026-05-15,catalonia,internacional,1.28,1,1,0,google
+2026-05-15,new york,internacional,0,2,0,0,google
+2026-05-15,amapa,nacional,0,14,0,0,google
+2026-05-15,rondonia,nacional,0.91,78,3,0,google
+2026-05-15,roraima,nacional,0.35,11,2,0,google
+2026-05-15,sergipe,nacional,0.17,60,1,0,google
+2026-05-15,tocantins,nacional,0,45,0,0,google
+2026-05-15,acre,nacional,0.11,9,1,0,google
+2026-05-15,dubai,internacional,0.6,1,1,0,google
+2026-05-16,taiwan,internacional,0.78,2,1,0,google
+2026-05-16,alagoas,nacional,0,48,0,0,google
+2026-05-16,amazonas,nacional,0.16,75,1,0,google
+2026-05-16,bahia,nacional,2.1,335,6,0,google
+2026-05-16,ceara,nacional,0.51,163,3,0,google
+2026-05-16,distrito federal,nacional,1.76,130,4,0,google
+2026-05-16,espirito santo,nacional,2.56,278,16,2,google
+2026-05-16,goias,nacional,2.35,251,10,0,google
+2026-05-16,maranhao,internacional,0.55,101,2,0,google
+2026-05-16,minas gerais,nacional,82.72,1403,71,7,google
+2026-05-16,mato grosso do sul,nacional,19.23,258,16,1,google
+2026-05-16,mato grosso,nacional,14.65,253,13,1,google
+2026-05-16,para,nacional,2.7,138,10,0,google
+2026-05-16,paraiba,nacional,0.31,102,2,0,google
+2026-05-16,pernambuco,nacional,28.41,338,24,1,google
+2026-05-16,piaui,nacional,1.06,30,5,0,google
+2026-05-16,parana,nacional,128.43,1160,101,9,google
+2026-05-16,rio de janeiro,nacional,3.74,514,23,1,google
+2026-05-16,rio grande do norte,nacional,0.47,84,5,0,google
+2026-05-16,rio grande do sul,nacional,5.25,566,26,3,google
+2026-05-16,santa catarina,nacional,4.5,454,21,0,google
+2026-05-16,sao paulo,nacional,250.84,2179,180,9,google
+2026-05-16,ile-de-france,internacional,0,1,0,0,google
+2026-05-16,amapa,nacional,0,16,0,0,google
+2026-05-16,rondonia,nacional,0.71,55,1,0,google
+2026-05-16,roraima,nacional,0.2,18,1,0,google
+2026-05-16,sergipe,nacional,0.51,59,2,0,google
+2026-05-16,tocantins,nacional,0.52,46,1,0,google
+2026-05-16,acre,nacional,0.96,21,1,0,google
+2026-05-16,alto parana department,internacional,0,1,0,0,google
+2026-05-17,french guiana,internacional,0.28,1,1,0,google
+2026-05-17,buenos aires province,internacional,0,1,0,0,google
+2026-05-17,alagoas,nacional,1.22,37,2,0,google
+2026-05-17,amazonas,nacional,0.15,44,1,0,google
+2026-05-17,bahia,nacional,2.77,211,12,1,google
+2026-05-17,ceara,nacional,1.01,98,4,0,google
+2026-05-17,distrito federal,nacional,1.94,79,8,0,google
+2026-05-17,espirito santo,nacional,7.01,201,17,0,google
+2026-05-17,goias,nacional,2.52,132,11,0,google
+2026-05-17,maranhao,internacional,0.25,34,1,0,google
+2026-05-17,minas gerais,nacional,69.13,760,58,9,google
+2026-05-17,mato grosso do sul,nacional,18.1,175,20,3,google
+2026-05-17,mato grosso,nacional,11.47,153,10,2,google
+2026-05-17,para,nacional,1.38,90,4,1,google
+2026-05-17,paraiba,nacional,1.47,54,4,0,google
+2026-05-17,pernambuco,nacional,25.03,223,18,1,google
+2026-05-17,piaui,nacional,0.31,25,1,0,google
+2026-05-17,parana,nacional,131.22,878,100,3,google
+2026-05-17,rio de janeiro,nacional,4.49,342,16,0,google
+2026-05-17,rio grande do norte,nacional,0.43,60,2,0,google
+2026-05-17,rio grande do sul,nacional,1.4,333,13,0,google
+2026-05-17,santa catarina,nacional,3.04,321,14,0,google
+2026-05-17,sao paulo,nacional,192.74,2034,175,10,google
+2026-05-17,massachusetts,internacional,2.28,1,1,0,google
+2026-05-17,amapa,nacional,0,9,0,0,google
+2026-05-17,rondonia,nacional,2.86,42,5,0,google
+2026-05-17,roraima,nacional,0,10,0,0,google
+2026-05-17,sergipe,nacional,0.04,34,1,1,google
+2026-05-17,tocantins,nacional,0.18,28,2,0,google
+2026-05-17,acre,nacional,0,10,0,0,google
+2026-05-17,essex,internacional,0.75,1,1,0,google
+2026-05-18,alagoas,nacional,0.01,33,0,0,google
+2026-05-18,amazonas,nacional,0.25,56,3,0,google
+2026-05-18,bahia,nacional,0.89,222,9,1,google
+2026-05-18,ceara,nacional,1.23,107,5,0,google
+2026-05-18,distrito federal,nacional,0.68,92,5,0,google
+2026-05-18,espirito santo,nacional,1.67,258,8,2,google
+2026-05-18,goias,nacional,1.55,166,6,1,google
+2026-05-18,maranhao,internacional,0.24,57,3,0,google
+2026-05-18,minas gerais,nacional,57.21,953,50,3,google
+2026-05-18,mato grosso do sul,nacional,14.9,215,16,1,google
+2026-05-18,mato grosso,nacional,16.32,247,17,2,google
+2026-05-18,para,nacional,0.56,117,4,0,google
+2026-05-18,paraiba,nacional,2.09,59,3,1,google
+2026-05-18,pernambuco,nacional,23.22,269,18,3,google
+2026-05-18,piaui,nacional,0,18,0,0,google
+2026-05-18,parana,nacional,126.92,1198,103,12,google
+2026-05-18,rio de janeiro,nacional,3.31,392,18,2,google
+2026-05-18,rio grande do norte,nacional,0.55,50,2,1,google
+2026-05-18,rio grande do sul,nacional,2.96,453,14,1,google
+2026-05-18,santa catarina,nacional,4.5,501,18,2,google
+2026-05-18,sao paulo,nacional,160.01,2000,146,10,google
+2026-05-18,rhineland-palatinate,internacional,0.86,1,1,0,google
+2026-05-18,galicia,internacional,0,1,0,0,google
+2026-05-18,england,internacional,0,1,0,0,google
+2026-05-18,lisbon,internacional,0,1,0,0,google
+2026-05-18,texas,internacional,0,1,0,0,google
+2026-05-18,amapa,nacional,0.25,11,1,0,google
+2026-05-18,rondonia,nacional,0.05,53,1,0,google
+2026-05-18,roraima,nacional,0,10,0,0,google
+2026-05-18,sergipe,nacional,0.02,35,0,0,google
+2026-05-18,tocantins,nacional,0.12,26,2,0,google
+2026-05-18,acre,nacional,0,18,0,0,google
+2026-05-18,alto parana department,internacional,0,1,0,0,google
+2026-05-18,luanda province,internacional,0,1,0,0,google
+2026-05-19,alagoas,nacional,0.7,64,4,0,google
+2026-05-19,amazonas,nacional,0.29,68,2,1,google
+2026-05-19,bahia,nacional,2.32,360,13,0,google
+2026-05-19,ceara,nacional,0.47,164,4,0,google
+2026-05-19,distrito federal,nacional,0.35,121,3,0,google
+2026-05-19,espirito santo,nacional,1.93,289,9,0,google
+2026-05-19,goias,nacional,3.62,279,13,0,google
+2026-05-19,maranhao,internacional,2.11,126,6,0,google
+2026-05-19,minas gerais,nacional,56.41,1277,79,5,google
+2026-05-19,mato grosso do sul,nacional,11.72,221,14,2,google
+2026-05-19,mato grosso,nacional,14.59,260,11,2,google
+2026-05-19,para,nacional,2.17,220,10,1,google
+2026-05-19,paraiba,nacional,0.71,110,5,0,google
+2026-05-19,pernambuco,nacional,15.4,319,15,1,google
+2026-05-19,piaui,nacional,0.98,57,4,0,google
+2026-05-19,parana,nacional,118.13,1283,99,10,google
+2026-05-19,rio de janeiro,nacional,5.72,527,25,3,google
+2026-05-19,rio grande do norte,nacional,1.3,78,6,1,google
+2026-05-19,rio grande do sul,nacional,2.74,487,15,0,google
+2026-05-19,santa catarina,nacional,2.67,513,15,0,google
+2026-05-19,sao paulo,nacional,163.45,2186,131,4,google
+2026-05-19,ontario,internacional,0,1,0,0,google
+2026-05-19,england,internacional,1.63,1,1,1,google
+2026-05-19,amapa,nacional,1.15,25,4,2,google
+2026-05-19,rondonia,nacional,0.06,66,1,0,google
+2026-05-19,roraima,nacional,0,16,0,0,google
+2026-05-19,sergipe,nacional,0.54,70,3,0,google
+2026-05-19,tocantins,nacional,1.07,64,4,1,google
+2026-05-19,acre,nacional,0,5,0,0,google
+2026-05-19,amambay department,internacional,1.22,1,1,0,google
+2026-05-20,alagoas,nacional,0.11,77,2,0,google
+2026-05-20,amazonas,nacional,0,71,0,0,google
+2026-05-20,bahia,nacional,2.94,460,10,1,google
+2026-05-20,ceara,nacional,1.18,202,7,1,google
+2026-05-20,distrito federal,nacional,0.69,214,3,0,google
+2026-05-20,espirito santo,nacional,0.79,286,10,0,google
+2026-05-20,goias,nacional,1.8,289,7,1,google
+2026-05-20,maranhao,internacional,0.18,147,3,0,google
+2026-05-20,minas gerais,nacional,49.3,1466,61,3,google
+2026-05-20,mato grosso do sul,nacional,19.05,279,21,2,google
+2026-05-20,mato grosso,nacional,9.05,313,8,0,google
+2026-05-20,para,nacional,0.94,211,8,1,google
+2026-05-20,paraiba,nacional,1,136,4,0,google
+2026-05-20,pernambuco,nacional,16.77,372,15,1,google
+2026-05-20,piaui,nacional,0.04,57,1,0,google
+2026-05-20,parana,nacional,93.81,1268,78,9,google
+2026-05-20,rio de janeiro,nacional,2.11,654,17,0,google
+2026-05-20,rio grande do norte,nacional,0.79,92,3,0,google
+2026-05-20,rio grande do sul,nacional,1.87,555,16,0,google
+2026-05-20,santa catarina,nacional,3.84,562,11,0,google
+2026-05-20,sao paulo,nacional,137.14,2435,156,10,google
+2026-05-20,ile-de-france,internacional,0.88,1,1,0,google
+2026-05-20,hyogo,internacional,0,1,0,0,google
+2026-05-20,amapa,nacional,0.35,19,1,0,google
+2026-05-20,rondonia,nacional,0.12,68,2,0,google
+2026-05-20,roraima,nacional,0.73,24,3,0,google
+2026-05-20,sergipe,nacional,0.17,61,2,0,google
+2026-05-20,tocantins,nacional,0.86,64,6,0,google
+2026-05-20,acre,nacional,0,14,0,0,google
+2026-05-20,county dublin,internacional,1.48,2,1,0,google
+2026-05-20,rosario department,internacional,0,2,0,0,google
+2026-05-21,alagoas,nacional,0.44,53,2,0,google
+2026-05-21,amazonas,nacional,0.67,81,2,0,google
+2026-05-21,bahia,nacional,4.13,323,14,1,google
+2026-05-21,ceara,nacional,0.61,134,6,0,google
+2026-05-21,distrito federal,nacional,0.74,109,1,0,google
+2026-05-21,espirito santo,nacional,4.98,272,12,1,google
+2026-05-21,goias,nacional,2.3,233,11,0,google
+2026-05-21,maranhao,internacional,3.71,98,9,1,google
+2026-05-21,minas gerais,nacional,70.99,1192,64,2,google
+2026-05-21,mato grosso do sul,nacional,6.62,209,8,0,google
+2026-05-21,mato grosso,nacional,20.3,263,16,0,google
+2026-05-21,para,nacional,3.37,157,9,1,google
+2026-05-21,paraiba,nacional,0.54,106,2,0,google
+2026-05-21,pernambuco,nacional,36.26,366,29,3,google
+2026-05-21,piaui,nacional,0,39,0,0,google
+2026-05-21,parana,nacional,108.06,1216,99,8,google
+2026-05-21,rio de janeiro,nacional,2.85,462,19,1,google
+2026-05-21,rio grande do norte,nacional,0.12,66,1,0,google
+2026-05-21,rio grande do sul,nacional,1.99,527,14,0,google
+2026-05-21,santa catarina,nacional,5.09,424,10,0,google
+2026-05-21,sao paulo,nacional,158.23,1998,133,14,google
+2026-05-21,ontario,internacional,2.49,2,1,0,google
+2026-05-21,amapa,nacional,0,5,0,0,google
+2026-05-21,rondonia,nacional,0,50,0,0,google
+2026-05-21,roraima,nacional,0.16,14,1,0,google
+2026-05-21,sergipe,nacional,0,50,0,0,google
+2026-05-21,tocantins,nacional,0.11,49,1,0,google
+2026-05-21,acre,nacional,0.27,13,1,0,google
+2026-05-21,murcia,internacional,0,2,0,0,google
+2026-05-22,alagoas,nacional,0.21,99,1,0,google
+2026-05-22,amazonas,nacional,0.43,79,1,0,google
+2026-05-22,bahia,nacional,3.61,524,19,0,google
+2026-05-22,ceara,nacional,0.79,253,7,0,google
+2026-05-22,distrito federal,nacional,0.01,148,0,0,google
+2026-05-22,espirito santo,nacional,3.33,352,22,1,google
+2026-05-22,goias,nacional,1.34,281,6,0,google
+2026-05-22,maranhao,internacional,0.91,187,3,0,google
+2026-05-22,minas gerais,nacional,51.35,1504,69,7,google
+2026-05-22,mato grosso do sul,nacional,21.47,361,20,0,google
+2026-05-22,mato grosso,nacional,10.74,267,11,2,google
+2026-05-22,para,nacional,1.59,230,5,0,google
+2026-05-22,paraiba,nacional,1.63,123,5,0,google
+2026-05-22,pernambuco,nacional,23.31,450,23,1,google
+2026-05-22,piaui,nacional,0.39,68,1,0,google
+2026-05-22,parana,nacional,158.61,1639,83,3,google
+2026-05-22,rio de janeiro,nacional,5.65,597,24,0,google
+2026-05-22,rio grande do norte,nacional,0.32,126,2,0,google
+2026-05-22,rio grande do sul,nacional,2.91,651,19,0,google
+2026-05-22,santa catarina,nacional,5.64,649,17,3,google
+2026-05-22,sao paulo,nacional,142.19,2406,147,7,google
+2026-05-22,canton of bern,internacional,0,1,0,0,google
+2026-05-22,provence-alpes-cote d'azur,internacional,0,2,0,0,google
+2026-05-22,shiga,internacional,0,2,0,0,google
+2026-05-22,federal territory of kuala lumpur,internacional,0,2,0,0,google
+2026-05-22,california,internacional,0,1,0,0,google
+2026-05-22,amapa,nacional,0,22,0,0,google
+2026-05-22,rondonia,nacional,0.17,80,1,0,google
+2026-05-22,roraima,nacional,1.04,41,2,0,google
+2026-05-22,sergipe,nacional,0,76,0,0,google
+2026-05-22,tocantins,nacional,1.5,85,3,0,google
+2026-05-22,acre,nacional,0.01,18,0,0,google
+2026-05-22,atacama,internacional,1.15,1,1,0,google
+2026-05-22,somerset,internacional,0,1,0,0,google
+2026-05-23,alagoas,nacional,0.3,59,2,0,google
+2026-05-23,amazonas,nacional,0.26,45,2,0,google
+2026-05-23,bahia,nacional,2.2,284,9,1,google
+2026-05-23,ceara,nacional,0.34,126,6,0,google
+2026-05-23,distrito federal,nacional,0.42,74,3,0,google
+2026-05-23,espirito santo,nacional,2.96,216,13,0,google
+2026-05-23,goias,nacional,0.21,187,4,0,google
+2026-05-23,maranhao,internacional,0.45,75,1,0,google
+2026-05-23,minas gerais,nacional,57.42,1054,59,4,google
+2026-05-23,mato grosso do sul,nacional,11.96,262,14,1,google
+2026-05-23,mato grosso,nacional,11.46,220,14,0,google
+2026-05-23,para,nacional,1.02,145,8,0,google
+2026-05-23,paraiba,nacional,0.21,91,5,0,google
+2026-05-23,pernambuco,nacional,13.86,309,20,0,google
+2026-05-23,piaui,nacional,0.35,37,1,0,google
+2026-05-23,parana,nacional,105.56,1034,81,7,google
+2026-05-23,rio de janeiro,nacional,3.77,423,18,0,google
+2026-05-23,rio grande do norte,nacional,0.88,63,3,0,google
+2026-05-23,rio grande do sul,nacional,2.37,432,14,1,google
+2026-05-23,santa catarina,nacional,6.22,437,13,0,google
+2026-05-23,sao paulo,nacional,145.43,1962,164,16,google
+2026-05-23,amapa,nacional,0,13,0,0,google
+2026-05-23,rondonia,nacional,0.22,56,2,1,google
+2026-05-23,roraima,nacional,0,8,0,0,google
+2026-05-23,sergipe,nacional,0.45,47,2,0,google
+2026-05-23,tocantins,nacional,0.85,34,3,1,google
+2026-05-23,acre,nacional,0.41,14,2,0,google
+2026-05-23,rocha department,internacional,0.53,2,1,0,google
+2026-05-23,maputo,internacional,0,1,0,0,google
+2026-05-24,alagoas,nacional,0.02,62,0,0,google
+2026-05-24,amazonas,nacional,0.56,78,3,0,google
+2026-05-24,bahia,nacional,4.16,461,15,0,google
+2026-05-24,ceara,nacional,1.3,172,5,1,google
+2026-05-24,distrito federal,nacional,1.41,116,4,0,google
+2026-05-24,espirito santo,nacional,4.3,284,12,0,google
+2026-05-24,goias,nacional,2.1,258,13,1,google
+2026-05-24,maranhao,internacional,1.51,137,6,1,google
+2026-05-24,minas gerais,nacional,89.51,1386,89,8,google
+2026-05-24,mato grosso do sul,nacional,14.05,212,13,0,google
+2026-05-24,mato grosso,nacional,7.23,254,7,0,google
+2026-05-24,para,nacional,2.63,239,8,0,google
+2026-05-24,paraiba,nacional,1.09,118,7,0,google
+2026-05-24,pernambuco,nacional,19.25,354,17,0,google
+2026-05-24,piaui,nacional,0.13,58,1,0,google
+2026-05-24,parana,nacional,129.74,1166,112,9,google
+2026-05-24,rio de janeiro,nacional,4.36,464,14,0,google
+2026-05-24,rio grande do norte,nacional,1.19,97,2,0,google
+2026-05-24,rio grande do sul,nacional,7.12,495,23,0,google
+2026-05-24,santa catarina,nacional,5.04,561,23,0,google
+2026-05-24,sao paulo,nacional,147.9,2024,160,14,google
+2026-05-24,catalonia,internacional,0,1,0,0,google
+2026-05-24,england,internacional,0,4,0,0,google
+2026-05-24,guarda district,internacional,0,1,0,0,google
+2026-05-24,amapa,nacional,0,17,0,0,google
+2026-05-24,rondonia,nacional,2.5,73,6,0,google
+2026-05-24,roraima,nacional,0,12,0,0,google
+2026-05-24,sergipe,nacional,0.4,69,3,0,google
+2026-05-24,tocantins,nacional,0.1,52,1,0,google
+2026-05-24,acre,nacional,0,1,0,0,google
+2026-05-24,wallonia,internacional,0,1,0,0,google
+2026-05-24,comarca metropolitana de sevilla,internacional,0,1,0,0,google
+2026-05-25,alagoas,nacional,0.09,32,0,0,google
+2026-05-25,amazonas,nacional,0.44,23,1,0,google
+2026-05-25,bahia,nacional,1.78,144,10,0,google
+2026-05-25,ceara,nacional,0.35,75,2,0,google
+2026-05-25,distrito federal,nacional,3.46,60,5,0,google
+2026-05-25,espirito santo,nacional,0.89,98,9,0,google
+2026-05-25,goias,nacional,1.19,82,9,0,google
+2026-05-25,maranhao,internacional,0.51,40,1,0,google
+2026-05-25,minas gerais,nacional,66.44,633,54,6,google
+2026-05-25,mato grosso do sul,nacional,12.91,157,15,3,google
+2026-05-25,mato grosso,nacional,6.52,168,9,1,google
+2026-05-25,para,nacional,0.45,65,5,0,google
+2026-05-25,paraiba,nacional,2.36,45,3,0,google
+2026-05-25,pernambuco,nacional,4.03,211,8,0,google
+2026-05-25,piaui,nacional,1.71,15,1,0,google
+2026-05-25,parana,nacional,100.61,774,76,4,google
+2026-05-25,rio de janeiro,nacional,2.91,216,10,0,google
+2026-05-25,rio grande do norte,nacional,0.14,44,2,0,google
+2026-05-25,rio grande do sul,nacional,1.31,223,13,0,google
+2026-05-25,santa catarina,nacional,5.69,233,16,0,google
+2026-05-25,sao paulo,nacional,104.14,965,96,9,google
+2026-05-25,quebec,internacional,0,1,0,0,google
+2026-05-25,shizuoka,internacional,1.75,1,1,0,google
+2026-05-25,amapa,nacional,0.21,4,2,0,google
+2026-05-25,rondonia,nacional,1.24,27,4,1,google
+2026-05-25,roraima,nacional,0.1,6,1,0,google
+2026-05-25,sergipe,nacional,1.25,19,3,0,google
+2026-05-25,tocantins,nacional,0.24,15,3,0,google
+2026-05-25,acre,nacional,0.07,6,0,0,google
+2026-05-26,buenos aires,nacional,0,2,0,0,google
+2026-05-26,alagoas,nacional,0,15,0,0,google
+2026-05-26,amazonas,nacional,0.48,17,4,0,google
+2026-05-26,bahia,nacional,2.57,43,5,1,google
+2026-05-26,ceara,nacional,0.22,17,1,0,google
+2026-05-26,distrito federal,nacional,0,12,0,0,google
+2026-05-26,espirito santo,nacional,2.49,47,4,0,google
+2026-05-26,goias,nacional,0.16,40,2,0,google
+2026-05-26,maranhao,internacional,0.92,23,2,0,google
+2026-05-26,minas gerais,nacional,47.4,282,35,2,google
+2026-05-26,mato grosso do sul,nacional,10.42,84,7,0,google
+2026-05-26,mato grosso,nacional,2.89,62,3,0,google
+2026-05-26,para,nacional,0.44,24,2,0,google
+2026-05-26,paraiba,nacional,0.36,19,2,0,google
+2026-05-26,pernambuco,nacional,10.49,70,10,0,google
+2026-05-26,piaui,nacional,0.01,3,0,0,google
+2026-05-26,parana,nacional,70.72,420,54,2,google
+2026-05-26,rio de janeiro,nacional,0.73,84,10,0,google
+2026-05-26,rio grande do norte,nacional,0,15,0,0,google
+2026-05-26,rio grande do sul,nacional,1.01,91,8,1,google
+2026-05-26,santa catarina,nacional,1.77,89,6,0,google
+2026-05-26,sao paulo,nacional,83.37,574,74,6,google
+2026-05-26,amapa,nacional,0,2,0,0,google
+2026-05-26,rondonia,nacional,0,10,0,0,google
+2026-05-26,roraima,nacional,0,3,0,0,google
+2026-05-26,sergipe,nacional,0,2,0,0,google
+2026-05-26,tocantins,nacional,0.64,3,1,0,google
+2026-05-26,acre,nacional,0,6,0,0,google
+2026-05-27,alagoas,nacional,0.83,12,2,0,google
+2026-05-27,amazonas,nacional,0.44,15,1,0,google
+2026-05-27,bahia,nacional,1.84,81,5,0,google
+2026-05-27,ceara,nacional,0.06,27,2,0,google
+2026-05-27,distrito federal,nacional,0.04,24,1,0,google
+2026-05-27,espirito santo,nacional,0.63,71,4,1,google
+2026-05-27,goias,nacional,0.09,53,2,0,google
+2026-05-27,maranhao,internacional,0,21,0,0,google
+2026-05-27,minas gerais,nacional,30.9,305,25,0,google
+2026-05-27,mato grosso do sul,nacional,6.41,66,4,0,google
+2026-05-27,mato grosso,nacional,5.1,95,7,0,google
+2026-05-27,para,nacional,0.65,34,4,1,google
+2026-05-27,paraiba,nacional,1.55,36,2,0,google
+2026-05-27,pernambuco,nacional,2.56,81,3,0,google
+2026-05-27,piaui,nacional,0,9,0,0,google
+2026-05-27,parana,nacional,91.79,338,43,5,google
+2026-05-27,rio de janeiro,nacional,0.47,90,5,0,google
+2026-05-27,rio grande do norte,nacional,0.94,20,1,0,google
+2026-05-27,rio grande do sul,nacional,0.7,130,7,0,google
+2026-05-27,santa catarina,nacional,1.21,108,10,0,google
+2026-05-27,sao paulo,nacional,46.41,578,62,3,google
+2026-05-27,amapa,nacional,0,2,0,0,google
+2026-05-27,rondonia,nacional,0,15,0,0,google
+2026-05-27,roraima,nacional,0,5,0,0,google
+2026-05-27,sergipe,nacional,0,7,0,0,google
+2026-05-27,tocantins,nacional,0.7,15,2,0,google
+2026-05-27,acre,nacional,0,2,0,0,google
+2026-05-28,hong kong,internacional,0,1,0,0,google
+2026-05-28,alagoas,nacional,1.8,25,5,2,google
+2026-05-28,amazonas,nacional,0.5,25,3,0,google
+2026-05-28,bahia,nacional,0.91,103,7,0,google
+2026-05-28,ceara,nacional,1.21,42,4,0,google
+2026-05-28,distrito federal,nacional,0.62,29,2,1,google
+2026-05-28,espirito santo,nacional,0.04,65,1,0,google
+2026-05-28,goias,nacional,0,32,0,0,google
+2026-05-28,maranhao,internacional,0.18,32,2,0,google
+2026-05-28,minas gerais,nacional,28.75,310,31,1,google
+2026-05-28,mato grosso do sul,nacional,0.35,76,4,1,google
+2026-05-28,mato grosso,nacional,9.55,75,7,1,google
+2026-05-28,para,nacional,0.46,45,5,0,google
+2026-05-28,paraiba,nacional,0,29,0,0,google
+2026-05-28,pernambuco,nacional,7.38,122,12,1,google
+2026-05-28,piaui,nacional,0,15,0,0,google
+2026-05-28,parana,nacional,54.27,302,43,9,google
+2026-05-28,rio de janeiro,nacional,0.17,84,2,0,google
+2026-05-28,rio grande do norte,nacional,0.18,26,1,0,google
+2026-05-28,rio grande do sul,nacional,0.4,99,5,1,google
+2026-05-28,santa catarina,nacional,0.4,114,2,0,google
+2026-05-28,sao paulo,nacional,50.31,661,65,5,google
+2026-05-28,amapa,nacional,0,6,0,0,google
+2026-05-28,rondonia,nacional,0,9,0,0,google
+2026-05-28,roraima,nacional,0,2,0,0,google
+2026-05-28,sergipe,nacional,0.04,8,1,0,google
+2026-05-28,tocantins,nacional,0.28,7,1,0,google
+2026-05-28,acre,nacional,0.08,1,1,0,google
+2026-05-29,alagoas,nacional,0.51,21,2,1,google
+2026-05-29,amazonas,nacional,0,17,0,0,google
+2026-05-29,bahia,nacional,0.46,73,4,0,google
+2026-05-29,ceara,nacional,0,29,0,0,google
+2026-05-29,distrito federal,nacional,0.6,36,5,1,google
+2026-05-29,espirito santo,nacional,1.21,87,10,0,google
+2026-05-29,goias,nacional,0.44,57,2,0,google
+2026-05-29,maranhao,internacional,0.23,18,2,0,google
+2026-05-29,minas gerais,nacional,16.67,298,22,0,google
+2026-05-29,mato grosso do sul,nacional,2.41,74,4,1,google
+2026-05-29,mato grosso,nacional,5.83,58,8,0,google
+2026-05-29,para,nacional,0,37,0,0,google
+2026-05-29,paraiba,nacional,0,23,0,0,google
+2026-05-29,pernambuco,nacional,8.09,76,11,0,google
+2026-05-29,piaui,nacional,0,11,0,0,google
+2026-05-29,parana,nacional,32.2,361,35,4,google
+2026-05-29,rio de janeiro,nacional,0.47,94,7,0,google
+2026-05-29,rio grande do norte,nacional,0,11,0,0,google
+2026-05-29,rio grande do sul,nacional,0.7,171,11,0,google
+2026-05-29,santa catarina,nacional,1.1,148,7,0,google
+2026-05-29,sao paulo,nacional,52.17,674,68,6,google
+2026-05-29,aichi,internacional,0.86,1,1,0,google
+2026-05-29,amapa,nacional,0,3,0,0,google
+2026-05-29,rondonia,nacional,0,7,0,0,google
+2026-05-29,roraima,nacional,0,2,0,0,google
+2026-05-29,sergipe,nacional,0,7,0,0,google
+2026-05-29,tocantins,nacional,0.21,18,2,0,google
+2026-05-29,acre,nacional,0,3,0,0,google
+2026-05-30,alagoas,nacional,0,17,0,0,google
+2026-05-30,amazonas,nacional,0,12,0,0,google
+2026-05-30,bahia,nacional,1.08,84,4,0,google
+2026-05-30,ceara,nacional,0,34,0,0,google
+2026-05-30,distrito federal,nacional,0.45,22,4,1,google
+2026-05-30,espirito santo,nacional,3.07,43,4,0,google
+2026-05-30,goias,nacional,0.1,29,2,0,google
+2026-05-30,maranhao,internacional,0,26,0,0,google
+2026-05-30,minas gerais,nacional,33.47,318,34,3,google
+2026-05-30,mato grosso do sul,nacional,3.55,64,6,0,google
+2026-05-30,mato grosso,nacional,0.74,67,2,0,google
+2026-05-30,para,nacional,1.12,34,5,0,google
+2026-05-30,paraiba,nacional,0.27,32,1,0,google
+2026-05-30,pernambuco,nacional,7.48,86,8,0,google
+2026-05-30,piaui,nacional,0,7,0,0,google
+2026-05-30,parana,nacional,28.76,403,30,3,google
+2026-05-30,rio de janeiro,nacional,0.06,51,2,0,google
+2026-05-30,rio grande do norte,nacional,0,10,0,0,google
+2026-05-30,rio grande do sul,nacional,0.94,81,5,0,google
+2026-05-30,santa catarina,nacional,1.28,82,2,0,google
+2026-05-30,sao paulo,nacional,39.34,547,49,4,google
+2026-05-30,rondonia,nacional,0,15,0,0,google
+2026-05-30,roraima,nacional,0,2,0,0,google
+2026-05-30,sergipe,nacional,1.03,5,2,0,google
+2026-05-30,tocantins,nacional,0,9,0,0,google
+2026-05-30,acre,nacional,0,2,0,0,google
+2026-05-30,alto parana department,internacional,0,1,0,0,google
+2026-05-31,alagoas,nacional,0.23,20,2,0,google
+2026-05-31,amazonas,nacional,0.04,6,1,0,google
+2026-05-31,bahia,nacional,1.04,89,7,0,google
+2026-05-31,ceara,nacional,0.01,28,0,0,google
+2026-05-31,distrito federal,nacional,0.01,26,0,0,google
+2026-05-31,espirito santo,nacional,1.44,70,6,1,google
+2026-05-31,goias,nacional,0.5,51,4,0,google
+2026-05-31,maranhao,internacional,0,25,0,0,google
+2026-05-31,minas gerais,nacional,24.28,472,29,4,google
+2026-05-31,mato grosso do sul,nacional,3.89,86,4,0,google
+2026-05-31,mato grosso,nacional,4.69,96,7,0,google
+2026-05-31,para,nacional,2.43,33,3,0,google
+2026-05-31,paraiba,nacional,0,11,0,0,google
+2026-05-31,pernambuco,nacional,8.49,106,8,1,google
+2026-05-31,piaui,nacional,0,1,0,0,google
+2026-05-31,parana,nacional,65.55,647,57,3,google
+2026-05-31,rio de janeiro,nacional,1.63,123,13,0,google
+2026-05-31,rio grande do norte,nacional,0,12,0,0,google
+2026-05-31,rio grande do sul,nacional,0.28,152,4,0,google
+2026-05-31,santa catarina,nacional,1.4,128,5,0,google
+2026-05-31,sao paulo,nacional,54.38,861,74,9,google
+2026-05-31,north rhine-westphalia,internacional,0,1,0,0,google
+2026-05-31,amapa,nacional,0,2,0,0,google
+2026-05-31,rondonia,nacional,0.04,17,1,0,google
+2026-05-31,roraima,nacional,0,5,0,0,google
+2026-05-31,sergipe,nacional,0.45,8,2,0,google
+2026-05-31,tocantins,nacional,0.12,13,1,0,google
+2026-05-31,acre,nacional,0,4,0,0,google
+2026-06-01,alagoas,nacional,2.23,84,6,0,google
+2026-06-01,amazonas,nacional,0.19,64,2,0,google
+2026-06-01,bahia,nacional,3.97,376,14,1,google
+2026-06-01,ceara,nacional,1.03,174,5,0,google
+2026-06-01,distrito federal,nacional,0.44,99,5,0,google
+2026-06-01,espirito santo,nacional,2.09,220,9,2,google
+2026-06-01,goias,nacional,3.88,212,13,0,google
+2026-06-01,maranhao,internacional,1.31,147,8,0,google
+2026-06-01,minas gerais,nacional,61,1046,62,2,google
+2026-06-01,mato grosso do sul,nacional,8.13,192,7,2,google
+2026-06-01,mato grosso,nacional,15.08,202,16,0,google
+2026-06-01,para,nacional,2.12,147,8,1,google
+2026-06-01,paraiba,nacional,1.23,113,4,0,google
+2026-06-01,pernambuco,nacional,12.74,326,17,1,google
+2026-06-01,piaui,nacional,1.18,51,5,0,google
+2026-06-01,parana,nacional,108.9,1101,82,5,google
+2026-06-01,rio de janeiro,nacional,3.02,404,11,0,google
+2026-06-01,rio grande do norte,nacional,0.33,60,1,0,google
+2026-06-01,rio grande do sul,nacional,1.47,451,12,0,google
+2026-06-01,santa catarina,nacional,4.17,460,11,1,google
+2026-06-01,sao paulo,nacional,111.57,1669,126,13,google
+2026-06-01,amapa,nacional,0,6,0,0,google
+2026-06-01,rondonia,nacional,0.83,62,3,0,google
+2026-06-01,roraima,nacional,0.45,21,1,0,google
+2026-06-01,sergipe,nacional,0.35,33,2,0,google
+2026-06-01,tocantins,nacional,0,46,0,0,google
+2026-06-01,acre,nacional,0.39,12,2,0,google
+2026-06-01,escobar partido,internacional,0,1,0,0,google
+2026-06-01,donegal,internacional,0,1,0,0,google
+2026-06-02,buenos aires,nacional,0,2,0,0,google
+2026-06-02,alagoas,nacional,0.36,33,3,0,google
+2026-06-02,amazonas,nacional,0,48,0,0,google
+2026-06-02,bahia,nacional,1.49,227,7,2,google
+2026-06-02,ceara,nacional,0.16,98,2,0,google
+2026-06-02,distrito federal,nacional,0.36,90,4,0,google
+2026-06-02,espirito santo,nacional,4.1,178,7,0,google
+2026-06-02,goias,nacional,1.06,138,5,0,google
+2026-06-02,maranhao,internacional,0,55,0,0,google
+2026-06-02,minas gerais,nacional,47.18,847,46,3,google
+2026-06-02,mato grosso do sul,nacional,11.25,198,13,2,google
+2026-06-02,mato grosso,nacional,7.33,204,10,0,google
+2026-06-02,para,nacional,0.27,99,4,0,google
+2026-06-02,paraiba,nacional,0,55,0,0,google
+2026-06-02,pernambuco,nacional,16.48,222,14,3,google
+2026-06-02,piaui,nacional,0,30,0,0,google
+2026-06-02,parana,nacional,119.73,813,85,10,google
+2026-06-02,rio de janeiro,nacional,1.72,316,13,1,google
+2026-06-02,rio grande do norte,nacional,0.08,44,2,0,google
+2026-06-02,rio grande do sul,nacional,4.7,340,16,2,google
+2026-06-02,santa catarina,nacional,1.37,327,10,0,google
+2026-06-02,sao paulo,nacional,111.74,1464,116,17,google
+2026-06-02,amapa,nacional,0,10,0,0,google
+2026-06-02,rondonia,nacional,0.4,48,3,1,google
+2026-06-02,roraima,nacional,0.25,14,1,0,google
+2026-06-02,sergipe,nacional,0.05,38,1,0,google
+2026-06-02,tocantins,nacional,0,26,0,0,google
+2026-06-02,acre,nacional,0.07,10,1,0,google
+2026-06-02,comuna 2,internacional,0,1,0,0,google
+2026-06-03,alagoas,nacional,1.76,105,4,0,google
+2026-06-03,amazonas,nacional,0.47,111,5,1,google
+2026-06-03,bahia,nacional,2.46,609,12,1,google
+2026-06-03,ceara,nacional,1.47,268,5,1,google
+2026-06-03,distrito federal,nacional,1.45,192,7,0,google
+2026-06-03,espirito santo,nacional,1.14,335,9,1,google
+2026-06-03,goias,nacional,1.2,350,9,2,google
+2026-06-03,maranhao,internacional,0.92,194,5,0,google
+2026-06-03,minas gerais,nacional,66.53,1439,83,12,google
+2026-06-03,mato grosso do sul,nacional,13.19,311,16,0,google
+2026-06-03,mato grosso,nacional,8.19,340,16,1,google
+2026-06-03,para,nacional,2.14,288,10,2,google
+2026-06-03,paraiba,nacional,0.91,124,5,0,google
+2026-06-03,pernambuco,nacional,20.29,488,22,2,google
+2026-06-03,piaui,nacional,1.26,82,5,1,google
+2026-06-03,parana,nacional,105.49,1389,88,11,google
+2026-06-03,rio de janeiro,nacional,3.48,624,15,1,google
+2026-06-03,rio grande do norte,nacional,0.5,131,2,0,google
+2026-06-03,rio grande do sul,nacional,2.5,721,18,1,google
+2026-06-03,santa catarina,nacional,8.78,627,18,2,google
+2026-06-03,sao paulo,nacional,118.04,2170,117,21,google
+2026-06-03,lisbon,internacional,0,1,0,0,google
+2026-06-03,setubal,internacional,0.94,1,1,1,google
+2026-06-03,amapa,nacional,0.15,21,1,0,google
+2026-06-03,rondonia,nacional,0.53,121,4,0,google
+2026-06-03,roraima,nacional,0.34,21,1,0,google
+2026-06-03,sergipe,nacional,0.13,78,1,0,google
+2026-06-03,tocantins,nacional,0.52,100,2,1,google
+2026-06-03,acre,nacional,0.02,29,0,0,google
+2026-06-04,alagoas,nacional,0.59,55,2,0,google
+2026-06-04,amazonas,nacional,0.17,54,1,0,google
+2026-06-04,bahia,nacional,3.08,316,12,2,google
+2026-06-04,ceara,nacional,1.28,102,5,0,google
+2026-06-04,distrito federal,nacional,1.92,84,6,1,google
+2026-06-04,espirito santo,nacional,4.49,241,14,0,google
+2026-06-04,goias,nacional,1.65,195,10,1,google
+2026-06-04,maranhao,internacional,1.04,78,1,0,google
+2026-06-04,minas gerais,nacional,68.77,884,73,5,google
+2026-06-04,mato grosso do sul,nacional,7.3,203,8,1,google
+2026-06-04,mato grosso,nacional,20.9,277,18,1,google
+2026-06-04,para,nacional,1.08,128,4,0,google
+2026-06-04,paraiba,nacional,1.37,69,3,0,google
+2026-06-04,pernambuco,nacional,14.63,235,13,1,google
+2026-06-04,piaui,nacional,1.5,39,4,0,google
+2026-06-04,parana,nacional,87.92,954,71,4,google
+2026-06-04,rio de janeiro,nacional,3.07,419,13,0,google
+2026-06-04,rio grande do norte,nacional,1.13,51,4,1,google
+2026-06-04,rio grande do sul,nacional,3.22,427,24,2,google
+2026-06-04,santa catarina,nacional,6.04,438,28,2,google
+2026-06-04,sao paulo,nacional,104.09,1350,115,16,google
+2026-06-04,faro district,internacional,0,1,0,0,google
+2026-06-04,amapa,nacional,0,5,0,0,google
+2026-06-04,rondonia,nacional,0.84,66,5,1,google
+2026-06-04,roraima,nacional,0,19,0,0,google
+2026-06-04,sergipe,nacional,0.06,35,1,0,google
+2026-06-04,tocantins,nacional,0.02,38,0,0,google
+2026-06-04,acre,nacional,0,10,0,0,google
+2026-06-05,alagoas,nacional,0.2,96,4,0,google
+2026-06-05,amazonas,nacional,0.22,66,2,0,google
+2026-06-05,bahia,nacional,2.44,314,12,3,google
+2026-06-05,ceara,nacional,0.49,176,5,0,google
+2026-06-05,distrito federal,nacional,1.01,99,7,1,google
+2026-06-05,espirito santo,nacional,0.92,186,5,0,google
+2026-06-05,goias,nacional,2.01,207,10,0,google
+2026-06-05,maranhao,internacional,0.79,109,2,0,google
+2026-06-05,minas gerais,nacional,66.9,784,54,2,google
+2026-06-05,mato grosso do sul,nacional,11.19,197,16,2,google
+2026-06-05,mato grosso,nacional,19.17,240,19,3,google
+2026-06-05,para,nacional,0.51,154,6,0,google
+2026-06-05,paraiba,nacional,0.95,79,2,0,google
+2026-06-05,pernambuco,nacional,9.89,275,14,0,google
+2026-06-05,piaui,nacional,0.1,60,2,0,google
+2026-06-05,parana,nacional,123.21,841,77,12,google
+2026-06-05,rio de janeiro,nacional,5.46,337,21,1,google
+2026-06-05,rio grande do norte,nacional,0.21,60,3,0,google
+2026-06-05,rio grande do sul,nacional,1.77,362,16,1,google
+2026-06-05,santa catarina,nacional,6.24,317,22,0,google
+2026-06-05,sao paulo,nacional,142.04,1299,137,13,google
+2026-06-05,faro district,internacional,0.68,2,1,1,google
+2026-06-05,new jersey,internacional,0,2,0,0,google
+2026-06-05,amapa,nacional,0.14,15,1,0,google
+2026-06-05,rondonia,nacional,0.07,49,1,0,google
+2026-06-05,roraima,nacional,0,12,0,0,google
+2026-06-05,sergipe,nacional,0.81,58,5,0,google
+2026-06-05,tocantins,nacional,1.05,44,2,0,google
+2026-06-05,acre,nacional,0,15,0,0,google
+2026-06-05,san cosme department,internacional,0.4,2,1,1,google
+2026-06-06,alagoas,nacional,2.17,101,5,2,google
+2026-06-06,amazonas,nacional,0.61,75,3,0,google
+2026-06-06,bahia,nacional,3.56,365,12,0,google
+2026-06-06,ceara,nacional,0.44,167,5,0,google
+2026-06-06,distrito federal,nacional,0.87,102,4,0,google
+2026-06-06,espirito santo,nacional,1.52,216,4,0,google
+2026-06-06,goias,nacional,0.78,248,7,1,google
+2026-06-06,maranhao,internacional,1.04,131,3,1,google
+2026-06-06,minas gerais,nacional,56.61,835,65,3,google
+2026-06-06,mato grosso do sul,nacional,13.69,180,15,2,google
+2026-06-06,mato grosso,nacional,19.22,233,14,3,google
+2026-06-06,para,nacional,0.84,170,3,1,google
+2026-06-06,paraiba,nacional,2.52,100,6,1,google
+2026-06-06,pernambuco,nacional,12.13,300,11,0,google
+2026-06-06,piaui,nacional,0.32,49,3,0,google
+2026-06-06,parana,nacional,91.65,759,66,7,google
+2026-06-06,rio de janeiro,nacional,3.56,358,23,0,google
+2026-06-06,rio grande do norte,nacional,0.69,112,1,0,google
+2026-06-06,rio grande do sul,nacional,2.29,403,19,1,google
+2026-06-06,santa catarina,nacional,6.15,343,13,1,google
+2026-06-06,sao paulo,nacional,120.77,1364,130,12,google
+2026-06-06,amapa,nacional,0.55,7,1,0,google
+2026-06-06,rondonia,nacional,0.47,63,2,1,google
+2026-06-06,roraima,nacional,0.01,19,0,0,google
+2026-06-06,sergipe,nacional,0.5,61,3,0,google
+2026-06-06,tocantins,nacional,0.11,44,1,0,google
+2026-06-06,acre,nacional,0,13,0,0,google
+2026-06-06,badajoz,internacional,0,1,0,0,google
+2026-06-06,flanders,internacional,0,1,0,0,google
+2026-06-06,canelones department,internacional,0,1,0,0,google
+2026-06-07,alagoas,nacional,0.81,133,5,0,google
+2026-06-07,amazonas,nacional,1.14,92,4,0,google
+2026-06-07,bahia,nacional,6.32,454,14,4,google
+2026-06-07,ceara,nacional,2.08,283,8,2,google
+2026-06-07,distrito federal,nacional,2.3,155,8,4,google
+2026-06-07,espirito santo,nacional,2.45,227,8,0,google
+2026-06-07,goias,nacional,1.18,388,12,0,google
+2026-06-07,maranhao,internacional,0.5,179,6,0,google
+2026-06-07,minas gerais,nacional,66.83,1118,73,3,google
+2026-06-07,mato grosso do sul,nacional,7.08,210,7,0,google
+2026-06-07,mato grosso,nacional,9.82,244,17,1,google
+2026-06-07,para,nacional,0.74,215,3,1,google
+2026-06-07,paraiba,nacional,1.12,121,6,1,google
+2026-06-07,pernambuco,nacional,22.93,338,22,2,google
+2026-06-07,piaui,nacional,3.22,86,5,2,google
+2026-06-07,parana,nacional,111.36,883,77,12,google
+2026-06-07,rio de janeiro,nacional,2.65,438,15,0,google
+2026-06-07,rio grande do norte,nacional,0.63,104,4,0,google
+2026-06-07,rio grande do sul,nacional,2.37,486,14,0,google
+2026-06-07,santa catarina,nacional,5.43,482,30,3,google
+2026-06-07,sao paulo,nacional,122.82,1624,127,15,google
+2026-06-07,england,internacional,0,1,0,0,google
+2026-06-07,amapa,nacional,0.49,25,1,0,google
+2026-06-07,rondonia,nacional,0.38,89,1,1,google
+2026-06-07,roraima,nacional,0,19,0,0,google
+2026-06-07,sergipe,nacional,0.05,95,1,0,google
+2026-06-07,tocantins,nacional,0.14,83,1,0,google
+2026-06-07,acre,nacional,0,16,0,0,google
+2026-06-07,alto parana department,internacional,0,2,0,0,google
+2026-06-08,alagoas,nacional,1.83,15,4,0,google
+2026-06-08,amazonas,nacional,0.01,19,0,0,google
+2026-06-08,bahia,nacional,0.67,71,6,0,google
+2026-06-08,ceara,nacional,0.02,19,0,0,google
+2026-06-08,distrito federal,nacional,0,28,0,0,google
+2026-06-08,espirito santo,nacional,1.45,70,5,0,google
+2026-06-08,goias,nacional,0.33,54,2,0,google
+2026-06-08,maranhao,internacional,0,14,0,0,google
+2026-06-08,minas gerais,nacional,71.08,358,48,5,google
+2026-06-08,mato grosso do sul,nacional,5.13,109,7,1,google
+2026-06-08,mato grosso,nacional,13.41,105,8,1,google
+2026-06-08,para,nacional,0.31,18,1,0,google
+2026-06-08,paraiba,nacional,3.44,17,4,1,google
+2026-06-08,pernambuco,nacional,9.14,116,10,0,google
+2026-06-08,piaui,nacional,0.45,14,2,0,google
+2026-06-08,parana,nacional,139.25,483,71,13,google
+2026-06-08,rio de janeiro,nacional,0.76,85,5,0,google
+2026-06-08,rio grande do norte,nacional,0.27,12,2,0,google
+2026-06-08,rio grande do sul,nacional,1.43,121,10,1,google
+2026-06-08,santa catarina,nacional,0.8,97,3,0,google
+2026-06-08,sao paulo,nacional,107.02,644,80,17,google
+2026-06-08,lisbon,internacional,0,1,0,0,google
+2026-06-08,massachusetts,internacional,0.32,1,1,0,google
+2026-06-08,amapa,nacional,0,3,0,0,google
+2026-06-08,rondonia,nacional,0.01,18,0,0,google
+2026-06-08,roraima,nacional,0,2,0,0,google
+2026-06-08,sergipe,nacional,0.29,10,2,0,google
+2026-06-08,tocantins,nacional,0.51,14,1,1,google
+2026-06-08,acre,nacional,0,4,0,0,google
+2026-06-09,bahia,nacional,1.13,1,1,0,google
+2026-06-09,ceara,nacional,4.48,5,2,0,google
+2026-06-09,minas gerais,nacional,54.39,180,29,3,google
+2026-06-09,mato grosso do sul,nacional,13.2,71,9,0,google
+2026-06-09,mato grosso,nacional,17.1,62,8,3,google
+2026-06-09,paraiba,nacional,1.89,4,1,0,google
+2026-06-09,pernambuco,nacional,2.97,44,2,0,google
+2026-06-09,parana,nacional,122.94,551,65,11,google
+2026-06-09,rio de janeiro,nacional,0,2,0,0,google
+2026-06-09,santa catarina,nacional,0.8,7,1,0,google
+2026-06-09,sao paulo,nacional,96.05,647,78,14,google
+2026-06-09,alto parana department,internacional,1.81,3,1,0,google
+2026-06-10,chaco province,internacional,0.82,2,1,0,google
+2026-06-10,alagoas,nacional,0,1,0,0,google
+2026-06-10,bahia,nacional,0.99,2,1,0,google
+2026-06-10,goias,nacional,0,3,0,0,google
+2026-06-10,maranhao,internacional,0,2,0,0,google
+2026-06-10,minas gerais,nacional,35.91,216,28,4,google
+2026-06-10,mato grosso do sul,nacional,16.47,67,11,0,google
+2026-06-10,mato grosso,nacional,10.38,64,5,1,google
+2026-06-10,para,nacional,0,2,0,0,google
+2026-06-10,paraiba,nacional,0,1,0,0,google
+2026-06-10,pernambuco,nacional,19.17,65,12,2,google
+2026-06-10,piaui,nacional,0.7,2,1,0,google
+2026-06-10,parana,nacional,113.99,474,63,9,google
+2026-06-10,rio de janeiro,nacional,0,2,0,0,google
+2026-06-10,rio grande do norte,nacional,0,2,0,0,google
+2026-06-10,rio grande do sul,nacional,2.06,1,2,0,google
+2026-06-10,santa catarina,nacional,2.2,11,1,1,google
+2026-06-10,sao paulo,nacional,101.65,625,87,15,google
+2026-06-11,bahia,nacional,0,2,0,0,google
+2026-06-11,ceara,nacional,0,1,0,0,google
+2026-06-11,goias,nacional,1.82,1,1,0,google
+2026-06-11,minas gerais,nacional,52.4,246,31,6,google
+2026-06-11,mato grosso do sul,nacional,11.18,68,6,2,google
+2026-06-11,mato grosso,nacional,21.13,99,13,2,google
+2026-06-11,paraiba,nacional,0,3,0,0,google
+2026-06-11,pernambuco,nacional,15.04,73,8,2,google
+2026-06-11,piaui,nacional,0,4,0,0,google
+2026-06-11,parana,nacional,93.83,438,61,7,google
+2026-06-11,rio de janeiro,nacional,0,4,0,0,google
+2026-06-11,santa catarina,nacional,0,8,0,0,google
+2026-06-11,sao paulo,nacional,94.92,645,72,13,google
+2026-06-11,general manuel belgrano department,internacional,0,1,0,0,google
+2026-06-12,bahia,nacional,0,2,0,0,google
+2026-06-12,ceara,nacional,0,2,0,0,google
+2026-06-12,espirito santo,nacional,2.52,2,2,0,google
+2026-06-12,maranhao,internacional,0,1,0,0,google
+2026-06-12,minas gerais,nacional,58.24,256,40,3,google
+2026-06-12,mato grosso do sul,nacional,10.83,46,8,0,google
+2026-06-12,mato grosso,nacional,15.42,50,9,1,google
+2026-06-12,paraiba,nacional,0.9,2,1,0,google
+2026-06-12,pernambuco,nacional,12.82,56,7,1,google
+2026-06-12,parana,nacional,103.32,439,70,10,google
+2026-06-12,rio de janeiro,nacional,0,1,0,0,google
+2026-06-12,rio grande do norte,nacional,0,1,0,0,google
+2026-06-12,santa catarina,nacional,0,5,0,0,google
+2026-06-12,sao paulo,nacional,88.89,571,83,15,google
+2026-06-13,alagoas,nacional,0,1,0,0,google
+2026-06-13,bahia,nacional,1.04,4,1,0,google
+2026-06-13,espirito santo,nacional,0,2,0,0,google
+2026-06-13,goias,nacional,0,3,0,0,google
+2026-06-13,minas gerais,nacional,41.68,213,27,5,google
+2026-06-13,mato grosso do sul,nacional,6.26,38,5,0,google
+2026-06-13,mato grosso,nacional,3.69,52,2,0,google
+2026-06-13,paraiba,nacional,0.49,1,1,0,google
+2026-06-13,pernambuco,nacional,2.61,60,3,0,google
+2026-06-13,piaui,nacional,1.69,2,1,0,google
+2026-06-13,parana,nacional,71.84,396,61,12,google
+2026-06-13,sao paulo,nacional,92.98,615,92,14,google
+2026-06-13,england,internacional,0.9,1,1,0,google
+2026-06-14,bahia,nacional,0,5,0,0,google
+2026-06-14,ceara,nacional,0,1,0,0,google
+2026-06-14,espirito santo,nacional,0,3,0,0,google
+2026-06-14,goias,nacional,0,3,0,0,google
+2026-06-14,minas gerais,nacional,50,233,37,6,google
+2026-06-14,mato grosso do sul,nacional,12.04,67,9,0,google
+2026-06-14,mato grosso,nacional,13.59,55,10,3,google
+2026-06-14,para,nacional,1.59,2,1,0,google
+2026-06-14,pernambuco,nacional,19.38,76,15,3,google
+2026-06-14,parana,nacional,58.93,460,64,11,google
+2026-06-14,rio de janeiro,nacional,0,3,0,0,google
+2026-06-14,rio grande do norte,nacional,0,3,0,0,google
+2026-06-14,santa catarina,nacional,3.08,11,3,1,google
+2026-06-14,sao paulo,nacional,138.22,860,121,15,google
+2026-06-14,alto parana department,internacional,0,1,0,0,google
+2026-06-15,bahia,nacional,0.87,1,1,0,google
+2026-06-15,ceara,nacional,2.1,5,1,0,google
+2026-06-15,distrito federal,nacional,1.07,1,1,0,google
+2026-06-15,espirito santo,nacional,2.17,3,1,0,google
+2026-06-15,goias,nacional,0,5,0,0,google
+2026-06-15,minas gerais,nacional,72.43,321,42,6,google
+2026-06-15,mato grosso do sul,nacional,28.26,77,18,3,google
+2026-06-15,mato grosso,nacional,13.44,94,7,1,google
+2026-06-15,para,nacional,1.59,2,1,0,google
+2026-06-15,paraiba,nacional,1.09,5,1,0,google
+2026-06-15,pernambuco,nacional,14.97,77,8,2,google
+2026-06-15,piaui,nacional,1.15,3,1,0,google
+2026-06-15,parana,nacional,174,681,85,9,google
+2026-06-15,rio de janeiro,nacional,0,3,0,0,google
+2026-06-15,santa catarina,nacional,0.73,7,1,0,google
+2026-06-15,sao paulo,nacional,118.05,641,83,20,google
+2026-06-15,bogota,internacional,0,1,0,0,google
+2026-06-16,alagoas,nacional,2.85,5,1,0,google
+2026-06-16,ceara,nacional,0,2,0,0,google
+2026-06-16,espirito santo,nacional,0,1,0,0,google
+2026-06-16,maranhao,internacional,0,1,0,0,google
+2026-06-16,minas gerais,nacional,52.96,226,30,3,google
+2026-06-16,mato grosso do sul,nacional,10.38,41,5,1,google
+2026-06-16,mato grosso,nacional,2.47,46,2,0,google
+2026-06-16,para,nacional,0,1,0,0,google
+2026-06-16,paraiba,nacional,1.48,4,1,0,google
+2026-06-16,pernambuco,nacional,7.49,64,6,2,google
+2026-06-16,parana,nacional,147.49,571,84,14,google
+2026-06-16,rio de janeiro,nacional,0.75,4,1,0,google
+2026-06-16,rio grande do norte,nacional,7.9,1,2,0,google
+2026-06-16,santa catarina,nacional,1.83,18,1,1,google
+2026-06-16,sao paulo,nacional,93.78,632,73,9,google
+2026-06-16,central department,internacional,0,1,0,0,google
+2026-06-16,berkshire,internacional,0,1,0,0,google
+2026-06-17,alagoas,nacional,1.4,21,1,0,google
+2026-06-17,ceara,nacional,0,1,0,0,google
+2026-06-17,espirito santo,nacional,0,1,0,0,google
+2026-06-17,minas gerais,nacional,4.14,16,3,1,google
+2026-06-17,mato grosso,nacional,1.24,8,1,0,google
+2026-06-17,paraiba,nacional,7.02,41,4,0,google
+2026-06-17,pernambuco,nacional,8.69,70,6,1,google
+2026-06-17,parana,nacional,112,453,64,6,google
+2026-06-17,rio grande do sul,nacional,0,1,0,0,google
+2026-06-17,santa catarina,nacional,3.65,32,2,1,google
+2026-06-17,sao paulo,nacional,65.35,365,44,4,google
+2026-06-17,roraima,nacional,0,1,0,0,google
+2026-06-18,alagoas,nacional,18.36,40,8,2,google
+2026-06-18,bahia,nacional,0,2,0,0,google
+2026-06-18,distrito federal,nacional,0,1,0,0,google
+2026-06-18,minas gerais,nacional,6.7,22,5,0,google
+2026-06-18,mato grosso,nacional,0,11,0,0,google
+2026-06-18,paraiba,nacional,7.54,36,4,0,google
+2026-06-18,pernambuco,nacional,19.87,76,9,1,google
+2026-06-18,parana,nacional,112.62,362,54,10,google
+2026-06-18,rio de janeiro,nacional,0,4,0,0,google
+2026-06-18,rio grande do sul,nacional,0,2,0,0,google
+2026-06-18,santa catarina,nacional,18.06,79,9,0,google
+2026-06-18,sao paulo,nacional,118.28,617,65,14,google
+2026-06-18,rondonia,nacional,0,1,0,0,google
+2026-06-18,roraima,nacional,0,1,0,0,google
+2026-06-19,alagoas,nacional,22.18,35,7,2,google
+2026-06-19,bahia,nacional,1.32,7,1,0,google
+2026-06-19,espirito santo,nacional,0,3,0,0,google
+2026-06-19,goias,nacional,0,2,0,0,google
+2026-06-19,maranhao,internacional,0,1,0,0,google
+2026-06-19,minas gerais,nacional,6.61,25,5,1,google
+2026-06-19,mato grosso do sul,nacional,0,3,0,0,google
+2026-06-19,mato grosso,nacional,5.51,5,3,0,google
+2026-06-19,para,nacional,0,1,0,0,google
+2026-06-19,paraiba,nacional,17.29,30,6,1,google
+2026-06-19,pernambuco,nacional,59.14,107,21,1,google
+2026-06-19,parana,nacional,88.06,337,49,6,google
+2026-06-19,rio de janeiro,nacional,4.53,12,2,0,google
+2026-06-19,rio grande do norte,nacional,0,1,0,0,google
+2026-06-19,rio grande do sul,nacional,0,3,0,0,google
+2026-06-19,santa catarina,nacional,18.31,87,9,0,google
+2026-06-19,sao paulo,nacional,130.32,492,69,13,google
+2026-06-19,tocantins,nacional,1.08,2,1,0,google
+2026-06-20,alagoas,nacional,5.64,30,3,2,google
+2026-06-20,minas gerais,nacional,16.57,21,6,1,google
+2026-06-20,mato grosso do sul,nacional,1.77,1,1,1,google
+2026-06-20,mato grosso,nacional,12.75,21,6,0,google
+2026-06-20,paraiba,nacional,14.05,41,4,3,google
+2026-06-20,pernambuco,nacional,39.3,109,16,0,google
+2026-06-20,parana,nacional,143.84,397,79,15,google
+2026-06-20,rio de janeiro,nacional,0,1,0,0,google
+2026-06-20,rio grande do norte,nacional,0,5,0,0,google
+2026-06-20,santa catarina,nacional,41.05,162,18,0,google
+2026-06-20,sao paulo,nacional,134.58,609,85,8,google
+2026-06-20,toledo,internacional,0,1,0,0,google
+2026-06-20,fukui,internacional,0,2,0,0,google
+2026-06-20,braga,internacional,1.91,1,1,0,google
+2026-06-21,alagoas,nacional,27.12,19,6,1,google
+2026-06-21,bahia,nacional,0,2,0,0,google
+2026-06-21,ceara,nacional,0,2,0,0,google
+2026-06-21,minas gerais,nacional,4.29,18,3,0,google
+2026-06-21,mato grosso do sul,nacional,0,1,0,0,google
+2026-06-21,mato grosso,nacional,0,3,0,0,google
+2026-06-21,paraiba,nacional,19.52,39,5,0,google
+2026-06-21,pernambuco,nacional,80.31,92,21,3,google
+2026-06-21,parana,nacional,117.09,331,64,9,google
+2026-06-21,rio de janeiro,nacional,0,1,0,0,google
+2026-06-21,rio grande do sul,nacional,0,1,0,0,google
+2026-06-21,santa catarina,nacional,33.71,111,12,1,google
+2026-06-21,sao paulo,nacional,124.5,467,76,3,google
+2026-06-21,lisbon,internacional,0,1,0,0,google
+2026-06-21,viseu district,internacional,0,1,0,0,google
+2026-06-22,alagoas,nacional,16.93,35,6,1,google
+2026-06-22,bahia,nacional,0.74,2,1,1,google
+2026-06-22,distrito federal,nacional,0,1,0,0,google
+2026-06-22,espirito santo,nacional,0,1,0,0,google
+2026-06-22,goias,nacional,0,1,0,0,google
+2026-06-22,minas gerais,nacional,4,19,2,0,google
+2026-06-22,mato grosso,nacional,4.32,4,1,0,google
+2026-06-22,paraiba,nacional,37.11,36,8,2,google
+2026-06-22,pernambuco,nacional,29.08,85,11,3,google
+2026-06-22,parana,nacional,131.94,490,64,10,google
+2026-06-22,rio de janeiro,nacional,0,2,0,0,google
+2026-06-22,santa catarina,nacional,33.13,89,7,2,google
+2026-06-22,sao paulo,nacional,118.13,546,72,13,google
+2026-06-22,british columbia,internacional,0,1,0,0,google
+2026-06-23,alagoas,nacional,24.53,34,7,3,google
+2026-06-23,bahia,nacional,1.31,1,1,0,google
+2026-06-23,distrito federal,nacional,0,1,0,0,google
+2026-06-23,goias,nacional,0,1,0,0,google
+2026-06-23,minas gerais,nacional,3.1,15,3,0,google
+2026-06-23,mato grosso do sul,nacional,0,1,0,0,google
+2026-06-23,mato grosso,nacional,4.14,15,1,0,google
+2026-06-23,paraiba,nacional,14.27,38,5,1,google
+2026-06-23,pernambuco,nacional,15.12,76,4,0,google
+2026-06-23,parana,nacional,128.29,460,57,12,google
+2026-06-23,rio de janeiro,nacional,0,2,0,0,google
+2026-06-23,rio grande do sul,nacional,0,3,0,0,google
+2026-06-23,santa catarina,nacional,27.53,60,11,0,google
+2026-06-23,sao paulo,nacional,107.24,531,71,14,google
+2026-06-23,canterbury region,internacional,0,1,0,0,google
+2026-06-24,alagoas,nacional,39.03,43,10,0,google
+2026-06-24,bahia,nacional,1.22,2,1,1,google
+2026-06-24,minas gerais,nacional,4.83,18,3,1,google
+2026-06-24,mato grosso,nacional,2.42,7,1,0,google
+2026-06-24,paraiba,nacional,9.22,39,4,1,google
+2026-06-24,pernambuco,nacional,17.71,42,7,3,google
+2026-06-24,parana,nacional,122.66,367,51,2,google
+2026-06-24,rio de janeiro,nacional,6,2,3,1,google
+2026-06-24,rio grande do norte,nacional,0,1,0,0,google
+2026-06-24,santa catarina,nacional,16.28,96,6,0,google
+2026-06-24,sao paulo,nacional,94.89,472,57,8,google
+2026-06-25,vorarlberg,internacional,0,1,0,0,google
+2026-06-25,alagoas,nacional,12.36,22,5,1,google
+2026-06-25,minas gerais,nacional,1.31,14,1,0,google
+2026-06-25,mato grosso,nacional,0,9,0,0,google
+2026-06-25,para,nacional,0,1,0,0,google
+2026-06-25,paraiba,nacional,8.53,44,4,1,google
+2026-06-25,pernambuco,nacional,48.53,109,18,2,google
+2026-06-25,parana,nacional,153.61,382,51,12,google
+2026-06-25,rio de janeiro,nacional,0,2,0,0,google
+2026-06-25,rio grande do norte,nacional,0,1,0,0,google
+2026-06-25,rio grande do sul,nacional,3.34,7,1,0,google
+2026-06-25,santa catarina,nacional,21.91,82,6,1,google
+2026-06-25,sao paulo,nacional,101.99,519,79,8,google
+2026-06-26,alagoas,nacional,11.22,35,5,1,google
+2026-06-26,bahia,nacional,0,1,0,0,google
+2026-06-26,goias,nacional,0,1,0,0,google
+2026-06-26,minas gerais,nacional,4.49,18,3,0,google
+2026-06-26,mato grosso,nacional,2.47,9,1,0,google
+2026-06-26,para,nacional,1.31,2,1,0,google
+2026-06-26,paraiba,nacional,19.5,43,6,1,google
+2026-06-26,pernambuco,nacional,29.31,79,10,2,google
+2026-06-26,parana,nacional,84.12,268,38,9,google
+2026-06-26,rio grande do sul,nacional,0.9,2,1,0,google
+2026-06-26,santa catarina,nacional,8.9,44,4,1,google
+2026-06-26,sao paulo,nacional,129.55,464,68,8,google
+2026-06-26,braga,internacional,0,1,0,0,google
+2026-06-27,alagoas,nacional,20.22,27,8,1,google
+2026-06-27,espirito santo,nacional,0,1,0,0,google
+2026-06-27,goias,nacional,0,1,0,0,google
+2026-06-27,minas gerais,nacional,0,11,0,0,google
+2026-06-27,mato grosso do sul,nacional,0,1,0,0,google
+2026-06-27,mato grosso,nacional,3.31,11,2,0,google
+2026-06-27,paraiba,nacional,14.16,55,8,1,google
+2026-06-27,pernambuco,nacional,8.96,92,6,1,google
+2026-06-27,parana,nacional,79.33,313,47,7,google
+2026-06-27,rio de janeiro,nacional,0,1,0,0,google
+2026-06-27,rio grande do norte,nacional,0,1,0,0,google
+2026-06-27,rio grande do sul,nacional,0,4,0,0,google
+2026-06-27,santa catarina,nacional,23.77,111,14,0,google
+2026-06-27,sao paulo,nacional,106.21,503,77,6,google
+2026-06-28,alagoas,nacional,2.88,14,2,0,google
+2026-06-28,bahia,nacional,0,1,0,0,google
+2026-06-28,distrito federal,nacional,0.6,1,1,0,google
+2026-06-28,espirito santo,nacional,0,2,0,0,google
+2026-06-28,minas gerais,nacional,1.31,31,2,0,google
+2026-06-28,mato grosso do sul,nacional,0,1,0,0,google
+2026-06-28,mato grosso,nacional,2.83,9,2,0,google
+2026-06-28,paraiba,nacional,27.14,59,14,0,google
+2026-06-28,pernambuco,nacional,15.83,92,9,0,google
+2026-06-28,parana,nacional,107.83,367,70,11,google
+2026-06-28,rio de janeiro,nacional,2.72,8,2,0,google
+2026-06-28,rio grande do norte,nacional,0,2,0,0,google
+2026-06-28,rio grande do sul,nacional,0,8,0,0,google
+2026-06-28,santa catarina,nacional,19.15,83,12,1,google
+2026-06-28,sao paulo,nacional,121.78,768,99,9,google
+2026-06-28,bavaria,internacional,0,2,0,0,google
+2026-06-28,kanagawa,internacional,0,2,0,0,google
+2026-06-28,shizuoka,internacional,1,3,1,1,google
+2026-06-28,leiria district,internacional,0,2,0,0,google
+2026-06-28,alto parana department,internacional,0,2,0,0,google
+2026-06-29,alagoas,nacional,4.02,9,1,0,google
+2026-06-29,minas gerais,nacional,0.02,3,1,0,google
+2026-06-29,mato grosso,nacional,2.88,4,2,0,google
+2026-06-29,paraiba,nacional,0,7,0,0,google
+2026-06-29,pernambuco,nacional,9.06,45,3,1,google
+2026-06-29,parana,nacional,19.04,110,9,2,google
+2026-06-29,rio grande do sul,nacional,0,1,0,0,google
+2026-06-29,santa catarina,nacional,11.72,51,5,0,google
+2026-06-29,sao paulo,nacional,15.92,82,10,1,google

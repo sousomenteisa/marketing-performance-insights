@@ -1,0 +1,2406 @@
+Date,Region,Cost,Impressions,Clicks,Conversions
+2026-04-01 00:00:00,State of Alagoas,0.01,14,0,0
+2026-04-01 00:00:00,State of Amazonas,0,16,0,0
+2026-04-01 00:00:00,State of Bahia,0.96,83,3,0
+2026-04-01 00:00:00,Ceara,0.01,49,0,0
+2026-04-01 00:00:00,Federal District,1.29,23,2,0
+2026-04-01 00:00:00,State of Espirito Santo,3.48,64,6,1
+2026-04-01 00:00:00,State of Goias,0.59,65,4,0
+2026-04-01 00:00:00,State of Maranhao,1.29,28,3,0
+2026-04-01 00:00:00,State of Minas Gerais,41.3,430,50,7
+2026-04-01 00:00:00,State of Mato Grosso do Sul,1.6,41,3,0
+2026-04-01 00:00:00,State of Mato Grosso,0.8,53,7,0
+2026-04-01 00:00:00,State of Para,0.49,64,4,0
+2026-04-01 00:00:00,State of Paraiba,0.41,33,1,0
+2026-04-01 00:00:00,State of Pernambuco,18.72,155,16,0
+2026-04-01 00:00:00,State of Piaui,0.22,14,1,0
+2026-04-01 00:00:00,State of Parana,138.86,629,89,7
+2026-04-01 00:00:00,State of Rio de Janeiro,0.06,110,0,0
+2026-04-01 00:00:00,State of Rio Grande do Norte,0.32,22,2,0
+2026-04-01 00:00:00,State of Rio Grande do Sul,1.22,120,9,0
+2026-04-01 00:00:00,State of Santa Catarina,0.66,95,3,1
+2026-04-01 00:00:00,State of Sao Paulo,89.76,946,98,3
+2026-04-01 00:00:00,State of Amapa,0,5,0,0
+2026-04-01 00:00:00,State of Rondonia,0.48,36,3,0
+2026-04-01 00:00:00,State of Roraima,0.37,15,1,0
+2026-04-01 00:00:00,State of Sergipe,1.1,9,2,0
+2026-04-01 00:00:00,State of Tocantins,0.01,15,0,0
+2026-04-01 00:00:00,State of Acre,0,5,0,0
+2026-04-01 00:00:00,Canindeyu Department,0,2,0,0
+2026-04-02 00:00:00,State of Alagoas,0.07,21,1,0
+2026-04-02 00:00:00,State of Amazonas,0.05,14,1,0
+2026-04-02 00:00:00,State of Bahia,0.79,79,4,0
+2026-04-02 00:00:00,Ceara,0.42,46,3,0
+2026-04-02 00:00:00,Federal District,0.65,32,5,0
+2026-04-02 00:00:00,State of Espirito Santo,4.72,75,7,1
+2026-04-02 00:00:00,State of Goias,0.77,91,5,0
+2026-04-02 00:00:00,State of Maranhao,0.02,23,0,0
+2026-04-02 00:00:00,State of Minas Gerais,57.81,474,52,2
+2026-04-02 00:00:00,State of Mato Grosso do Sul,2.37,68,5,0
+2026-04-02 00:00:00,State of Mato Grosso,0.2,46,4,0
+2026-04-02 00:00:00,State of Para,0.7,70,3,1
+2026-04-02 00:00:00,State of Paraiba,0.2,16,2,0
+2026-04-02 00:00:00,State of Pernambuco,12.3,119,9,2
+2026-04-02 00:00:00,State of Piaui,0.01,13,0,0
+2026-04-02 00:00:00,State of Parana,90.27,827,86,3
+2026-04-02 00:00:00,State of Rio de Janeiro,1.05,120,4,0
+2026-04-02 00:00:00,State of Rio Grande do Norte,0.09,26,1,0
+2026-04-02 00:00:00,State of Rio Grande do Sul,0.98,175,9,0
+2026-04-02 00:00:00,State of Santa Catarina,3.12,100,11,0
+2026-04-02 00:00:00,State of Sao Paulo,146.26,1202,119,6.01
+2026-04-02 00:00:00,Aichi,0,1,0,0
+2026-04-02 00:00:00,State of Amapa,0,4,0,0
+2026-04-02 00:00:00,State of Rondonia,0.71,21,2,0
+2026-04-02 00:00:00,State of Roraima,0,6,0,0
+2026-04-02 00:00:00,State of Sergipe,0.45,11,1,0
+2026-04-02 00:00:00,State of Tocantins,0.1,18,1,0
+2026-04-02 00:00:00,State of Acre,0.25,7,1,0
+2026-04-02 00:00:00,Lazio,0.39,1,1,0
+2026-04-02 00:00:00,Muharraq Governorate,0,2,0,0
+2026-04-02 00:00:00,Tbilisi,0,1,0,0
+2026-04-02 00:00:00,Cordillera Department,1.68,2,1,0
+2026-04-02 00:00:00,Amambay Department,0,1,0,0
+2026-04-02 00:00:00,Comuna 2,0,2,0,0
+2026-04-03 00:00:00,State of Alagoas,0.09,13,1,0
+2026-04-03 00:00:00,State of Amazonas,0.07,38,1,0
+2026-04-03 00:00:00,State of Bahia,1.02,105,4,0
+2026-04-03 00:00:00,Ceara,0.68,50,3,1
+2026-04-03 00:00:00,Federal District,0.77,31,6,0
+2026-04-03 00:00:00,State of Espirito Santo,0.58,69,3,0
+2026-04-03 00:00:00,State of Goias,0.29,79,4,0
+2026-04-03 00:00:00,State of Maranhao,0.02,25,0,0
+2026-04-03 00:00:00,State of Minas Gerais,58.27,549,60,4
+2026-04-03 00:00:00,State of Mato Grosso do Sul,2.77,50,4,0
+2026-04-03 00:00:00,State of Mato Grosso,0.11,61,1,0
+2026-04-03 00:00:00,State of Para,0.95,66,4,1
+2026-04-03 00:00:00,State of Paraiba,0.02,22,0,0
+2026-04-03 00:00:00,State of Pernambuco,20.51,143,16,0
+2026-04-03 00:00:00,State of Piaui,1.17,13,3,1
+2026-04-03 00:00:00,State of Parana,113.11,671,79,7
+2026-04-03 00:00:00,State of Rio de Janeiro,1.87,134,12,0
+2026-04-03 00:00:00,State of Rio Grande do Norte,0.03,17,0,0
+2026-04-03 00:00:00,State of Rio Grande do Sul,1.6,171,16,1
+2026-04-03 00:00:00,State of Santa Catarina,1.09,111,11,0
+2026-04-03 00:00:00,State of Sao Paulo,147.59,1177,144,8.03
+2026-04-03 00:00:00,England,5.74,1,1,0
+2026-04-03 00:00:00,State of Amapa,0.01,7,0,0
+2026-04-03 00:00:00,State of Rondonia,0.01,20,0,0
+2026-04-03 00:00:00,State of Roraima,0.05,10,1,0
+2026-04-03 00:00:00,State of Sergipe,0.02,11,0,0
+2026-04-03 00:00:00,State of Tocantins,0.61,20,2,0
+2026-04-03 00:00:00,State of Acre,0,6,0,0
+2026-04-03 00:00:00,Retalhuleu Department,0.7,2,1,0
+2026-04-04 00:00:00,State of Alagoas,1.31,19,3,0
+2026-04-04 00:00:00,State of Amazonas,0.08,32,1,1
+2026-04-04 00:00:00,State of Bahia,1.27,82,6,0
+2026-04-04 00:00:00,Ceara,0.14,45,2,0
+2026-04-04 00:00:00,Federal District,0.02,16,0,0
+2026-04-04 00:00:00,State of Espirito Santo,1.31,87,4,0
+2026-04-04 00:00:00,State of Goias,1,74,2,0
+2026-04-04 00:00:00,State of Maranhao,1.36,31,4,0
+2026-04-04 00:00:00,State of Minas Gerais,72.15,569,76,5
+2026-04-04 00:00:00,State of Mato Grosso do Sul,2.55,49,4,0
+2026-04-04 00:00:00,State of Mato Grosso,0.74,52,3,0
+2026-04-04 00:00:00,State of Para,0.01,47,0,0
+2026-04-04 00:00:00,State of Paraiba,0.81,20,4,0
+2026-04-04 00:00:00,State of Pernambuco,18.5,136,15,5.01
+2026-04-04 00:00:00,State of Piaui,0,7,0,0
+2026-04-04 00:00:00,State of Parana,187.78,695,97,10
+2026-04-04 00:00:00,State of Rio de Janeiro,0.28,84,2,0
+2026-04-04 00:00:00,State of Rio Grande do Norte,0.16,19,1,0
+2026-04-04 00:00:00,State of Rio Grande do Sul,0.83,165,5,0
+2026-04-04 00:00:00,State of Santa Catarina,2.85,113,7,1.99
+2026-04-04 00:00:00,State of Sao Paulo,141.99,1109,124,13.5
+2026-04-04 00:00:00,Community of Madrid,1.22,2,1,0
+2026-04-04 00:00:00,Wales,0,3,0,0
+2026-04-04 00:00:00,Lisbon,0,1,0,0
+2026-04-04 00:00:00,Viana do Castelo District,0,1,0,0
+2026-04-04 00:00:00,State of Amapa,0,1,0,0
+2026-04-04 00:00:00,State of Rondonia,1.35,24,6,0
+2026-04-04 00:00:00,State of Roraima,0,6,0,0
+2026-04-04 00:00:00,State of Sergipe,0.81,16,2,0
+2026-04-04 00:00:00,State of Tocantins,0,12,0,0
+2026-04-04 00:00:00,State of Acre,0,4,0,0
+2026-04-04 00:00:00,Alto Parana Department,3.97,2,2,0
+2026-04-04 00:00:00,Luanda Province,0.28,5,1,0
+2026-04-04 00:00:00,Horta of Valencia,2.84,2,2,0
+2026-04-04 00:00:00,Montevideo Department,0.26,2,1,0
+2026-04-04 00:00:00,Troms og Finnmark fylke,1.84,2,1,0
+2026-04-05 00:00:00,State of Alagoas,0.18,13,2,0
+2026-04-05 00:00:00,State of Amazonas,0.15,20,1,0
+2026-04-05 00:00:00,State of Bahia,2.74,96,12,0
+2026-04-05 00:00:00,Ceara,1.51,57,4,0
+2026-04-05 00:00:00,Federal District,2.2,26,3,0
+2026-04-05 00:00:00,State of Espirito Santo,0.91,77,4,0
+2026-04-05 00:00:00,State of Goias,1.09,75,4,0
+2026-04-05 00:00:00,State of Maranhao,0.05,26,0,0
+2026-04-05 00:00:00,State of Minas Gerais,59.18,603,61,3
+2026-04-05 00:00:00,State of Mato Grosso do Sul,0.91,47,5,0
+2026-04-05 00:00:00,State of Mato Grosso,0.05,50,0,0
+2026-04-05 00:00:00,State of Para,0.1,48,1,0
+2026-04-05 00:00:00,State of Paraiba,0.27,22,1,0
+2026-04-05 00:00:00,State of Pernambuco,16.04,184,18,4.99
+2026-04-05 00:00:00,State of Piaui,0.01,21,0,0
+2026-04-05 00:00:00,State of Parana,145.28,1068,106,13
+2026-04-05 00:00:00,State of Rio de Janeiro,1.51,95,6,0
+2026-04-05 00:00:00,State of Rio Grande do Norte,0.01,20,0,0
+2026-04-05 00:00:00,State of Rio Grande do Sul,1.12,146,6,1
+2026-04-05 00:00:00,State of Santa Catarina,4.53,154,13,0
+2026-04-05 00:00:00,State of Sao Paulo,151.01,1294,152,17.51
+2026-04-05 00:00:00,Ile-de-France,0,2,0,0
+2026-04-05 00:00:00,Shiga,1.43,1,1,0
+2026-04-05 00:00:00,Mexico City,0,2,0,0
+2026-04-05 00:00:00,Georgia,0,2,0,0
+2026-04-05 00:00:00,State of Amapa,0,5,0,0
+2026-04-05 00:00:00,State of Rondonia,0.01,13,0,0
+2026-04-05 00:00:00,State of Roraima,0,5,0,0
+2026-04-05 00:00:00,State of Sergipe,0.26,15,1,0
+2026-04-05 00:00:00,State of Tocantins,0.9,33,2,0
+2026-04-05 00:00:00,State of Acre,0.58,8,1,0
+2026-04-05 00:00:00,Alto Parana Department,0,1,0,0
+2026-04-06 00:00:00,State of Alagoas,0.39,16,1,0
+2026-04-06 00:00:00,State of Amazonas,0.04,26,1,0
+2026-04-06 00:00:00,State of Bahia,1.39,85,4,0
+2026-04-06 00:00:00,Ceara,1.14,41,4,0
+2026-04-06 00:00:00,Federal District,0.04,26,1,0.89
+2026-04-06 00:00:00,State of Espirito Santo,0.27,78,4,0
+2026-04-06 00:00:00,State of Goias,0.09,46,1,0
+2026-04-06 00:00:00,State of Maranhao,0.53,26,2,0
+2026-04-06 00:00:00,State of Minas Gerais,59.18,544,49,4.02
+2026-04-06 00:00:00,State of Mato Grosso do Sul,1.95,51,4,0
+2026-04-06 00:00:00,State of Mato Grosso,0.03,43,0,0
+2026-04-06 00:00:00,State of Para,0.19,36,1,0
+2026-04-06 00:00:00,State of Paraiba,1.48,24,4,1
+2026-04-06 00:00:00,State of Pernambuco,9.23,206,16,1
+2026-04-06 00:00:00,State of Piaui,0,21,0,0
+2026-04-06 00:00:00,State of Parana,136.1,933,89,8
+2026-04-06 00:00:00,State of Rio de Janeiro,0.58,87,9,0
+2026-04-06 00:00:00,State of Rio Grande do Norte,0.07,29,1,0
+2026-04-06 00:00:00,State of Rio Grande do Sul,0.95,140,7,1
+2026-04-06 00:00:00,State of Santa Catarina,1.48,132,7,0
+2026-04-06 00:00:00,State of Sao Paulo,124.8,1123,118,9.01
+2026-04-06 00:00:00,Catalonia,0,1,0,0
+2026-04-06 00:00:00,England,0,2,0,0
+2026-04-06 00:00:00,Massachusetts,0,1,0,0
+2026-04-06 00:00:00,State of Amapa,0,2,0,0
+2026-04-06 00:00:00,State of Rondonia,0.12,15,3,0
+2026-04-06 00:00:00,State of Roraima,0,5,0,0
+2026-04-06 00:00:00,State of Sergipe,0,9,0,0
+2026-04-06 00:00:00,State of Tocantins,0.03,16,0,0
+2026-04-06 00:00:00,State of Acre,0,2,0,0
+2026-04-06 00:00:00,Alto Parana Department,0,1,0,0
+2026-04-06 00:00:00,Encamp,0,2,0,0
+2026-04-06 00:00:00,Arrondissement of Palaiseau,0,3,0,0
+2026-04-06 00:00:00,Undefined id geoTargetConstants/9232475,0,1,0,0
+2026-04-07 00:00:00,French Guiana,0.36,1,2,0
+2026-04-07 00:00:00,State of Alagoas,2.4,36,7,1
+2026-04-07 00:00:00,State of Amazonas,0.37,26,1,0
+2026-04-07 00:00:00,State of Bahia,0.41,89,3,0
+2026-04-07 00:00:00,Ceara,1.26,56,4,0
+2026-04-07 00:00:00,Federal District,0.51,21,4,0
+2026-04-07 00:00:00,State of Espirito Santo,2.9,90,8,0
+2026-04-07 00:00:00,State of Goias,0.64,69,3,0
+2026-04-07 00:00:00,State of Maranhao,0.09,22,1,0
+2026-04-07 00:00:00,State of Minas Gerais,48.9,449,48,3
+2026-04-07 00:00:00,State of Mato Grosso do Sul,0.76,59,3,0
+2026-04-07 00:00:00,State of Mato Grosso,0.53,53,7,0
+2026-04-07 00:00:00,State of Para,0.54,49,5,0
+2026-04-07 00:00:00,State of Paraiba,0.09,45,1,0
+2026-04-07 00:00:00,State of Pernambuco,12,183,18,1
+2026-04-07 00:00:00,State of Piaui,1.78,15,3,1
+2026-04-07 00:00:00,State of Parana,101.58,618,75,4
+2026-04-07 00:00:00,State of Rio de Janeiro,0.53,85,4,0
+2026-04-07 00:00:00,State of Rio Grande do Norte,0.66,35,2,0
+2026-04-07 00:00:00,State of Rio Grande do Sul,0.6,153,7,1
+2026-04-07 00:00:00,State of Santa Catarina,2.21,147,12,1
+2026-04-07 00:00:00,State of Sao Paulo,119.89,967,93,15
+2026-04-07 00:00:00,Bogota,0,1,0,0
+2026-04-07 00:00:00,Massachusetts,0,2,0,0
+2026-04-07 00:00:00,State of Amapa,0,11,0,0
+2026-04-07 00:00:00,State of Rondonia,0.34,16,3,0
+2026-04-07 00:00:00,State of Roraima,0,4,0,0
+2026-04-07 00:00:00,State of Sergipe,0.25,14,1,0
+2026-04-07 00:00:00,State of Tocantins,0.24,25,3,1
+2026-04-07 00:00:00,State of Acre,0.91,10,2,0
+2026-04-07 00:00:00,Flanders,0.84,2,1,0
+2026-04-07 00:00:00,County Dublin,0,2,0,0
+2026-04-07 00:00:00,New Territories,0,1,0,0
+2026-04-07 00:00:00,Alto Parana Department,0,2,0,0
+2026-04-08 00:00:00,State of Alagoas,0.43,17,2,0
+2026-04-08 00:00:00,State of Amazonas,0.13,21,1,0
+2026-04-08 00:00:00,State of Bahia,1.27,87,6,0
+2026-04-08 00:00:00,Ceara,0.44,32,2,1
+2026-04-08 00:00:00,Federal District,0,29,0,0
+2026-04-08 00:00:00,State of Espirito Santo,0.63,81,5,0
+2026-04-08 00:00:00,State of Goias,0.46,65,5,0
+2026-04-08 00:00:00,State of Maranhao,0.03,27,1,0
+2026-04-08 00:00:00,State of Minas Gerais,59.8,607,62,7.01
+2026-04-08 00:00:00,State of Mato Grosso do Sul,1.33,53,4,0
+2026-04-08 00:00:00,State of Mato Grosso,0.19,54,2,0
+2026-04-08 00:00:00,State of Para,0.19,75,3,0
+2026-04-08 00:00:00,State of Paraiba,0.04,34,1,0
+2026-04-08 00:00:00,State of Pernambuco,7.58,229,11,0
+2026-04-08 00:00:00,State of Piaui,0.01,18,0,0
+2026-04-08 00:00:00,State of Parana,126.45,908,91,11
+2026-04-08 00:00:00,State of Rio de Janeiro,0.96,112,10,0
+2026-04-08 00:00:00,State of Rio Grande do Norte,0.45,34,3,0
+2026-04-08 00:00:00,State of Rio Grande do Sul,0.92,164,10,0
+2026-04-08 00:00:00,State of Santa Catarina,0.96,129,8,0
+2026-04-08 00:00:00,State of Sao Paulo,105.99,800,103,14.97
+2026-04-08 00:00:00,England,1.09,1,1,0
+2026-04-08 00:00:00,Lisbon,1.08,1,1,0
+2026-04-08 00:00:00,State of Amapa,0,3,0,0
+2026-04-08 00:00:00,State of Rondonia,0.08,26,2,0
+2026-04-08 00:00:00,State of Roraima,0,7,0,0
+2026-04-08 00:00:00,State of Sergipe,0.2,19,2,0
+2026-04-08 00:00:00,State of Tocantins,0,14,0,0
+2026-04-08 00:00:00,Undefined id geoTargetConstants/9247775,0,1,0,0
+2026-04-09 00:00:00,State of Alagoas,1.7,49,4,0
+2026-04-09 00:00:00,State of Amazonas,0.19,68,1,0
+2026-04-09 00:00:00,State of Bahia,1.28,195,10,0
+2026-04-09 00:00:00,Ceara,0.35,91,4,0
+2026-04-09 00:00:00,Federal District,0.34,71,3,0.01
+2026-04-09 00:00:00,State of Espirito Santo,0.75,195,7,1
+2026-04-09 00:00:00,State of Goias,0.53,167,3,0
+2026-04-09 00:00:00,State of Maranhao,0.61,76,5,0
+2026-04-09 00:00:00,State of Minas Gerais,56.13,836,68,6
+2026-04-09 00:00:00,State of Mato Grosso do Sul,0.99,126,7,0
+2026-04-09 00:00:00,State of Mato Grosso,1.5,102,4,0
+2026-04-09 00:00:00,State of Para,1.53,141,12,0
+2026-04-09 00:00:00,State of Paraiba,1.04,76,6,0
+2026-04-09 00:00:00,State of Pernambuco,10.05,293,14,0
+2026-04-09 00:00:00,State of Piaui,2.92,49,4,0
+2026-04-09 00:00:00,State of Parana,105.5,1300,91,5
+2026-04-09 00:00:00,State of Rio de Janeiro,1.9,257,14,1
+2026-04-09 00:00:00,State of Rio Grande do Norte,1.2,66,6,0.6
+2026-04-09 00:00:00,State of Rio Grande do Sul,3.34,406,27,0
+2026-04-09 00:00:00,State of Santa Catarina,4.26,329,19,1
+2026-04-09 00:00:00,State of Sao Paulo,158.64,1460,130,10
+2026-04-09 00:00:00,State of Amapa,0,9,0,0
+2026-04-09 00:00:00,State of Rondonia,0.03,52,0,0
+2026-04-09 00:00:00,State of Roraima,0.08,16,1,0
+2026-04-09 00:00:00,State of Sergipe,1.64,33,3,1
+2026-04-09 00:00:00,State of Tocantins,0.26,32,3,0
+2026-04-09 00:00:00,State of Acre,0,19,0,0
+2026-04-10 00:00:00,State of Alagoas,0.1,66,0,0
+2026-04-10 00:00:00,State of Amazonas,1.91,111,6,1
+2026-04-10 00:00:00,State of Bahia,3.45,280,13,0
+2026-04-10 00:00:00,Ceara,1.48,143,4,1
+2026-04-10 00:00:00,Federal District,1.55,79,4,0
+2026-04-10 00:00:00,State of Espirito Santo,4.59,254,9,1
+2026-04-10 00:00:00,State of Goias,1.93,209,5,1
+2026-04-10 00:00:00,State of Maranhao,0.64,95,6,1
+2026-04-10 00:00:00,State of Minas Gerais,73.86,1268,85,6
+2026-04-10 00:00:00,State of Mato Grosso do Sul,2.57,182,12,0
+2026-04-10 00:00:00,State of Mato Grosso,0.86,177,9,1
+2026-04-10 00:00:00,State of Para,1.44,171,5,1
+2026-04-10 00:00:00,State of Paraiba,1.76,102,6,0.01
+2026-04-10 00:00:00,State of Pernambuco,22.42,393,33,2
+2026-04-10 00:00:00,State of Piaui,0.05,42,0,0
+2026-04-10 00:00:00,State of Parana,164.78,1264,106,4
+2026-04-10 00:00:00,State of Rio de Janeiro,6.69,417,26,0
+2026-04-10 00:00:00,State of Rio Grande do Norte,2.79,80,7,1
+2026-04-10 00:00:00,State of Rio Grande do Sul,2.89,515,19,0
+2026-04-10 00:00:00,State of Santa Catarina,3.26,400,14,0
+2026-04-10 00:00:00,State of Sao Paulo,154.64,1567,135,13.5
+2026-04-10 00:00:00,England,1.29,2,1,0
+2026-04-10 00:00:00,Setubal,0,1,0,0
+2026-04-10 00:00:00,Viseu District,0,2,0,0
+2026-04-10 00:00:00,State of Amapa,0.42,22,2,0
+2026-04-10 00:00:00,State of Rondonia,0.02,73,0,0
+2026-04-10 00:00:00,State of Roraima,0.01,14,0,0
+2026-04-10 00:00:00,State of Sergipe,0.39,55,1,0
+2026-04-10 00:00:00,State of Tocantins,1.54,46,5,0
+2026-04-10 00:00:00,State of Acre,0,9,0,0
+2026-04-10 00:00:00,Madrid,0,1,0,0
+2026-04-10 00:00:00,Lombardy,0,2,0,0
+2026-04-11 00:00:00,State of Alagoas,4.31,63,9,1
+2026-04-11 00:00:00,State of Amazonas,0.17,43,2,0
+2026-04-11 00:00:00,State of Bahia,4.33,226,13,2
+2026-04-11 00:00:00,Ceara,3.27,105,11,0
+2026-04-11 00:00:00,Federal District,1.76,50,5,0
+2026-04-11 00:00:00,State of Espirito Santo,2.08,165,8,0
+2026-04-11 00:00:00,State of Goias,0.97,133,6,0
+2026-04-11 00:00:00,State of Maranhao,0.55,79,4,0
+2026-04-11 00:00:00,State of Minas Gerais,58.12,1148,80,4
+2026-04-11 00:00:00,State of Mato Grosso do Sul,1.92,113,11,0
+2026-04-11 00:00:00,State of Mato Grosso,0.24,94,1,0
+2026-04-11 00:00:00,State of Para,2.32,118,10,2
+2026-04-11 00:00:00,State of Paraiba,2.36,97,8,1
+2026-04-11 00:00:00,State of Pernambuco,19.55,490,29,1
+2026-04-11 00:00:00,State of Piaui,0.02,27,0,0
+2026-04-11 00:00:00,State of Parana,123.73,1231,96,7.06
+2026-04-11 00:00:00,State of Rio de Janeiro,7.1,243,20,0
+2026-04-11 00:00:00,State of Rio Grande do Norte,0.98,61,6,0
+2026-04-11 00:00:00,State of Rio Grande do Sul,1.35,282,10,0
+2026-04-11 00:00:00,State of Santa Catarina,4.24,249,15,1
+2026-04-11 00:00:00,State of Sao Paulo,167.26,1520,153,11.47
+2026-04-11 00:00:00,Bogota,0.25,2,1,0
+2026-04-11 00:00:00,Berlin,0,1,0,0
+2026-04-11 00:00:00,England,1.22,3,1,0
+2026-04-11 00:00:00,Aichi,0,1,0,0
+2026-04-11 00:00:00,Faro District,0,1,0,0
+2026-04-11 00:00:00,Leiria District,0,1,0,0
+2026-04-11 00:00:00,Lisbon,1.37,2,1,1
+2026-04-11 00:00:00,State of Amapa,0.02,11,0,0
+2026-04-11 00:00:00,State of Rondonia,0.33,46,2,0
+2026-04-11 00:00:00,State of Roraima,0.84,10,2,0
+2026-04-11 00:00:00,State of Sergipe,0.01,18,0,0
+2026-04-11 00:00:00,State of Tocantins,1.01,32,2,0
+2026-04-11 00:00:00,State of Acre,0.28,13,2,0
+2026-04-12 00:00:00,State of Alagoas,3,82,6,0
+2026-04-12 00:00:00,State of Amazonas,0.85,55,2,0
+2026-04-12 00:00:00,State of Bahia,3.46,255,7,1
+2026-04-12 00:00:00,Ceara,2.01,120,8,0
+2026-04-12 00:00:00,Federal District,1.05,54,3,0
+2026-04-12 00:00:00,State of Espirito Santo,4.58,212,14,0
+2026-04-12 00:00:00,State of Goias,1.54,135,7,0
+2026-04-12 00:00:00,State of Maranhao,0.14,73,3,0
+2026-04-12 00:00:00,State of Minas Gerais,87.07,1066,94,2
+2026-04-12 00:00:00,State of Mato Grosso do Sul,3.19,122,10,0
+2026-04-12 00:00:00,State of Mato Grosso,1.94,100,6,0
+2026-04-12 00:00:00,State of Para,1.68,120,6,1
+2026-04-12 00:00:00,State of Paraiba,1.49,81,4,0
+2026-04-12 00:00:00,State of Pernambuco,32.63,382,35,5
+2026-04-12 00:00:00,State of Piaui,0.47,33,3,0
+2026-04-12 00:00:00,State of Parana,123.56,1339,106,3
+2026-04-12 00:00:00,State of Rio de Janeiro,8.29,299,26,2
+2026-04-12 00:00:00,State of Rio Grande do Norte,1.99,76,6,2
+2026-04-12 00:00:00,State of Rio Grande do Sul,5.39,428,25,0
+2026-04-12 00:00:00,State of Santa Catarina,5.29,347,18,1
+2026-04-12 00:00:00,State of Sao Paulo,169.48,1582,161,7
+2026-04-12 00:00:00,Chiba,0,2,0,0
+2026-04-12 00:00:00,Aichi,0,2,0,0
+2026-04-12 00:00:00,North Holland,0,2,0,0
+2026-04-12 00:00:00,Guarda District,0.59,2,1,0
+2026-04-12 00:00:00,Leiria District,0,1,0,0
+2026-04-12 00:00:00,State of Amapa,0.31,23,1,0
+2026-04-12 00:00:00,State of Rondonia,1.04,36,2,0
+2026-04-12 00:00:00,State of Roraima,1.07,17,2,1
+2026-04-12 00:00:00,State of Sergipe,2.24,50,7,0
+2026-04-12 00:00:00,State of Tocantins,0.4,36,1,0
+2026-04-12 00:00:00,State of Acre,0.4,15,1,0
+2026-04-12 00:00:00,Alto Parana Department,0,2,0,0
+2026-04-13 00:00:00,Rio Negro Province,0,1,0,0
+2026-04-13 00:00:00,State of Alagoas,0.48,100,4,1
+2026-04-13 00:00:00,State of Amazonas,0.04,88,0,0
+2026-04-13 00:00:00,State of Bahia,2.23,356,5,1.02
+2026-04-13 00:00:00,Ceara,2.47,214,13,0
+2026-04-13 00:00:00,Federal District,0.28,101,2,0
+2026-04-13 00:00:00,State of Espirito Santo,1.62,254,14,1
+2026-04-13 00:00:00,State of Goias,4.55,216,16,1
+2026-04-13 00:00:00,State of Maranhao,0.25,120,6,0
+2026-04-13 00:00:00,State of Minas Gerais,141.01,1292,98,10
+2026-04-13 00:00:00,State of Mato Grosso do Sul,4.2,169,12,1.14
+2026-04-13 00:00:00,State of Mato Grosso,1.25,155,9,0
+2026-04-13 00:00:00,State of Para,2.65,161,7,0
+2026-04-13 00:00:00,State of Paraiba,2.83,144,7,1
+2026-04-13 00:00:00,State of Pernambuco,45.19,506,33,4
+2026-04-13 00:00:00,State of Piaui,0.03,60,0,0
+2026-04-13 00:00:00,State of Parana,162.59,1867,107,5
+2026-04-13 00:00:00,State of Rio de Janeiro,2.48,426,17,1
+2026-04-13 00:00:00,State of Rio Grande do Norte,1.61,120,7,0
+2026-04-13 00:00:00,State of Rio Grande do Sul,4.57,492,35,1
+2026-04-13 00:00:00,State of Santa Catarina,6.03,514,26,2
+2026-04-13 00:00:00,State of Sao Paulo,124.28,1891,124,9
+2026-04-13 00:00:00,Shiga,0.62,2,1,0
+2026-04-13 00:00:00,Leiria District,1.3,1,1,0
+2026-04-13 00:00:00,Porto District,0,1,0,0
+2026-04-13 00:00:00,State of Amapa,0.52,11,1,0
+2026-04-13 00:00:00,State of Rondonia,0.08,50,1,0
+2026-04-13 00:00:00,State of Roraima,0.1,13,1,0
+2026-04-13 00:00:00,State of Sergipe,1.13,62,2,0
+2026-04-13 00:00:00,State of Tocantins,0.24,38,1,0
+2026-04-13 00:00:00,State of Acre,0,19,0,0
+2026-04-13 00:00:00,Alto Parana Department,0,1,0,0
+2026-04-13 00:00:00,Amambay Department,0,1,0,0
+2026-04-13 00:00:00,Confluencia Department,0,1,0,0
+2026-04-14 00:00:00,Corrientes Province,0,1,0,0
+2026-04-14 00:00:00,State of Alagoas,0.97,51,4,1
+2026-04-14 00:00:00,State of Amazonas,0.82,71,4,1
+2026-04-14 00:00:00,State of Bahia,3.16,217,18,0
+2026-04-14 00:00:00,Ceara,0.22,120,2,0
+2026-04-14 00:00:00,Federal District,0.47,55,4,0
+2026-04-14 00:00:00,State of Espirito Santo,1.11,155,8,1
+2026-04-14 00:00:00,State of Goias,1.76,179,9,0
+2026-04-14 00:00:00,State of Maranhao,1.32,86,7,0
+2026-04-14 00:00:00,State of Minas Gerais,140.85,910,68,5.54
+2026-04-14 00:00:00,State of Mato Grosso do Sul,0.58,122,7,0
+2026-04-14 00:00:00,State of Mato Grosso,0.66,107,4,0
+2026-04-14 00:00:00,State of Para,1.45,124,7,0
+2026-04-14 00:00:00,State of Paraiba,0.56,76,2,0
+2026-04-14 00:00:00,State of Pernambuco,27.73,298,16,1.01
+2026-04-14 00:00:00,State of Piaui,0,41,0,0
+2026-04-14 00:00:00,State of Parana,175.59,1021,89,6
+2026-04-14 00:00:00,State of Rio de Janeiro,1.48,284,9,0
+2026-04-14 00:00:00,State of Rio Grande do Norte,0.65,57,5,0
+2026-04-14 00:00:00,State of Rio Grande do Sul,2.11,365,14,1.86
+2026-04-14 00:00:00,State of Santa Catarina,3.71,329,17,1
+2026-04-14 00:00:00,State of Sao Paulo,94.62,1427,94,13
+2026-04-14 00:00:00,Coimbra District,0,2,0,0
+2026-04-14 00:00:00,Lisbon,0,1,0,0
+2026-04-14 00:00:00,State of Amapa,0.21,10,1,0
+2026-04-14 00:00:00,State of Rondonia,0.45,57,1,0
+2026-04-14 00:00:00,State of Roraima,0.2,16,2,0
+2026-04-14 00:00:00,State of Sergipe,0.97,31,2,0
+2026-04-14 00:00:00,State of Tocantins,0.47,30,2,0
+2026-04-14 00:00:00,State of Acre,0.05,27,1,0
+2026-04-14 00:00:00,Alto Parana Department,0,2,0,0
+2026-04-15 00:00:00,State of Alagoas,3.27,51,7,1
+2026-04-15 00:00:00,State of Amazonas,0.42,65,2,0
+2026-04-15 00:00:00,State of Bahia,2.36,211,12,0
+2026-04-15 00:00:00,Ceara,0.28,107,4,0
+2026-04-15 00:00:00,Federal District,0.71,71,3,0
+2026-04-15 00:00:00,State of Espirito Santo,2.72,155,13,1
+2026-04-15 00:00:00,State of Goias,1.17,150,9,1
+2026-04-15 00:00:00,State of Maranhao,0.44,65,3,0
+2026-04-15 00:00:00,State of Minas Gerais,116.63,722,61,5.5
+2026-04-15 00:00:00,State of Mato Grosso do Sul,0.24,104,3,0
+2026-04-15 00:00:00,State of Mato Grosso,1.49,107,6,1
+2026-04-15 00:00:00,State of Para,2.9,135,4,1
+2026-04-15 00:00:00,State of Paraiba,1.23,108,5,0
+2026-04-15 00:00:00,State of Pernambuco,36.77,288,17,0
+2026-04-15 00:00:00,State of Piaui,1.95,59,3,0
+2026-04-15 00:00:00,State of Parana,132.46,904,78,3
+2026-04-15 00:00:00,State of Rio de Janeiro,6.09,289,23,3
+2026-04-15 00:00:00,State of Rio Grande do Norte,0.49,63,9,1
+2026-04-15 00:00:00,State of Rio Grande do Sul,1.92,321,14,1.14
+2026-04-15 00:00:00,State of Santa Catarina,1.28,271,6,0
+2026-04-15 00:00:00,State of Sao Paulo,138.32,1295,133,15
+2026-04-15 00:00:00,State of Amapa,0,12,0,0
+2026-04-15 00:00:00,State of Rondonia,0,43,0,0
+2026-04-15 00:00:00,State of Roraima,0,21,0,0
+2026-04-15 00:00:00,State of Sergipe,0.17,44,2,0
+2026-04-15 00:00:00,State of Tocantins,0.66,38,2,0
+2026-04-15 00:00:00,State of Acre,0,13,0,0
+2026-04-15 00:00:00,Wallonia,0,1,0,0
+2026-04-16 00:00:00,State of Alagoas,0.47,54,3,0
+2026-04-16 00:00:00,State of Amazonas,0.59,56,3,0
+2026-04-16 00:00:00,State of Bahia,4.81,178,13,0
+2026-04-16 00:00:00,Ceara,0.79,106,4,0
+2026-04-16 00:00:00,Federal District,0.9,53,6,1
+2026-04-16 00:00:00,State of Espirito Santo,3.18,132,15,2
+2026-04-16 00:00:00,State of Goias,1.89,125,10,0
+2026-04-16 00:00:00,State of Maranhao,0.78,55,3,0
+2026-04-16 00:00:00,State of Minas Gerais,133.8,849,75,4
+2026-04-16 00:00:00,State of Mato Grosso do Sul,2.03,106,8,1
+2026-04-16 00:00:00,State of Mato Grosso,0.78,79,8,0
+2026-04-16 00:00:00,State of Para,2.04,115,10,1
+2026-04-16 00:00:00,State of Paraiba,1.47,110,9,0
+2026-04-16 00:00:00,State of Pernambuco,18.93,314,18,0
+2026-04-16 00:00:00,State of Piaui,0.31,46,2,0
+2026-04-16 00:00:00,State of Parana,158.32,1114,96,6
+2026-04-16 00:00:00,State of Rio de Janeiro,1.43,246,10,0
+2026-04-16 00:00:00,State of Rio Grande do Norte,0.26,68,1,0
+2026-04-16 00:00:00,State of Rio Grande do Sul,3.13,326,24,0
+2026-04-16 00:00:00,State of Santa Catarina,3.82,217,7,0
+2026-04-16 00:00:00,State of Sao Paulo,163.32,1362,139,6
+2026-04-16 00:00:00,Bolivar,0,2,0,0
+2026-04-16 00:00:00,State of Amapa,0.31,7,1,0
+2026-04-16 00:00:00,State of Rondonia,0.37,40,2,0
+2026-04-16 00:00:00,State of Roraima,0.02,15,0,0
+2026-04-16 00:00:00,State of Sergipe,0.39,33,2,0
+2026-04-16 00:00:00,State of Tocantins,0.25,19,1,0
+2026-04-16 00:00:00,State of Acre,0,8,0,0
+2026-04-16 00:00:00,Canindeyu Department,0,2,0,0
+2026-04-17 00:00:00,State of Alagoas,0.02,60,0,0
+2026-04-17 00:00:00,State of Amazonas,0.88,68,5,0
+2026-04-17 00:00:00,State of Bahia,4.54,316,10,1
+2026-04-17 00:00:00,Ceara,1.44,154,8,0
+2026-04-17 00:00:00,Federal District,0.15,98,2,0
+2026-04-17 00:00:00,State of Espirito Santo,3.68,184,12,1
+2026-04-17 00:00:00,State of Goias,1.89,167,8,0
+2026-04-17 00:00:00,State of Maranhao,0.25,101,3,0
+2026-04-17 00:00:00,State of Minas Gerais,163.91,1127,85,6.02
+2026-04-17 00:00:00,State of Mato Grosso do Sul,1.04,132,8,0.14
+2026-04-17 00:00:00,State of Mato Grosso,2.35,158,8,1
+2026-04-17 00:00:00,State of Para,2.69,128,9,1
+2026-04-17 00:00:00,State of Paraiba,0.36,96,1,0
+2026-04-17 00:00:00,State of Pernambuco,20.64,408,18,0.99
+2026-04-17 00:00:00,State of Piaui,0.01,49,0,0
+2026-04-17 00:00:00,State of Parana,140.24,1105,84,3
+2026-04-17 00:00:00,State of Rio de Janeiro,3.08,381,20,0
+2026-04-17 00:00:00,State of Rio Grande do Norte,0.14,82,2,0
+2026-04-17 00:00:00,State of Rio Grande do Sul,7.2,417,21,0
+2026-04-17 00:00:00,State of Santa Catarina,3.83,364,19,1
+2026-04-17 00:00:00,State of Sao Paulo,161.81,1774,124,8
+2026-04-17 00:00:00,Lucerne,0,1,0,0
+2026-04-17 00:00:00,Coimbra District,0,1,0,0
+2026-04-17 00:00:00,State of Amapa,0,20,0,0
+2026-04-17 00:00:00,State of Rondonia,0.59,45,3,0
+2026-04-17 00:00:00,State of Roraima,0.2,19,1,0
+2026-04-17 00:00:00,State of Sergipe,0.37,44,3,0
+2026-04-17 00:00:00,State of Tocantins,0.8,43,4,0
+2026-04-17 00:00:00,State of Acre,0,15,0,0
+2026-04-18 00:00:00,Victoria,0.48,2,1,0
+2026-04-18 00:00:00,State of Alagoas,2.63,59,3,0
+2026-04-18 00:00:00,State of Amazonas,0.01,76,0,0
+2026-04-18 00:00:00,State of Bahia,1.29,258,7,0
+2026-04-18 00:00:00,Ceara,2.24,137,7,1
+2026-04-18 00:00:00,Federal District,1.27,58,6,2
+2026-04-18 00:00:00,State of Espirito Santo,2.34,144,13,1
+2026-04-18 00:00:00,State of Goias,1.12,137,8,1
+2026-04-18 00:00:00,State of Maranhao,1.04,88,3,1
+2026-04-18 00:00:00,State of Minas Gerais,130.85,926,79,4.04
+2026-04-18 00:00:00,State of Mato Grosso do Sul,1.84,104,6,1
+2026-04-18 00:00:00,State of Mato Grosso,2.01,108,9,0
+2026-04-18 00:00:00,State of Para,3,138,12,2
+2026-04-18 00:00:00,State of Paraiba,2.2,73,5,0
+2026-04-18 00:00:00,State of Pernambuco,32.43,404,29,1
+2026-04-18 00:00:00,State of Piaui,0.95,41,3,0
+2026-04-18 00:00:00,State of Parana,90.75,1396,84,8
+2026-04-18 00:00:00,State of Rio de Janeiro,5.21,242,13,0
+2026-04-18 00:00:00,State of Rio Grande do Norte,1.73,76,5,1
+2026-04-18 00:00:00,State of Rio Grande do Sul,2.92,278,12,2
+2026-04-18 00:00:00,State of Santa Catarina,4.14,309,9,0
+2026-04-18 00:00:00,State of Sao Paulo,201.68,1604,163,9
+2026-04-18 00:00:00,Baden-Wurttemberg,1.05,1,1,0
+2026-04-18 00:00:00,Shizuoka,0,2,0,0
+2026-04-18 00:00:00,Lisbon,0.67,3,1,0
+2026-04-18 00:00:00,State of Amapa,0.48,18,2,0
+2026-04-18 00:00:00,State of Rondonia,0.44,42,1,0
+2026-04-18 00:00:00,State of Roraima,0.45,12,2,0
+2026-04-18 00:00:00,State of Sergipe,0.29,27,2,0
+2026-04-18 00:00:00,State of Tocantins,0.41,29,2,0
+2026-04-18 00:00:00,State of Acre,0.16,19,1,0
+2026-04-19 00:00:00,State of Alagoas,1.86,108,6,0
+2026-04-19 00:00:00,State of Amazonas,0.67,132,4,1
+2026-04-19 00:00:00,State of Bahia,1.31,395,10,0
+2026-04-19 00:00:00,Ceara,2.59,263,7,2
+2026-04-19 00:00:00,Federal District,1.79,94,2,0
+2026-04-19 00:00:00,State of Espirito Santo,2.39,220,15,0
+2026-04-19 00:00:00,State of Goias,3.06,232,14,2
+2026-04-19 00:00:00,State of Maranhao,0.62,185,6,0
+2026-04-19 00:00:00,State of Minas Gerais,151.13,1247,86,10.04
+2026-04-19 00:00:00,State of Mato Grosso do Sul,2.08,151,7,1
+2026-04-19 00:00:00,State of Mato Grosso,1.31,162,10,0
+2026-04-19 00:00:00,State of Para,0.75,211,8,0
+2026-04-19 00:00:00,State of Paraiba,0.94,125,7,0
+2026-04-19 00:00:00,State of Pernambuco,20.56,467,28,0
+2026-04-19 00:00:00,State of Piaui,0.97,65,3,0
+2026-04-19 00:00:00,State of Parana,163.89,1311,121,10
+2026-04-19 00:00:00,State of Rio de Janeiro,4.32,401,20,3
+2026-04-19 00:00:00,State of Rio Grande do Norte,0.41,98,4,0
+2026-04-19 00:00:00,State of Rio Grande do Sul,1.79,388,13,1
+2026-04-19 00:00:00,State of Santa Catarina,5.69,392,17,2
+2026-04-19 00:00:00,State of Sao Paulo,177.54,1644,150,10
+2026-04-19 00:00:00,State of Amapa,0.09,18,2,0
+2026-04-19 00:00:00,State of Rondonia,0.39,65,2,0
+2026-04-19 00:00:00,State of Roraima,0.36,32,2,0
+2026-04-19 00:00:00,State of Sergipe,0.84,76,6,0
+2026-04-19 00:00:00,State of Tocantins,0.9,55,3,0
+2026-04-19 00:00:00,State of Acre,0,15,0,0
+2026-04-20 00:00:00,State of Alagoas,1.63,72,2,0
+2026-04-20 00:00:00,State of Amazonas,0.63,77,5,0
+2026-04-20 00:00:00,State of Bahia,3.88,343,18,2.98
+2026-04-20 00:00:00,Ceara,1.67,174,10,1
+2026-04-20 00:00:00,Federal District,1.56,112,10,1
+2026-04-20 00:00:00,State of Espirito Santo,1.72,235,11,1
+2026-04-20 00:00:00,State of Goias,1.43,227,8,1
+2026-04-20 00:00:00,State of Maranhao,1.1,109,2,0
+2026-04-20 00:00:00,State of Minas Gerais,107.27,1340,79,3.98
+2026-04-20 00:00:00,State of Mato Grosso do Sul,0.68,160,4,0
+2026-04-20 00:00:00,State of Mato Grosso,3.45,202,11,1
+2026-04-20 00:00:00,State of Para,1.24,158,5,0
+2026-04-20 00:00:00,State of Paraiba,0.89,100,5,1
+2026-04-20 00:00:00,State of Pernambuco,20.41,419,28,3.01
+2026-04-20 00:00:00,State of Piaui,1.21,46,4,0
+2026-04-20 00:00:00,State of Parana,149.3,1817,133,13
+2026-04-20 00:00:00,State of Rio de Janeiro,7.77,452,35,3
+2026-04-20 00:00:00,State of Rio Grande do Norte,0.35,69,2,0
+2026-04-20 00:00:00,State of Rio Grande do Sul,4.3,551,28,1
+2026-04-20 00:00:00,State of Santa Catarina,7.32,504,32,2
+2026-04-20 00:00:00,State of Sao Paulo,143.27,2527,186,15
+2026-04-20 00:00:00,State of Amapa,0.07,20,1,0
+2026-04-20 00:00:00,State of Rondonia,0.17,54,3,0
+2026-04-20 00:00:00,State of Roraima,0.06,26,1,0
+2026-04-20 00:00:00,State of Sergipe,1.35,60,5,0
+2026-04-20 00:00:00,State of Tocantins,0.39,43,2,0
+2026-04-20 00:00:00,State of Acre,0.1,17,1,0
+2026-04-20 00:00:00,Hai Phong,0.22,1,1,1
+2026-04-21 00:00:00,State of Alagoas,0.56,112,5,0
+2026-04-21 00:00:00,State of Amazonas,1.5,88,8,0
+2026-04-21 00:00:00,State of Bahia,1.35,336,15,0.01
+2026-04-21 00:00:00,Ceara,0.65,202,5,0
+2026-04-21 00:00:00,Federal District,2.38,140,10,0
+2026-04-21 00:00:00,State of Espirito Santo,2.1,199,14,0
+2026-04-21 00:00:00,State of Goias,3.42,244,15,0
+2026-04-21 00:00:00,State of Maranhao,0.02,104,0,0
+2026-04-21 00:00:00,State of Minas Gerais,69.25,1589,77,3
+2026-04-21 00:00:00,State of Mato Grosso do Sul,3.62,159,11,1
+2026-04-21 00:00:00,State of Mato Grosso,1.74,146,6,0
+2026-04-21 00:00:00,State of Para,1.72,182,11,1
+2026-04-21 00:00:00,State of Paraiba,1.04,177,4,0
+2026-04-21 00:00:00,State of Pernambuco,31.7,924,50,0
+2026-04-21 00:00:00,State of Piaui,2.64,56,6,0
+2026-04-21 00:00:00,State of Parana,137.87,1974,129,4
+2026-04-21 00:00:00,State of Rio de Janeiro,3.05,424,14,1
+2026-04-21 00:00:00,State of Rio Grande do Norte,0.69,108,2,0
+2026-04-21 00:00:00,State of Rio Grande do Sul,3.09,525,28,0
+2026-04-21 00:00:00,State of Santa Catarina,7.9,549,24,2
+2026-04-21 00:00:00,State of Sao Paulo,150.36,1916,163,15
+2026-04-21 00:00:00,State of Amapa,1.14,23,2,0
+2026-04-21 00:00:00,State of Rondonia,0.07,49,1,0
+2026-04-21 00:00:00,State of Roraima,0,19,0,0
+2026-04-21 00:00:00,State of Sergipe,0.61,66,6,1
+2026-04-21 00:00:00,State of Tocantins,2.02,57,8,1
+2026-04-21 00:00:00,State of Acre,0.13,14,1,0
+2026-04-21 00:00:00,Aragon,1.35,1,1,0
+2026-04-22 00:00:00,State of Alagoas,0.14,106,3,0
+2026-04-22 00:00:00,State of Amazonas,0.65,110,3,0
+2026-04-22 00:00:00,State of Bahia,6.2,384,32,1.99
+2026-04-22 00:00:00,Ceara,0.61,184,5,1
+2026-04-22 00:00:00,Federal District,0.49,104,2,0
+2026-04-22 00:00:00,State of Espirito Santo,1.9,289,23,1
+2026-04-22 00:00:00,State of Goias,1.2,232,9,0
+2026-04-22 00:00:00,State of Maranhao,2.48,131,14,1
+2026-04-22 00:00:00,State of Minas Gerais,80.4,1362,81,2.02
+2026-04-22 00:00:00,State of Mato Grosso do Sul,1.98,215,9,0
+2026-04-22 00:00:00,State of Mato Grosso,2.09,191,11,0
+2026-04-22 00:00:00,State of Para,2.01,196,11,0
+2026-04-22 00:00:00,State of Paraiba,1.8,131,5,0
+2026-04-22 00:00:00,State of Pernambuco,32.29,600,28,2
+2026-04-22 00:00:00,State of Piaui,0.19,65,5,0
+2026-04-22 00:00:00,State of Parana,146.6,1814,110,5
+2026-04-22 00:00:00,State of Rio de Janeiro,4.13,506,25,0
+2026-04-22 00:00:00,State of Rio Grande do Norte,4.97,112,9,1
+2026-04-22 00:00:00,State of Rio Grande do Sul,6.48,606,37,2
+2026-04-22 00:00:00,State of Santa Catarina,7.42,577,24,0
+2026-04-22 00:00:00,State of Sao Paulo,150.22,2354,169,12
+2026-04-22 00:00:00,Zurich,1.44,2,1,0
+2026-04-22 00:00:00,Faro District,0,3,0,0
+2026-04-22 00:00:00,Leiria District,0,1,0,0
+2026-04-22 00:00:00,Lisbon,2.39,1,1,0
+2026-04-22 00:00:00,State of Amapa,0.02,17,1,0
+2026-04-22 00:00:00,State of Rondonia,0.88,64,5,1
+2026-04-22 00:00:00,State of Roraima,0.02,30,0,0
+2026-04-22 00:00:00,State of Sergipe,2.47,51,5,1
+2026-04-22 00:00:00,State of Tocantins,0.46,49,3,0
+2026-04-22 00:00:00,State of Acre,0.72,23,2,0
+2026-04-23 00:00:00,State of Alagoas,1.24,97,4,0
+2026-04-23 00:00:00,State of Amazonas,1.18,93,5,0
+2026-04-23 00:00:00,State of Bahia,2.24,362,17,0
+2026-04-23 00:00:00,Ceara,2.68,219,12,1
+2026-04-23 00:00:00,Federal District,2.08,109,8,1.99
+2026-04-23 00:00:00,State of Espirito Santo,5.19,268,13,0
+2026-04-23 00:00:00,State of Goias,1.54,231,10,0
+2026-04-23 00:00:00,State of Maranhao,2.16,104,8,1
+2026-04-23 00:00:00,State of Minas Gerais,69.97,1695,81,5.01
+2026-04-23 00:00:00,State of Mato Grosso do Sul,2.29,224,8,0
+2026-04-23 00:00:00,State of Mato Grosso,1.81,196,6,0
+2026-04-23 00:00:00,State of Para,2.31,138,8,0
+2026-04-23 00:00:00,State of Paraiba,0.81,165,4,0
+2026-04-23 00:00:00,State of Pernambuco,20.09,784,32,2
+2026-04-23 00:00:00,State of Piaui,0.56,65,3,1
+2026-04-23 00:00:00,State of Parana,135.75,1755,118,11
+2026-04-23 00:00:00,State of Rio de Janeiro,6.48,540,27,1
+2026-04-23 00:00:00,State of Rio Grande do Norte,8.32,125,14,1
+2026-04-23 00:00:00,State of Rio Grande do Sul,3.01,649,17,0
+2026-04-23 00:00:00,State of Santa Catarina,9.38,628,29,1
+2026-04-23 00:00:00,State of Sao Paulo,134.63,2215,142,9.01
+2026-04-23 00:00:00,Aveiro District,0,1,0,0
+2026-04-23 00:00:00,State of Amapa,0.35,24,1,0
+2026-04-23 00:00:00,State of Rondonia,0.07,60,1,0
+2026-04-23 00:00:00,State of Roraima,0.4,34,1,0
+2026-04-23 00:00:00,State of Sergipe,1,72,3,0
+2026-04-23 00:00:00,State of Tocantins,0.62,39,3,0
+2026-04-23 00:00:00,State of Acre,0,19,0,0
+2026-04-23 00:00:00,Lunda Sul Province,0,2,0,0
+2026-04-24 00:00:00,State of Alagoas,1.85,72,5,0
+2026-04-24 00:00:00,State of Amazonas,0.31,56,1,0
+2026-04-24 00:00:00,State of Bahia,2.3,284,10,0
+2026-04-24 00:00:00,Ceara,2.34,149,8,0
+2026-04-24 00:00:00,Federal District,0.01,75,0,0
+2026-04-24 00:00:00,State of Espirito Santo,2.13,185,6,1
+2026-04-24 00:00:00,State of Goias,2.07,174,6,0
+2026-04-24 00:00:00,State of Maranhao,0.35,56,2,0
+2026-04-24 00:00:00,State of Minas Gerais,48.85,957,68,5.94
+2026-04-24 00:00:00,State of Mato Grosso do Sul,2.44,169,5,0
+2026-04-24 00:00:00,State of Mato Grosso,1.13,113,1,0
+2026-04-24 00:00:00,State of Para,1,101,4,0
+2026-04-24 00:00:00,State of Paraiba,1.32,106,8,0
+2026-04-24 00:00:00,State of Pernambuco,15.91,375,19,4
+2026-04-24 00:00:00,State of Piaui,0,34,0,0
+2026-04-24 00:00:00,State of Parana,97.21,1483,108,5
+2026-04-24 00:00:00,State of Rio de Janeiro,7.08,471,20,3
+2026-04-24 00:00:00,State of Rio Grande do Norte,2.13,95,4,1
+2026-04-24 00:00:00,State of Rio Grande do Sul,2.88,564,16,1
+2026-04-24 00:00:00,State of Santa Catarina,4.75,500,15,1
+2026-04-24 00:00:00,State of Sao Paulo,114.7,1806,132,11
+2026-04-24 00:00:00,Mie,0,2,0,0
+2026-04-24 00:00:00,Federal Territory of Kuala Lumpur,0,1,0,0
+2026-04-24 00:00:00,Porto District,0,1,0,0
+2026-04-24 00:00:00,Massachusetts,0,2,0,0
+2026-04-24 00:00:00,State of Amapa,0,13,0,0
+2026-04-24 00:00:00,State of Rondonia,1.05,52,7,0
+2026-04-24 00:00:00,State of Roraima,0.1,22,1,0
+2026-04-24 00:00:00,State of Sergipe,0,42,0,0
+2026-04-24 00:00:00,State of Tocantins,0.07,29,1,0
+2026-04-24 00:00:00,State of Acre,0.04,13,1,0
+2026-04-25 00:00:00,State of Alagoas,0.72,135,3,1
+2026-04-25 00:00:00,State of Amazonas,1.02,68,3,0
+2026-04-25 00:00:00,State of Bahia,4.78,435,21,1
+2026-04-25 00:00:00,Ceara,1.72,225,7,1
+2026-04-25 00:00:00,Federal District,1.79,126,6,0
+2026-04-25 00:00:00,State of Espirito Santo,2.12,277,7,0
+2026-04-25 00:00:00,State of Goias,2.62,212,7,0
+2026-04-25 00:00:00,State of Maranhao,1.89,109,9,0
+2026-04-25 00:00:00,State of Minas Gerais,40.46,1486,69,5.99
+2026-04-25 00:00:00,State of Mato Grosso do Sul,2.03,241,8,0
+2026-04-25 00:00:00,State of Mato Grosso,3.68,193,11,1
+2026-04-25 00:00:00,State of Para,1.31,173,6,0
+2026-04-25 00:00:00,State of Paraiba,0.03,173,0,0
+2026-04-25 00:00:00,State of Pernambuco,12.27,655,23,4
+2026-04-25 00:00:00,State of Piaui,0.44,59,3,0
+2026-04-25 00:00:00,State of Parana,78.31,1624,97,9.94
+2026-04-25 00:00:00,State of Rio de Janeiro,7.11,592,27,2
+2026-04-25 00:00:00,State of Rio Grande do Norte,2,133,1,0
+2026-04-25 00:00:00,State of Rio Grande do Sul,5.7,696,24,0
+2026-04-25 00:00:00,State of Santa Catarina,4.06,640,10,0
+2026-04-25 00:00:00,State of Sao Paulo,93.2,2580,141,15.99
+2026-04-25 00:00:00,Aveiro District,0,2,0,0
+2026-04-25 00:00:00,Leiria District,1.8,1,1,0
+2026-04-25 00:00:00,Setubal,0,1,0,0
+2026-04-25 00:00:00,Massachusetts,0.8,1,1,0
+2026-04-25 00:00:00,State of Amapa,0,15,0,0
+2026-04-25 00:00:00,State of Rondonia,0.21,56,2,0
+2026-04-25 00:00:00,State of Roraima,0.01,25,1,0
+2026-04-25 00:00:00,State of Sergipe,0.09,49,1,0
+2026-04-25 00:00:00,State of Tocantins,0.5,41,2,1
+2026-04-25 00:00:00,State of Acre,2.07,16,2,0
+2026-04-25 00:00:00,Canindeyu Department,0,2,0,0
+2026-04-25 00:00:00,Alto Parana Department,0.76,5,1,1
+2026-04-26 00:00:00,State of Alagoas,1.19,130,4,0
+2026-04-26 00:00:00,State of Amazonas,0.13,81,1,0
+2026-04-26 00:00:00,State of Bahia,2.87,482,12,0
+2026-04-26 00:00:00,Ceara,2.04,283,11,0
+2026-04-26 00:00:00,Federal District,1.29,136,5,0
+2026-04-26 00:00:00,State of Espirito Santo,2.9,296,12,0
+2026-04-26 00:00:00,State of Goias,4.84,289,12,0
+2026-04-26 00:00:00,State of Maranhao,0.47,174,4,0
+2026-04-26 00:00:00,State of Minas Gerais,78,1641,96,2
+2026-04-26 00:00:00,State of Mato Grosso do Sul,3.24,199,7,1
+2026-04-26 00:00:00,State of Mato Grosso,1.03,223,6,1
+2026-04-26 00:00:00,State of Para,1.72,220,12,0
+2026-04-26 00:00:00,State of Paraiba,1.21,144,8,0
+2026-04-26 00:00:00,State of Pernambuco,27.97,499,30,2
+2026-04-26 00:00:00,State of Piaui,0.24,72,3,0
+2026-04-26 00:00:00,State of Parana,114.89,1896,138,10
+2026-04-26 00:00:00,State of Rio de Janeiro,7.45,643,28,1
+2026-04-26 00:00:00,State of Rio Grande do Norte,0.45,132,3,2
+2026-04-26 00:00:00,State of Rio Grande do Sul,5.62,669,26,0
+2026-04-26 00:00:00,State of Santa Catarina,8.67,789,37,1
+2026-04-26 00:00:00,State of Sao Paulo,113.53,3091,176,11
+2026-04-26 00:00:00,Santiago Metropolitan Region,0,1,0,0
+2026-04-26 00:00:00,Braga,0,1,0,0
+2026-04-26 00:00:00,Faro District,0,1,0,0
+2026-04-26 00:00:00,Florida,0,1,0,0
+2026-04-26 00:00:00,State of Amapa,0,11,0,0
+2026-04-26 00:00:00,State of Rondonia,0.06,84,1,0
+2026-04-26 00:00:00,State of Roraima,0.06,22,1,0
+2026-04-26 00:00:00,State of Sergipe,0.56,75,3,0
+2026-04-26 00:00:00,State of Tocantins,0.08,54,1,0
+2026-04-26 00:00:00,State of Acre,0,11,0,0
+2026-04-27 00:00:00,State of Alagoas,0.39,79,1,0
+2026-04-27 00:00:00,State of Amazonas,0.59,74,3,0
+2026-04-27 00:00:00,State of Bahia,6.55,444,19,1
+2026-04-27 00:00:00,Ceara,2.04,237,11,1
+2026-04-27 00:00:00,Federal District,1.37,118,8,1
+2026-04-27 00:00:00,State of Espirito Santo,3.67,334,15,0
+2026-04-27 00:00:00,State of Goias,5.73,197,11,1
+2026-04-27 00:00:00,State of Maranhao,0.49,126,2,0
+2026-04-27 00:00:00,State of Minas Gerais,62.46,1462,70,2
+2026-04-27 00:00:00,State of Mato Grosso do Sul,1.58,269,4,0
+2026-04-27 00:00:00,State of Mato Grosso,1.08,166,6,0
+2026-04-27 00:00:00,State of Para,2.13,177,7,0
+2026-04-27 00:00:00,State of Paraiba,1.76,95,7,0
+2026-04-27 00:00:00,State of Pernambuco,16.07,477,19,3
+2026-04-27 00:00:00,State of Piaui,2.67,64,2,0
+2026-04-27 00:00:00,State of Parana,87.83,2535,128,6
+2026-04-27 00:00:00,State of Rio de Janeiro,5,681,28,3
+2026-04-27 00:00:00,State of Rio Grande do Norte,0.96,112,4,0
+2026-04-27 00:00:00,State of Rio Grande do Sul,5.41,734,30,0
+2026-04-27 00:00:00,State of Santa Catarina,6.64,829,26,0
+2026-04-27 00:00:00,State of Sao Paulo,119.9,3339,167,7
+2026-04-27 00:00:00,Setubal,0,1,0,0
+2026-04-27 00:00:00,State of Amapa,0.43,21,1,0
+2026-04-27 00:00:00,State of Rondonia,0.53,83,2,0
+2026-04-27 00:00:00,State of Roraima,0.04,20,1,0
+2026-04-27 00:00:00,State of Sergipe,1.36,83,7,0
+2026-04-27 00:00:00,State of Tocantins,0.5,47,2,0
+2026-04-27 00:00:00,State of Acre,0,27,0,0
+2026-04-27 00:00:00,Lazio,0,1,0,0
+2026-04-27 00:00:00,Alto Parana Department,0,1,0,0
+2026-04-28 00:00:00,State of Alagoas,0.26,54,2,0
+2026-04-28 00:00:00,State of Amazonas,0.73,65,3,0
+2026-04-28 00:00:00,State of Bahia,4.66,358,12,0
+2026-04-28 00:00:00,Ceara,0.91,137,6,0
+2026-04-28 00:00:00,Federal District,1.19,110,7,0
+2026-04-28 00:00:00,State of Espirito Santo,2.74,229,16,1
+2026-04-28 00:00:00,State of Goias,1.35,181,10,0
+2026-04-28 00:00:00,State of Maranhao,0.02,82,0,0
+2026-04-28 00:00:00,State of Minas Gerais,52.91,1137,66,5
+2026-04-28 00:00:00,State of Mato Grosso do Sul,2.3,170,9,0
+2026-04-28 00:00:00,State of Mato Grosso,1.21,102,6,0
+2026-04-28 00:00:00,State of Para,0.71,129,6,0
+2026-04-28 00:00:00,State of Paraiba,0.09,99,1,0
+2026-04-28 00:00:00,State of Pernambuco,13.78,280,19,0
+2026-04-28 00:00:00,State of Piaui,1.4,39,5,0
+2026-04-28 00:00:00,State of Parana,129.96,2272,147,7
+2026-04-28 00:00:00,State of Rio de Janeiro,6.01,551,25,0
+2026-04-28 00:00:00,State of Rio Grande do Norte,2.08,72,5,0
+2026-04-28 00:00:00,State of Rio Grande do Sul,4.46,479,30,2
+2026-04-28 00:00:00,State of Santa Catarina,8.33,550,21,2
+2026-04-28 00:00:00,State of Sao Paulo,93.26,2578,155,7
+2026-04-28 00:00:00,Santiago Metropolitan Region,0,2,0,0
+2026-04-28 00:00:00,Aveiro District,0,1,0,0
+2026-04-28 00:00:00,Minnesota,0,2,0,0
+2026-04-28 00:00:00,State of Amapa,0,13,0,0
+2026-04-28 00:00:00,State of Rondonia,0.85,48,3,0
+2026-04-28 00:00:00,State of Roraima,0.01,8,1,0
+2026-04-28 00:00:00,State of Sergipe,1.24,51,4,0
+2026-04-28 00:00:00,State of Tocantins,0.23,34,3,0
+2026-04-28 00:00:00,State of Acre,0,12,0,0
+2026-04-28 00:00:00,Alto Parana Department,0,2,0,0
+2026-04-29 00:00:00,State of Alagoas,0.03,48,0,0
+2026-04-29 00:00:00,State of Amazonas,0.51,32,1,1
+2026-04-29 00:00:00,State of Bahia,0.56,169,3,0
+2026-04-29 00:00:00,Ceara,0.83,102,3,0
+2026-04-29 00:00:00,Federal District,0.23,84,1,0
+2026-04-29 00:00:00,State of Espirito Santo,1.48,182,7,0
+2026-04-29 00:00:00,State of Goias,2.8,134,11,1
+2026-04-29 00:00:00,State of Maranhao,0.94,45,2,0
+2026-04-29 00:00:00,State of Minas Gerais,47.91,870,62,8
+2026-04-29 00:00:00,State of Mato Grosso do Sul,3.37,112,9,1
+2026-04-29 00:00:00,State of Mato Grosso,1.15,90,5,0
+2026-04-29 00:00:00,State of Para,2.2,96,7,0
+2026-04-29 00:00:00,State of Paraiba,1.57,51,3,0
+2026-04-29 00:00:00,State of Pernambuco,7.92,270,12,0
+2026-04-29 00:00:00,State of Piaui,0,22,0,0
+2026-04-29 00:00:00,State of Parana,81.84,1788,83,6
+2026-04-29 00:00:00,State of Rio de Janeiro,5.37,371,21,1
+2026-04-29 00:00:00,State of Rio Grande do Norte,0.4,42,2,0
+2026-04-29 00:00:00,State of Rio Grande do Sul,3.25,383,20,0
+2026-04-29 00:00:00,State of Santa Catarina,9.63,411,27,2
+2026-04-29 00:00:00,State of Sao Paulo,91.65,1947,130,7
+2026-04-29 00:00:00,Tokyo,2.32,1,2,0
+2026-04-29 00:00:00,State of Amapa,0.55,6,1,0
+2026-04-29 00:00:00,State of Rondonia,1.69,36,3,2
+2026-04-29 00:00:00,State of Roraima,0.1,14,1,0
+2026-04-29 00:00:00,State of Sergipe,0.44,30,2,0
+2026-04-29 00:00:00,State of Tocantins,0.06,23,1,0
+2026-04-29 00:00:00,State of Acre,0.46,5,1,0
+2026-04-29 00:00:00,Comuna 3,0,3,0,0
+2026-04-30 00:00:00,French Guiana,0,2,0,0
+2026-04-30 00:00:00,Buenos Aires,0,1,0,0
+2026-04-30 00:00:00,State of Alagoas,1.89,142,6,0
+2026-04-30 00:00:00,State of Amazonas,1.22,88,3,0
+2026-04-30 00:00:00,State of Bahia,2.39,522,12,2
+2026-04-30 00:00:00,Ceara,0.16,185,3,0
+2026-04-30 00:00:00,Federal District,0.67,119,4,0
+2026-04-30 00:00:00,State of Espirito Santo,3.95,318,13,0
+2026-04-30 00:00:00,State of Goias,1.58,259,3,0
+2026-04-30 00:00:00,State of Maranhao,1.24,106,3,1
+2026-04-30 00:00:00,State of Minas Gerais,43.43,1447,75,2.99
+2026-04-30 00:00:00,State of Mato Grosso do Sul,2.13,257,5,0
+2026-04-30 00:00:00,State of Mato Grosso,1.22,180,4,0
+2026-04-30 00:00:00,State of Para,1.26,172,5,0
+2026-04-30 00:00:00,State of Paraiba,0.64,219,2,0
+2026-04-30 00:00:00,State of Pernambuco,15.46,674,29,2
+2026-04-30 00:00:00,State of Piaui,0.18,44,1,0
+2026-04-30 00:00:00,State of Parana,55.2,1921,92,4
+2026-04-30 00:00:00,State of Rio de Janeiro,8.82,654,21,0
+2026-04-30 00:00:00,State of Rio Grande do Norte,0.29,135,2,1
+2026-04-30 00:00:00,State of Rio Grande do Sul,3.2,647,20,3
+2026-04-30 00:00:00,State of Santa Catarina,4.15,656,14,0
+2026-04-30 00:00:00,State of Sao Paulo,91.56,3597,153,4.98
+2026-04-30 00:00:00,Catalonia,0,1,0,0
+2026-04-30 00:00:00,England,1.88,1,1,0
+2026-04-30 00:00:00,State of Amapa,0.76,27,2,0
+2026-04-30 00:00:00,State of Rondonia,0.11,82,1,0
+2026-04-30 00:00:00,State of Roraima,0.82,37,2,1
+2026-04-30 00:00:00,State of Sergipe,0.68,70,4,0
+2026-04-30 00:00:00,State of Tocantins,0.02,54,0,0
+2026-04-30 00:00:00,State of Acre,0.21,25,2,0
+2026-04-30 00:00:00,County Dublin,0,1,0,0
+2026-04-30 00:00:00,Alto Parana Department,0,1,0,0
+2026-05-01 00:00:00,State of Alagoas,2.01,139,6,0
+2026-05-01 00:00:00,State of Amazonas,0.58,77,3,0
+2026-05-01 00:00:00,State of Bahia,3.52,470,11,1
+2026-05-01 00:00:00,Ceara,2.44,286,11,0
+2026-05-01 00:00:00,Federal District,0.87,117,4,0
+2026-05-01 00:00:00,State of Espirito Santo,2.79,317,11,1
+2026-05-01 00:00:00,State of Goias,5.44,204,14,3.02
+2026-05-01 00:00:00,State of Maranhao,0.23,87,4,0
+2026-05-01 00:00:00,State of Minas Gerais,42.46,1500,67,4
+2026-05-01 00:00:00,State of Mato Grosso do Sul,0.37,179,3,0
+2026-05-01 00:00:00,State of Mato Grosso,2.69,163,8,1
+2026-05-01 00:00:00,State of Para,3.97,160,11,0
+2026-05-01 00:00:00,State of Paraiba,1.85,267,7,0
+2026-05-01 00:00:00,State of Pernambuco,41.25,1107,42,0
+2026-05-01 00:00:00,State of Piaui,0.02,60,0,0
+2026-05-01 00:00:00,State of Parana,79.26,1690,102,7
+2026-05-01 00:00:00,State of Rio de Janeiro,8.53,617,22,2
+2026-05-01 00:00:00,State of Rio Grande do Norte,1.1,190,5,0
+2026-05-01 00:00:00,State of Rio Grande do Sul,4.3,720,18,1
+2026-05-01 00:00:00,State of Santa Catarina,8.17,634,22,0
+2026-05-01 00:00:00,State of Sao Paulo,111.36,3811,158,10
+2026-05-01 00:00:00,State of Amapa,0.05,12,1,0
+2026-05-01 00:00:00,State of Rondonia,0.97,69,2,0
+2026-05-01 00:00:00,State of Roraima,0.28,17,1,0
+2026-05-01 00:00:00,State of Sergipe,2.5,83,7,2
+2026-05-01 00:00:00,State of Tocantins,0.04,49,0,0
+2026-05-01 00:00:00,State of Acre,0,15,0,0
+2026-05-01 00:00:00,Alto Parana Department,0,2,0,0
+2026-05-01 00:00:00,Undefined id geoTargetConstants/9241185,0,1,0,0
+2026-05-02 00:00:00,State of Alagoas,1.62,154,5,0
+2026-05-02 00:00:00,State of Amazonas,0.77,80,2,0
+2026-05-02 00:00:00,State of Bahia,3.37,529,17,0
+2026-05-02 00:00:00,Ceara,2.12,330,11,0
+2026-05-02 00:00:00,Federal District,2.94,154,14,0
+2026-05-02 00:00:00,State of Espirito Santo,2.08,321,9,0
+2026-05-02 00:00:00,State of Goias,3.11,326,13,0
+2026-05-02 00:00:00,State of Maranhao,2.41,157,7,0
+2026-05-02 00:00:00,State of Minas Gerais,50.61,1731,74,6
+2026-05-02 00:00:00,State of Mato Grosso do Sul,2.36,259,10,0
+2026-05-02 00:00:00,State of Mato Grosso,2.46,195,8,0
+2026-05-02 00:00:00,State of Para,2.95,215,9,2
+2026-05-02 00:00:00,State of Paraiba,1.8,253,7,1
+2026-05-02 00:00:00,State of Pernambuco,23.44,770,38,2.99
+2026-05-02 00:00:00,State of Piaui,0,67,0,0
+2026-05-02 00:00:00,State of Parana,111.31,1914,121,6
+2026-05-02 00:00:00,State of Rio de Janeiro,3.25,690,16,0
+2026-05-02 00:00:00,State of Rio Grande do Norte,1.23,133,5,0
+2026-05-02 00:00:00,State of Rio Grande do Sul,5.46,739,29,0
+2026-05-02 00:00:00,State of Santa Catarina,10.33,757,23,0
+2026-05-02 00:00:00,State of Sao Paulo,124.18,3291,196,8
+2026-05-02 00:00:00,Ile-de-France,0.85,1,1,0
+2026-05-02 00:00:00,England,0,1,0,0
+2026-05-02 00:00:00,Tokyo,0,1,0,0
+2026-05-02 00:00:00,Porto District,0,1,0,0
+2026-05-02 00:00:00,Massachusetts,3.56,2,2,1
+2026-05-02 00:00:00,State of Amapa,0,26,0,0
+2026-05-02 00:00:00,State of Rondonia,0.61,72,4,0
+2026-05-02 00:00:00,State of Roraima,0,9,0,0
+2026-05-02 00:00:00,State of Sergipe,0.39,76,2,0
+2026-05-02 00:00:00,State of Tocantins,0.57,59,2,0
+2026-05-02 00:00:00,State of Acre,0.05,13,1,0
+2026-05-02 00:00:00,County Limerick,0,1,0,0
+2026-05-03 00:00:00,State of Alagoas,2.07,245,9,0
+2026-05-03 00:00:00,State of Amazonas,0.04,87,0,0
+2026-05-03 00:00:00,State of Bahia,3.78,603,20,2
+2026-05-03 00:00:00,Ceara,1.96,349,13,1
+2026-05-03 00:00:00,Federal District,0.44,159,3,0
+2026-05-03 00:00:00,State of Espirito Santo,3.72,392,14,1
+2026-05-03 00:00:00,State of Goias,5.18,412,24,1
+2026-05-03 00:00:00,State of Maranhao,0.82,154,9,0
+2026-05-03 00:00:00,State of Minas Gerais,54.23,2201,107,6
+2026-05-03 00:00:00,State of Mato Grosso do Sul,2.39,295,8,1
+2026-05-03 00:00:00,State of Mato Grosso,2.72,277,8,1
+2026-05-03 00:00:00,State of Para,0.67,270,4,0
+2026-05-03 00:00:00,State of Paraiba,3.31,259,7,0
+2026-05-03 00:00:00,State of Pernambuco,16.36,1470,40,0
+2026-05-03 00:00:00,State of Piaui,0.1,83,1,0
+2026-05-03 00:00:00,State of Parana,87.95,1982,112,13
+2026-05-03 00:00:00,State of Rio de Janeiro,10.1,901,32,0
+2026-05-03 00:00:00,State of Rio Grande do Norte,2.08,133,4,0
+2026-05-03 00:00:00,State of Rio Grande do Sul,5.68,693,26,2
+2026-05-03 00:00:00,State of Santa Catarina,8.75,756,23,1
+2026-05-03 00:00:00,State of Sao Paulo,124.14,3326,184,9
+2026-05-03 00:00:00,Rhineland-Palatinate,0,2,0,0
+2026-05-03 00:00:00,Setubal,0,1,0,0
+2026-05-03 00:00:00,Viseu District,0,1,0,0
+2026-05-03 00:00:00,State of Amapa,0,30,0,0
+2026-05-03 00:00:00,State of Rondonia,0.19,75,2,0
+2026-05-03 00:00:00,State of Roraima,0.02,18,0,0
+2026-05-03 00:00:00,State of Sergipe,0.54,109,5,0
+2026-05-03 00:00:00,State of Tocantins,0.71,48,1,0
+2026-05-03 00:00:00,State of Acre,0,14,0,0
+2026-05-03 00:00:00,Alto Parana Department,0,2,0,0
+2026-05-04 00:00:00,French Guiana,0,1,0,0
+2026-05-04 00:00:00,Buenos Aires Province,0,1,0,0
+2026-05-04 00:00:00,Buenos Aires,0,3,0,0
+2026-05-04 00:00:00,State of Alagoas,1.72,184,6,0
+2026-05-04 00:00:00,State of Amazonas,1.3,107,5,0
+2026-05-04 00:00:00,State of Bahia,3.96,570,15,1.01
+2026-05-04 00:00:00,Ceara,2.99,358,15,0
+2026-05-04 00:00:00,Federal District,3.05,170,10,1
+2026-05-04 00:00:00,State of Espirito Santo,5.36,318,15,1
+2026-05-04 00:00:00,State of Goias,2.32,336,12,1
+2026-05-04 00:00:00,State of Maranhao,0.92,175,2,1
+2026-05-04 00:00:00,State of Minas Gerais,59.44,1722,64,8
+2026-05-04 00:00:00,State of Mato Grosso do Sul,0.53,227,5,0
+2026-05-04 00:00:00,State of Mato Grosso,0.92,260,3,0
+2026-05-04 00:00:00,State of Para,1.05,237,9,0
+2026-05-04 00:00:00,State of Paraiba,3.06,232,9,0
+2026-05-04 00:00:00,State of Pernambuco,19.54,1336,44,1
+2026-05-04 00:00:00,State of Piaui,0.22,82,2,0
+2026-05-04 00:00:00,State of Parana,96.34,1718,118,5.5
+2026-05-04 00:00:00,State of Rio de Janeiro,7.27,643,33,3
+2026-05-04 00:00:00,State of Rio Grande do Norte,1.77,155,9,0
+2026-05-04 00:00:00,State of Rio Grande do Sul,2.9,551,16,0
+2026-05-04 00:00:00,State of Santa Catarina,9.51,589,27,0
+2026-05-04 00:00:00,State of Sao Paulo,95.01,2455,154,7
+2026-05-04 00:00:00,Santiago Metropolitan Region,0,2,0,0
+2026-05-04 00:00:00,Faro District,0,1,0,0
+2026-05-04 00:00:00,New Jersey,0,1,0,0
+2026-05-04 00:00:00,New York,1.56,1,1,0
+2026-05-04 00:00:00,State of Amapa,0.74,21,2,0
+2026-05-04 00:00:00,State of Rondonia,0.44,83,2,0
+2026-05-04 00:00:00,State of Roraima,0.25,24,1,0
+2026-05-04 00:00:00,State of Sergipe,1.49,121,6,0
+2026-05-04 00:00:00,State of Tocantins,1.11,62,5,0
+2026-05-04 00:00:00,State of Acre,0,25,0,0
+2026-05-04 00:00:00,Undefined id geoTargetConstants/9247284,0,1,0,0
+2026-05-05 00:00:00,State of Alagoas,1.4,114,4,0
+2026-05-05 00:00:00,State of Amazonas,0,79,0,0
+2026-05-05 00:00:00,State of Bahia,4.22,368,13,0
+2026-05-05 00:00:00,Ceara,1.23,206,7,0
+2026-05-05 00:00:00,Federal District,1.77,143,8,0
+2026-05-05 00:00:00,State of Espirito Santo,2.91,293,16,0
+2026-05-05 00:00:00,State of Goias,1.05,265,6,1
+2026-05-05 00:00:00,State of Maranhao,0.04,76,1,0
+2026-05-05 00:00:00,State of Minas Gerais,52.04,1497,71,3
+2026-05-05 00:00:00,State of Mato Grosso do Sul,1.13,199,5,0
+2026-05-05 00:00:00,State of Mato Grosso,0.67,202,5,0
+2026-05-05 00:00:00,State of Para,1.47,193,7,0
+2026-05-05 00:00:00,State of Paraiba,2.47,155,6,0
+2026-05-05 00:00:00,State of Pernambuco,16.37,717,29,1
+2026-05-05 00:00:00,State of Piaui,0.19,41,1,0
+2026-05-05 00:00:00,State of Parana,99.28,2083,110,7.5
+2026-05-05 00:00:00,State of Rio de Janeiro,4.68,531,15,1
+2026-05-05 00:00:00,State of Rio Grande do Norte,0.69,116,3,1
+2026-05-05 00:00:00,State of Rio Grande do Sul,4.05,619,19,2
+2026-05-05 00:00:00,State of Santa Catarina,6.19,679,18,1
+2026-05-05 00:00:00,State of Sao Paulo,82.72,2539,141,9
+2026-05-05 00:00:00,England,0,1,0,0
+2026-05-05 00:00:00,State of Amapa,0,8,0,0
+2026-05-05 00:00:00,State of Rondonia,0.17,66,3,0
+2026-05-05 00:00:00,State of Roraima,0.15,22,2,0
+2026-05-05 00:00:00,State of Sergipe,0.68,51,3,0
+2026-05-05 00:00:00,State of Tocantins,0,48,0,0
+2026-05-05 00:00:00,State of Acre,0.04,19,1,0
+2026-05-05 00:00:00,Central Department,0,1,0,0
+2026-05-06 00:00:00,State of Alagoas,1.19,80,7,0.01
+2026-05-06 00:00:00,State of Amazonas,1.13,82,4,0
+2026-05-06 00:00:00,State of Bahia,0.74,389,6,0
+2026-05-06 00:00:00,Ceara,0.19,165,1,0
+2026-05-06 00:00:00,Federal District,2.18,129,7,1
+2026-05-06 00:00:00,State of Espirito Santo,4.57,286,15,0.08
+2026-05-06 00:00:00,State of Goias,1.73,270,8,0.98
+2026-05-06 00:00:00,State of Maranhao,0.19,152,2,0
+2026-05-06 00:00:00,State of Minas Gerais,108.57,1254,87,3
+2026-05-06 00:00:00,State of Mato Grosso do Sul,0.52,149,4,0
+2026-05-06 00:00:00,State of Mato Grosso,1.14,193,9,1
+2026-05-06 00:00:00,State of Para,0.72,188,6,1
+2026-05-06 00:00:00,State of Paraiba,0,95,0,0
+2026-05-06 00:00:00,State of Pernambuco,30.23,371,15,2
+2026-05-06 00:00:00,State of Piaui,0,64,0,0
+2026-05-06 00:00:00,State of Parana,157.28,1557,125,16
+2026-05-06 00:00:00,State of Rio de Janeiro,6.24,444,20,1
+2026-05-06 00:00:00,State of Rio Grande do Norte,0.79,95,3,0
+2026-05-06 00:00:00,State of Rio Grande do Sul,4.71,378,20,0
+2026-05-06 00:00:00,State of Santa Catarina,5.99,413,19,0
+2026-05-06 00:00:00,State of Sao Paulo,84,2152,113,11
+2026-05-06 00:00:00,State of Amapa,0,11,0,0
+2026-05-06 00:00:00,State of Rondonia,0.98,75,2,1
+2026-05-06 00:00:00,State of Roraima,0.66,20,2,1
+2026-05-06 00:00:00,State of Sergipe,0.19,54,2,0
+2026-05-06 00:00:00,State of Tocantins,1.22,74,3,1
+2026-05-06 00:00:00,State of Acre,0.39,23,1,0
+2026-05-06 00:00:00,County Dublin,0,1,0,0
+2026-05-06 00:00:00,Alto Parana Department,0,1,0,0
+2026-05-06 00:00:00,Undefined id geoTargetConstants/9222939,0,1,0,0
+2026-05-07 00:00:00,State of Alagoas,0.38,67,2,0
+2026-05-07 00:00:00,State of Amazonas,0.35,62,4,2
+2026-05-07 00:00:00,State of Bahia,1.06,304,9,0
+2026-05-07 00:00:00,Ceara,0.94,200,6,0
+2026-05-07 00:00:00,Federal District,1.3,102,6,1
+2026-05-07 00:00:00,State of Espirito Santo,0.8,238,4,0
+2026-05-07 00:00:00,State of Goias,0.72,216,6,0
+2026-05-07 00:00:00,State of Maranhao,0.58,121,4,0
+2026-05-07 00:00:00,State of Minas Gerais,110.68,1250,87,5
+2026-05-07 00:00:00,State of Mato Grosso do Sul,1.56,151,7,0
+2026-05-07 00:00:00,State of Mato Grosso,2.83,166,11,0
+2026-05-07 00:00:00,State of Para,1.32,143,6,0
+2026-05-07 00:00:00,State of Paraiba,5.53,77,8,1
+2026-05-07 00:00:00,State of Pernambuco,46.41,341,20,1
+2026-05-07 00:00:00,State of Piaui,0.1,50,2,0
+2026-05-07 00:00:00,State of Parana,173.9,1487,119,4
+2026-05-07 00:00:00,State of Rio de Janeiro,4.44,454,22,2
+2026-05-07 00:00:00,State of Rio Grande do Norte,2.09,77,5,1
+2026-05-07 00:00:00,State of Rio Grande do Sul,4.18,452,17,1
+2026-05-07 00:00:00,State of Santa Catarina,6.11,431,18,3.02
+2026-05-07 00:00:00,State of Sao Paulo,98.38,2359,158,11
+2026-05-07 00:00:00,England,8.31,3,4,1
+2026-05-07 00:00:00,State of Mexico,0,2,0,0
+2026-05-07 00:00:00,State of Amapa,0.09,21,1,0
+2026-05-07 00:00:00,State of Rondonia,3.67,59,6,1
+2026-05-07 00:00:00,State of Roraima,0,24,0,0
+2026-05-07 00:00:00,State of Sergipe,1.04,49,4,0
+2026-05-07 00:00:00,State of Tocantins,0.17,35,1,0
+2026-05-07 00:00:00,State of Acre,0.52,20,1,0
+2026-05-07 00:00:00,Balearic Islands,4.18,1,2,0
+2026-05-07 00:00:00,Alto Parana Department,0,2,0,0
+2026-05-08 00:00:00,State of Alagoas,1.01,130,4,0
+2026-05-08 00:00:00,State of Amazonas,0.69,135,6,0
+2026-05-08 00:00:00,State of Bahia,5.78,698,14,0
+2026-05-08 00:00:00,Ceara,5.63,292,11,0
+2026-05-08 00:00:00,Federal District,0.78,198,4,1
+2026-05-08 00:00:00,State of Espirito Santo,3.96,387,12,0
+2026-05-08 00:00:00,State of Goias,1.52,506,8,0
+2026-05-08 00:00:00,State of Maranhao,4.79,219,6,0
+2026-05-08 00:00:00,State of Minas Gerais,154.82,1918,92,7
+2026-05-08 00:00:00,State of Mato Grosso do Sul,0.44,269,6,0
+2026-05-08 00:00:00,State of Mato Grosso,2.12,350,9,0
+2026-05-08 00:00:00,State of Para,0.64,340,7,0
+2026-05-08 00:00:00,State of Paraiba,1.56,169,5,0.99
+2026-05-08 00:00:00,State of Pernambuco,29.51,569,17,1
+2026-05-08 00:00:00,State of Piaui,0.31,91,1,0
+2026-05-08 00:00:00,State of Parana,185.37,1605,106,8
+2026-05-08 00:00:00,State of Rio de Janeiro,7.23,746,22,3
+2026-05-08 00:00:00,State of Rio Grande do Norte,1.33,131,5,0
+2026-05-08 00:00:00,State of Rio Grande do Sul,4.72,766,30,2
+2026-05-08 00:00:00,State of Santa Catarina,4.44,727,18,1
+2026-05-08 00:00:00,State of Sao Paulo,115.4,2387,137,13
+2026-05-08 00:00:00,Setubal,0,2,0,0
+2026-05-08 00:00:00,California,0,2,0,0
+2026-05-08 00:00:00,State of Amapa,0,12,0,0
+2026-05-08 00:00:00,State of Rondonia,0,132,0,0
+2026-05-08 00:00:00,State of Roraima,0,33,0,0
+2026-05-08 00:00:00,State of Sergipe,0.01,90,1,0
+2026-05-08 00:00:00,State of Tocantins,0.7,92,3,1
+2026-05-08 00:00:00,State of Acre,0.01,26,0,0
+2026-05-08 00:00:00,Balearic Islands,0,2,0,0
+2026-05-09 00:00:00,State of Alagoas,1.47,59,4,0
+2026-05-09 00:00:00,State of Amazonas,0.33,72,1,0
+2026-05-09 00:00:00,State of Bahia,4.67,287,9,0
+2026-05-09 00:00:00,Ceara,0.14,133,1,0
+2026-05-09 00:00:00,Federal District,0.97,100,4,0
+2026-05-09 00:00:00,State of Espirito Santo,3.95,297,16,2
+2026-05-09 00:00:00,State of Goias,1.8,208,9,0
+2026-05-09 00:00:00,State of Maranhao,3.65,86,9,3
+2026-05-09 00:00:00,State of Minas Gerais,133.14,1392,97,6
+2026-05-09 00:00:00,State of Mato Grosso do Sul,2.24,228,7,0
+2026-05-09 00:00:00,State of Mato Grosso,1.04,137,5,0
+2026-05-09 00:00:00,State of Para,1.09,132,5,1
+2026-05-09 00:00:00,State of Paraiba,1.68,76,8,0
+2026-05-09 00:00:00,State of Pernambuco,29.13,290,23,0
+2026-05-09 00:00:00,State of Piaui,1.31,38,2,0
+2026-05-09 00:00:00,State of Parana,209.32,1206,123,5
+2026-05-09 00:00:00,State of Rio de Janeiro,3.96,438,14,0
+2026-05-09 00:00:00,State of Rio Grande do Norte,0.82,53,2,0
+2026-05-09 00:00:00,State of Rio Grande do Sul,3.2,479,17,1
+2026-05-09 00:00:00,State of Santa Catarina,6.77,502,20,0
+2026-05-09 00:00:00,State of Sao Paulo,137.7,5611,216,12
+2026-05-09 00:00:00,Ishikawa,0,1,0,0
+2026-05-09 00:00:00,Lisbon,0.33,1,1,0
+2026-05-09 00:00:00,Maryland,0,1,0,0
+2026-05-09 00:00:00,State of Amapa,0,7,0,0
+2026-05-09 00:00:00,State of Rondonia,0,54,0,0
+2026-05-09 00:00:00,State of Roraima,0,17,0,0
+2026-05-09 00:00:00,State of Sergipe,0.55,46,3,0
+2026-05-09 00:00:00,State of Tocantins,0.38,31,2,0
+2026-05-09 00:00:00,State of Acre,0,12,0,0
+2026-05-09 00:00:00,Hanoi,0.88,1,1,0
+2026-05-09 00:00:00,Alto Parana Department,0,2,0,0
+2026-05-10 00:00:00,State of Alagoas,0.47,127,2,0
+2026-05-10 00:00:00,State of Amazonas,0.19,122,2,0
+2026-05-10 00:00:00,State of Bahia,3.58,566,19,0.02
+2026-05-10 00:00:00,Ceara,1.92,364,13,0
+2026-05-10 00:00:00,Federal District,1.5,208,6,0
+2026-05-10 00:00:00,State of Espirito Santo,5.4,370,9,0
+2026-05-10 00:00:00,State of Goias,2.41,467,16,0
+2026-05-10 00:00:00,State of Maranhao,2.12,245,6,0.01
+2026-05-10 00:00:00,State of Minas Gerais,123.57,1929,113,6
+2026-05-10 00:00:00,State of Mato Grosso do Sul,3.45,246,7,0
+2026-05-10 00:00:00,State of Mato Grosso,1.82,255,8,0
+2026-05-10 00:00:00,State of Para,1.6,252,8,0
+2026-05-10 00:00:00,State of Paraiba,1.42,140,8,0
+2026-05-10 00:00:00,State of Pernambuco,50.05,516,26,0
+2026-05-10 00:00:00,State of Piaui,0.34,109,1,0
+2026-05-10 00:00:00,State of Parana,166.25,3342,167,5
+2026-05-10 00:00:00,State of Rio de Janeiro,5.2,698,28,0
+2026-05-10 00:00:00,State of Rio Grande do Norte,1.69,164,3,0
+2026-05-10 00:00:00,State of Rio Grande do Sul,4.97,554,23,0
+2026-05-10 00:00:00,State of Santa Catarina,6.72,880,26,0
+2026-05-10 00:00:00,State of Sao Paulo,129.93,6102,248,18
+2026-05-10 00:00:00,Tarapaca,0,1,0,0
+2026-05-10 00:00:00,Aichi,0.59,2,1,0
+2026-05-10 00:00:00,Mie,1.44,1,2,0
+2026-05-10 00:00:00,Connecticut,0,1,0,0
+2026-05-10 00:00:00,State of Amapa,0.41,21,2,0
+2026-05-10 00:00:00,State of Rondonia,0.9,104,4,2
+2026-05-10 00:00:00,State of Roraima,0.44,24,1,0
+2026-05-10 00:00:00,State of Sergipe,0.25,92,3,0
+2026-05-10 00:00:00,State of Tocantins,0.04,88,1,0
+2026-05-10 00:00:00,State of Acre,0.01,18,1,0
+2026-05-10 00:00:00,Undefined id geoTargetConstants/9234935,0,1,0,0
+2026-05-11 00:00:00,State of Alagoas,1.75,155,6,0
+2026-05-11 00:00:00,State of Amazonas,0.1,135,2,0
+2026-05-11 00:00:00,State of Bahia,3.66,692,22,2.97
+2026-05-11 00:00:00,Ceara,2.44,412,12,0
+2026-05-11 00:00:00,Federal District,2.1,287,8,1
+2026-05-11 00:00:00,State of Espirito Santo,1.86,383,12,1
+2026-05-11 00:00:00,State of Goias,3.05,560,17,1
+2026-05-11 00:00:00,State of Maranhao,0.95,238,11,0
+2026-05-11 00:00:00,State of Minas Gerais,81.75,1855,88,3
+2026-05-11 00:00:00,State of Mato Grosso do Sul,1.11,235,7,0
+2026-05-11 00:00:00,State of Mato Grosso,1.27,278,8,1
+2026-05-11 00:00:00,State of Para,1.77,302,13,1
+2026-05-11 00:00:00,State of Paraiba,2.14,178,13,1
+2026-05-11 00:00:00,State of Pernambuco,16.16,544,18,0
+2026-05-11 00:00:00,State of Piaui,0.76,107,6,0
+2026-05-11 00:00:00,State of Parana,186.84,1393,106,11
+2026-05-11 00:00:00,State of Rio de Janeiro,6.79,795,37,1
+2026-05-11 00:00:00,State of Rio Grande do Norte,1.46,137,8,0
+2026-05-11 00:00:00,State of Rio Grande do Sul,2.39,565,13,1
+2026-05-11 00:00:00,State of Santa Catarina,3.53,576,15,0.97
+2026-05-11 00:00:00,State of Sao Paulo,99.25,3016,141,9
+2026-05-11 00:00:00,Ontario,0.68,1,1,0
+2026-05-11 00:00:00,State of Amapa,0,24,0,0
+2026-05-11 00:00:00,State of Rondonia,1.17,102,3,0
+2026-05-11 00:00:00,State of Roraima,0.07,31,1,0
+2026-05-11 00:00:00,State of Sergipe,0.11,113,2,0
+2026-05-11 00:00:00,State of Tocantins,2.07,109,6,2
+2026-05-11 00:00:00,State of Acre,0.11,21,1,0
+2026-05-11 00:00:00,Madrid,0,1,0,0
+2026-05-11 00:00:00,Normandy,0,1,0,0
+2026-05-12 00:00:00,State of Alagoas,0.58,69,3,1
+2026-05-12 00:00:00,State of Amazonas,0.11,66,0,0
+2026-05-12 00:00:00,State of Bahia,2.57,306,9,0
+2026-05-12 00:00:00,Ceara,1.45,149,6,0
+2026-05-12 00:00:00,Federal District,2.04,161,9,0
+2026-05-12 00:00:00,State of Espirito Santo,3.36,198,13,2
+2026-05-12 00:00:00,State of Goias,3.01,245,16,1
+2026-05-12 00:00:00,State of Maranhao,0.9,93,7,0
+2026-05-12 00:00:00,State of Minas Gerais,46.29,1032,59,1.01
+2026-05-12 00:00:00,State of Mato Grosso do Sul,1.75,157,8,0
+2026-05-12 00:00:00,State of Mato Grosso,7.25,200,9,0
+2026-05-12 00:00:00,State of Para,0.42,141,2,0
+2026-05-12 00:00:00,State of Paraiba,5.13,91,10,2
+2026-05-12 00:00:00,State of Pernambuco,36.28,313,26,2
+2026-05-12 00:00:00,State of Piaui,0.16,54,2,0
+2026-05-12 00:00:00,State of Parana,119.41,1012,74,5
+2026-05-12 00:00:00,State of Rio de Janeiro,3.28,403,20,1
+2026-05-12 00:00:00,State of Rio Grande do Norte,0.29,52,3,0
+2026-05-12 00:00:00,State of Rio Grande do Sul,1.7,430,12,0
+2026-05-12 00:00:00,State of Santa Catarina,4.73,357,12,0
+2026-05-12 00:00:00,State of Sao Paulo,71.51,2220,117,6
+2026-05-12 00:00:00,Ontario,0,2,0,0
+2026-05-12 00:00:00,Ile-de-France,0,1,0,0
+2026-05-12 00:00:00,England,2.43,3,1,0
+2026-05-12 00:00:00,Nagano,0.86,1,1,0
+2026-05-12 00:00:00,Gifu,0.59,2,1,0
+2026-05-12 00:00:00,Aichi,3.15,3,3,0
+2026-05-12 00:00:00,State of Amapa,0,17,0,0
+2026-05-12 00:00:00,State of Rondonia,1.06,60,4,0
+2026-05-12 00:00:00,State of Roraima,1.23,24,3,0
+2026-05-12 00:00:00,State of Sergipe,0.15,46,1,0
+2026-05-12 00:00:00,State of Tocantins,0.54,44,2,0
+2026-05-12 00:00:00,State of Acre,0,18,0,0
+2026-05-12 00:00:00,Alto Parana Department,0,2,0,0
+2026-05-13 00:00:00,State of Alagoas,0.14,54,2,0
+2026-05-13 00:00:00,State of Amazonas,0.92,61,5,0
+2026-05-13 00:00:00,State of Bahia,1.88,265,9,0.01
+2026-05-13 00:00:00,Ceara,0.55,114,5,1
+2026-05-13 00:00:00,Federal District,3.45,126,18,0
+2026-05-13 00:00:00,State of Espirito Santo,3.37,260,14,1.92
+2026-05-13 00:00:00,State of Goias,2.22,233,12,1
+2026-05-13 00:00:00,State of Maranhao,0.32,76,3,0.99
+2026-05-13 00:00:00,State of Minas Gerais,38.58,1066,53,7.99
+2026-05-13 00:00:00,State of Mato Grosso do Sul,7.4,198,8,1.72
+2026-05-13 00:00:00,State of Mato Grosso,20.7,248,20,1
+2026-05-13 00:00:00,State of Para,1.1,116,7,0
+2026-05-13 00:00:00,State of Paraiba,2.41,89,5,1
+2026-05-13 00:00:00,State of Pernambuco,21.19,296,18,1
+2026-05-13 00:00:00,State of Piaui,0.08,33,1,0
+2026-05-13 00:00:00,State of Parana,84.51,986,72,4
+2026-05-13 00:00:00,State of Rio de Janeiro,3.67,447,21,2
+2026-05-13 00:00:00,State of Rio Grande do Norte,0.09,57,1,0
+2026-05-13 00:00:00,State of Rio Grande do Sul,2.73,454,16,0
+2026-05-13 00:00:00,State of Santa Catarina,2.33,365,12,0
+2026-05-13 00:00:00,State of Sao Paulo,74.08,1793,115,6
+2026-05-13 00:00:00,New Jersey,1.49,2,1,0
+2026-05-13 00:00:00,State of Amapa,0.16,14,1,0
+2026-05-13 00:00:00,State of Rondonia,1.47,46,3,1
+2026-05-13 00:00:00,State of Roraima,0,11,0,0
+2026-05-13 00:00:00,State of Sergipe,0.18,35,2,0
+2026-05-13 00:00:00,State of Tocantins,0.72,31,2,1
+2026-05-13 00:00:00,State of Acre,0,11,0,0
+2026-05-14 00:00:00,State of Alagoas,1.05,121,2,0
+2026-05-14 00:00:00,State of Amazonas,0.08,118,1,0
+2026-05-14 00:00:00,State of Bahia,4.43,569,21,1
+2026-05-14 00:00:00,Ceara,0.63,253,7,0
+2026-05-14 00:00:00,Federal District,0.49,209,4,0
+2026-05-14 00:00:00,State of Espirito Santo,2.88,400,17,3
+2026-05-14 00:00:00,State of Goias,2.3,446,12,0
+2026-05-14 00:00:00,State of Maranhao,0.03,187,1,0
+2026-05-14 00:00:00,State of Minas Gerais,43.82,1753,62,3.99
+2026-05-14 00:00:00,State of Mato Grosso do Sul,11.22,285,12,1
+2026-05-14 00:00:00,State of Mato Grosso,10.75,339,13,2
+2026-05-14 00:00:00,State of Para,0.23,231,4,0
+2026-05-14 00:00:00,State of Paraiba,1.11,138,2,1
+2026-05-14 00:00:00,State of Pernambuco,24.23,483,23,2.01
+2026-05-14 00:00:00,State of Piaui,0.6,82,1,1
+2026-05-14 00:00:00,State of Parana,125.98,1490,91,9
+2026-05-14 00:00:00,State of Rio de Janeiro,4.55,670,27,1
+2026-05-14 00:00:00,State of Rio Grande do Norte,1.51,120,4,2
+2026-05-14 00:00:00,State of Rio Grande do Sul,1.55,640,13,0
+2026-05-14 00:00:00,State of Santa Catarina,5.38,564,16,1
+2026-05-14 00:00:00,State of Sao Paulo,101.54,2197,123,10
+2026-05-14 00:00:00,England,1.43,2,1,0
+2026-05-14 00:00:00,Kanagawa,0,1,0,0
+2026-05-14 00:00:00,Faro District,1,4,1,0
+2026-05-14 00:00:00,Colorado,0,1,0,0
+2026-05-14 00:00:00,State of Amapa,0.58,15,1,0
+2026-05-14 00:00:00,State of Rondonia,0.22,108,4,0
+2026-05-14 00:00:00,State of Roraima,0,15,0,0
+2026-05-14 00:00:00,State of Sergipe,1.17,83,6,0
+2026-05-14 00:00:00,State of Tocantins,0.5,74,4,1
+2026-05-14 00:00:00,State of Acre,0,18,0,0
+2026-05-14 00:00:00,Madrid,0,2,0,0
+2026-05-14 00:00:00,Bie Province,0,1,0,0
+2026-05-14 00:00:00,Horta of Valencia,1.54,1,1,0
+2026-05-14 00:00:00,Undefined id geoTargetConstants/9252005,0.67,2,1,0
+2026-05-15 00:00:00,State of Alagoas,2.6,65,3,2
+2026-05-15 00:00:00,State of Amazonas,1.15,78,3,1
+2026-05-15 00:00:00,State of Bahia,2.68,393,10,1
+2026-05-15 00:00:00,Ceara,1.12,171,5,0
+2026-05-15 00:00:00,Federal District,2.48,150,6,1
+2026-05-15 00:00:00,State of Espirito Santo,0.74,298,8,0
+2026-05-15 00:00:00,State of Goias,0.65,253,6,0
+2026-05-15 00:00:00,State of Maranhao,0.01,108,0,0
+2026-05-15 00:00:00,State of Minas Gerais,53.66,1254,57,1
+2026-05-15 00:00:00,State of Mato Grosso do Sul,19.7,276,14,2
+2026-05-15 00:00:00,State of Mato Grosso,16.99,292,17,0
+2026-05-15 00:00:00,State of Para,1.08,187,5,0
+2026-05-15 00:00:00,State of Paraiba,0.34,88,2,0
+2026-05-15 00:00:00,State of Pernambuco,31.88,449,28,0
+2026-05-15 00:00:00,State of Piaui,0.34,52,3,0
+2026-05-15 00:00:00,State of Parana,163.94,1401,104,7
+2026-05-15 00:00:00,State of Rio de Janeiro,3.32,622,15,0
+2026-05-15 00:00:00,State of Rio Grande do Norte,0.3,71,2,0
+2026-05-15 00:00:00,State of Rio Grande do Sul,4.3,577,28,0
+2026-05-15 00:00:00,State of Santa Catarina,4.71,535,14,1
+2026-05-15 00:00:00,State of Sao Paulo,104.18,2139,139,8
+2026-05-15 00:00:00,Guangdong Province,0,1,0,0
+2026-05-15 00:00:00,Catalonia,1.28,1,1,0
+2026-05-15 00:00:00,New York,0,2,0,0
+2026-05-15 00:00:00,State of Amapa,0,14,0,0
+2026-05-15 00:00:00,State of Rondonia,0.91,78,3,0
+2026-05-15 00:00:00,State of Roraima,0.35,11,2,0
+2026-05-15 00:00:00,State of Sergipe,0.17,60,1,0
+2026-05-15 00:00:00,State of Tocantins,0,45,0,0
+2026-05-15 00:00:00,State of Acre,0.11,9,1,0
+2026-05-15 00:00:00,Dubai,0.6,1,1,0
+2026-05-16 00:00:00,Taiwan,0.78,2,1,0
+2026-05-16 00:00:00,State of Alagoas,0,48,0,0
+2026-05-16 00:00:00,State of Amazonas,0.16,75,1,0
+2026-05-16 00:00:00,State of Bahia,2.1,335,6,0
+2026-05-16 00:00:00,Ceara,0.51,163,3,0
+2026-05-16 00:00:00,Federal District,1.76,130,4,0
+2026-05-16 00:00:00,State of Espirito Santo,2.56,278,16,2
+2026-05-16 00:00:00,State of Goias,2.35,251,10,0
+2026-05-16 00:00:00,State of Maranhao,0.55,101,2,0
+2026-05-16 00:00:00,State of Minas Gerais,82.72,1403,71,7
+2026-05-16 00:00:00,State of Mato Grosso do Sul,19.23,258,16,1
+2026-05-16 00:00:00,State of Mato Grosso,14.65,253,13,1
+2026-05-16 00:00:00,State of Para,2.7,138,10,0
+2026-05-16 00:00:00,State of Paraiba,0.31,102,2,0
+2026-05-16 00:00:00,State of Pernambuco,28.41,338,24,1
+2026-05-16 00:00:00,State of Piaui,1.06,30,5,0
+2026-05-16 00:00:00,State of Parana,128.43,1160,101,9
+2026-05-16 00:00:00,State of Rio de Janeiro,3.74,514,23,1
+2026-05-16 00:00:00,State of Rio Grande do Norte,0.47,84,5,0
+2026-05-16 00:00:00,State of Rio Grande do Sul,5.25,566,26,3
+2026-05-16 00:00:00,State of Santa Catarina,4.5,454,21,0
+2026-05-16 00:00:00,State of Sao Paulo,250.84,2179,180,9
+2026-05-16 00:00:00,Ile-de-France,0,1,0,0
+2026-05-16 00:00:00,State of Amapa,0,16,0,0
+2026-05-16 00:00:00,State of Rondonia,0.71,55,1,0
+2026-05-16 00:00:00,State of Roraima,0.2,18,1,0
+2026-05-16 00:00:00,State of Sergipe,0.51,59,2,0
+2026-05-16 00:00:00,State of Tocantins,0.52,46,1,0
+2026-05-16 00:00:00,State of Acre,0.96,21,1,0
+2026-05-16 00:00:00,Alto Parana Department,0,1,0,0
+2026-05-17 00:00:00,French Guiana,0.28,1,1,0
+2026-05-17 00:00:00,Buenos Aires Province,0,1,0,0
+2026-05-17 00:00:00,State of Alagoas,1.22,37,2,0
+2026-05-17 00:00:00,State of Amazonas,0.15,44,1,0
+2026-05-17 00:00:00,State of Bahia,2.77,211,12,1
+2026-05-17 00:00:00,Ceara,1.01,98,4,0
+2026-05-17 00:00:00,Federal District,1.94,79,8,0
+2026-05-17 00:00:00,State of Espirito Santo,7.01,201,17,0
+2026-05-17 00:00:00,State of Goias,2.52,132,11,0
+2026-05-17 00:00:00,State of Maranhao,0.25,34,1,0
+2026-05-17 00:00:00,State of Minas Gerais,69.13,760,58,9
+2026-05-17 00:00:00,State of Mato Grosso do Sul,18.1,175,20,3
+2026-05-17 00:00:00,State of Mato Grosso,11.47,153,10,2
+2026-05-17 00:00:00,State of Para,1.38,90,4,1
+2026-05-17 00:00:00,State of Paraiba,1.47,54,4,0
+2026-05-17 00:00:00,State of Pernambuco,25.03,223,18,1
+2026-05-17 00:00:00,State of Piaui,0.31,25,1,0
+2026-05-17 00:00:00,State of Parana,131.22,878,100,3
+2026-05-17 00:00:00,State of Rio de Janeiro,4.49,342,16,0
+2026-05-17 00:00:00,State of Rio Grande do Norte,0.43,60,2,0
+2026-05-17 00:00:00,State of Rio Grande do Sul,1.4,333,13,0
+2026-05-17 00:00:00,State of Santa Catarina,3.04,321,14,0
+2026-05-17 00:00:00,State of Sao Paulo,192.74,2034,175,10
+2026-05-17 00:00:00,Massachusetts,2.28,1,1,0
+2026-05-17 00:00:00,State of Amapa,0,9,0,0
+2026-05-17 00:00:00,State of Rondonia,2.86,42,5,0
+2026-05-17 00:00:00,State of Roraima,0,10,0,0
+2026-05-17 00:00:00,State of Sergipe,0.04,34,1,1
+2026-05-17 00:00:00,State of Tocantins,0.18,28,2,0
+2026-05-17 00:00:00,State of Acre,0,10,0,0
+2026-05-17 00:00:00,Essex,0.75,1,1,0
+2026-05-18 00:00:00,State of Alagoas,0.01,33,0,0
+2026-05-18 00:00:00,State of Amazonas,0.25,56,3,0
+2026-05-18 00:00:00,State of Bahia,0.89,222,9,1
+2026-05-18 00:00:00,Ceara,1.23,107,5,0
+2026-05-18 00:00:00,Federal District,0.68,92,5,0
+2026-05-18 00:00:00,State of Espirito Santo,1.67,258,8,2
+2026-05-18 00:00:00,State of Goias,1.55,166,6,1
+2026-05-18 00:00:00,State of Maranhao,0.24,57,3,0
+2026-05-18 00:00:00,State of Minas Gerais,57.21,953,50,3.98
+2026-05-18 00:00:00,State of Mato Grosso do Sul,14.9,215,16,1
+2026-05-18 00:00:00,State of Mato Grosso,16.32,247,17,2
+2026-05-18 00:00:00,State of Para,0.56,117,4,0
+2026-05-18 00:00:00,State of Paraiba,2.09,59,3,1
+2026-05-18 00:00:00,State of Pernambuco,23.22,269,18,3
+2026-05-18 00:00:00,State of Piaui,0,18,0,0
+2026-05-18 00:00:00,State of Parana,126.92,1198,103,12
+2026-05-18 00:00:00,State of Rio de Janeiro,3.31,392,18,2
+2026-05-18 00:00:00,State of Rio Grande do Norte,0.55,50,2,1
+2026-05-18 00:00:00,State of Rio Grande do Sul,2.96,453,14,1
+2026-05-18 00:00:00,State of Santa Catarina,4.5,501,18,2
+2026-05-18 00:00:00,State of Sao Paulo,160.01,2000,146,10.33
+2026-05-18 00:00:00,Rhineland-Palatinate,0.86,1,1,0
+2026-05-18 00:00:00,Galicia,0,1,0,0
+2026-05-18 00:00:00,England,0,1,0,0
+2026-05-18 00:00:00,Lisbon,0,1,0,0
+2026-05-18 00:00:00,Texas,0,1,0,0
+2026-05-18 00:00:00,State of Amapa,0.25,11,1,0
+2026-05-18 00:00:00,State of Rondonia,0.05,53,1,0
+2026-05-18 00:00:00,State of Roraima,0,10,0,0
+2026-05-18 00:00:00,State of Sergipe,0.02,35,0,0
+2026-05-18 00:00:00,State of Tocantins,0.12,26,2,0
+2026-05-18 00:00:00,State of Acre,0,18,0,0
+2026-05-18 00:00:00,Alto Parana Department,0,1,0,0
+2026-05-18 00:00:00,Luanda Province,0,1,0,0
+2026-05-19 00:00:00,State of Alagoas,0.7,64,4,0
+2026-05-19 00:00:00,State of Amazonas,0.29,68,2,1
+2026-05-19 00:00:00,State of Bahia,2.32,360,13,0
+2026-05-19 00:00:00,Ceara,0.47,164,4,0
+2026-05-19 00:00:00,Federal District,0.35,121,3,0
+2026-05-19 00:00:00,State of Espirito Santo,1.93,289,9,0
+2026-05-19 00:00:00,State of Goias,3.62,279,13,0
+2026-05-19 00:00:00,State of Maranhao,2.11,126,6,0
+2026-05-19 00:00:00,State of Minas Gerais,56.41,1277,79,5.98
+2026-05-19 00:00:00,State of Mato Grosso do Sul,11.72,221,14,2
+2026-05-19 00:00:00,State of Mato Grosso,14.59,260,11,2
+2026-05-19 00:00:00,State of Para,2.17,220,10,1
+2026-05-19 00:00:00,State of Paraiba,0.71,110,5,0
+2026-05-19 00:00:00,State of Pernambuco,15.4,319,15,1
+2026-05-19 00:00:00,State of Piaui,0.98,57,4,0
+2026-05-19 00:00:00,State of Parana,118.13,1283,99,10
+2026-05-19 00:00:00,State of Rio de Janeiro,5.72,527,25,3
+2026-05-19 00:00:00,State of Rio Grande do Norte,1.3,78,6,1
+2026-05-19 00:00:00,State of Rio Grande do Sul,2.74,487,15,0
+2026-05-19 00:00:00,State of Santa Catarina,2.67,513,15,0
+2026-05-19 00:00:00,State of Sao Paulo,163.45,2186,131,4.67
+2026-05-19 00:00:00,Ontario,0,1,0,0
+2026-05-19 00:00:00,England,1.63,1,1,1
+2026-05-19 00:00:00,State of Amapa,1.15,25,4,2
+2026-05-19 00:00:00,State of Rondonia,0.06,66,1,0
+2026-05-19 00:00:00,State of Roraima,0,16,0,0
+2026-05-19 00:00:00,State of Sergipe,0.54,70,3,0
+2026-05-19 00:00:00,State of Tocantins,1.07,64,4,1
+2026-05-19 00:00:00,State of Acre,0,5,0,0
+2026-05-19 00:00:00,Amambay Department,1.22,1,1,0
+2026-05-20 00:00:00,State of Alagoas,0.11,77,2,0
+2026-05-20 00:00:00,State of Amazonas,0,71,0,0
+2026-05-20 00:00:00,State of Bahia,2.94,460,10,1
+2026-05-20 00:00:00,Ceara,1.18,202,7,1
+2026-05-20 00:00:00,Federal District,0.69,214,3,0
+2026-05-20 00:00:00,State of Espirito Santo,0.79,286,10,0
+2026-05-20 00:00:00,State of Goias,1.8,289,7,1
+2026-05-20 00:00:00,State of Maranhao,0.18,147,3,0
+2026-05-20 00:00:00,State of Minas Gerais,49.3,1466,61,3.02
+2026-05-20 00:00:00,State of Mato Grosso do Sul,19.05,279,21,2
+2026-05-20 00:00:00,State of Mato Grosso,9.05,313,8,0
+2026-05-20 00:00:00,State of Para,0.94,211,8,1
+2026-05-20 00:00:00,State of Paraiba,1,136,4,0
+2026-05-20 00:00:00,State of Pernambuco,16.77,372,15,1
+2026-05-20 00:00:00,State of Piaui,0.04,57,1,0
+2026-05-20 00:00:00,State of Parana,93.81,1268,78,9
+2026-05-20 00:00:00,State of Rio de Janeiro,2.11,654,17,0
+2026-05-20 00:00:00,State of Rio Grande do Norte,0.79,92,3,0
+2026-05-20 00:00:00,State of Rio Grande do Sul,1.87,555,16,0
+2026-05-20 00:00:00,State of Santa Catarina,3.84,562,11,0
+2026-05-20 00:00:00,State of Sao Paulo,137.14,2435,156,10.02
+2026-05-20 00:00:00,Ile-de-France,0.88,1,1,0
+2026-05-20 00:00:00,Hyogo,0,1,0,0
+2026-05-20 00:00:00,State of Amapa,0.35,19,1,0
+2026-05-20 00:00:00,State of Rondonia,0.12,68,2,0
+2026-05-20 00:00:00,State of Roraima,0.73,24,3,0
+2026-05-20 00:00:00,State of Sergipe,0.17,61,2,0
+2026-05-20 00:00:00,State of Tocantins,0.86,64,6,0
+2026-05-20 00:00:00,State of Acre,0,14,0,0
+2026-05-20 00:00:00,County Dublin,1.48,2,1,0
+2026-05-20 00:00:00,Undefined id geoTargetConstants/9235523,0,2,0,0
+2026-05-21 00:00:00,State of Alagoas,0.44,53,2,0
+2026-05-21 00:00:00,State of Amazonas,0.67,81,2,0
+2026-05-21 00:00:00,State of Bahia,4.13,323,14,1
+2026-05-21 00:00:00,Ceara,0.61,134,6,0
+2026-05-21 00:00:00,Federal District,0.74,109,1,0
+2026-05-21 00:00:00,State of Espirito Santo,4.98,272,12,1
+2026-05-21 00:00:00,State of Goias,2.3,233,11,0
+2026-05-21 00:00:00,State of Maranhao,3.71,98,9,1
+2026-05-21 00:00:00,State of Minas Gerais,70.99,1192,64,2
+2026-05-21 00:00:00,State of Mato Grosso do Sul,6.62,209,8,0
+2026-05-21 00:00:00,State of Mato Grosso,20.3,263,16,0
+2026-05-21 00:00:00,State of Para,3.37,157,9,1
+2026-05-21 00:00:00,State of Paraiba,0.54,106,2,0
+2026-05-21 00:00:00,State of Pernambuco,36.26,366,29,3
+2026-05-21 00:00:00,State of Piaui,0,39,0,0
+2026-05-21 00:00:00,State of Parana,108.06,1216,99,8
+2026-05-21 00:00:00,State of Rio de Janeiro,2.85,462,19,1
+2026-05-21 00:00:00,State of Rio Grande do Norte,0.12,66,1,0
+2026-05-21 00:00:00,State of Rio Grande do Sul,1.99,527,14,0
+2026-05-21 00:00:00,State of Santa Catarina,5.09,424,10,0
+2026-05-21 00:00:00,State of Sao Paulo,158.23,1998,133,14
+2026-05-21 00:00:00,Ontario,2.49,2,1,0
+2026-05-21 00:00:00,State of Amapa,0,5,0,0
+2026-05-21 00:00:00,State of Rondonia,0,50,0,0
+2026-05-21 00:00:00,State of Roraima,0.16,14,1,0
+2026-05-21 00:00:00,State of Sergipe,0,50,0,0
+2026-05-21 00:00:00,State of Tocantins,0.11,49,1,0
+2026-05-21 00:00:00,State of Acre,0.27,13,1,0
+2026-05-21 00:00:00,Murcia,0,2,0,0
+2026-05-22 00:00:00,State of Alagoas,0.21,99,1,0
+2026-05-22 00:00:00,State of Amazonas,0.43,79,1,0
+2026-05-22 00:00:00,State of Bahia,3.61,524,19,0
+2026-05-22 00:00:00,Ceara,0.79,253,7,0
+2026-05-22 00:00:00,Federal District,0.01,148,0,0
+2026-05-22 00:00:00,State of Espirito Santo,3.33,352,22,1
+2026-05-22 00:00:00,State of Goias,1.34,281,6,0
+2026-05-22 00:00:00,State of Maranhao,0.91,187,3,0
+2026-05-22 00:00:00,State of Minas Gerais,51.35,1504,69,7.98
+2026-05-22 00:00:00,State of Mato Grosso do Sul,21.47,361,20,0
+2026-05-22 00:00:00,State of Mato Grosso,10.74,267,11,2
+2026-05-22 00:00:00,State of Para,1.59,230,5,0
+2026-05-22 00:00:00,State of Paraiba,1.63,123,5,0
+2026-05-22 00:00:00,State of Pernambuco,23.31,450,23,1
+2026-05-22 00:00:00,State of Piaui,0.39,68,1,0
+2026-05-22 00:00:00,State of Parana,158.61,1639,83,3
+2026-05-22 00:00:00,State of Rio de Janeiro,5.65,597,24,0
+2026-05-22 00:00:00,State of Rio Grande do Norte,0.32,126,2,0
+2026-05-22 00:00:00,State of Rio Grande do Sul,2.91,651,19,0
+2026-05-22 00:00:00,State of Santa Catarina,5.64,649,17,3
+2026-05-22 00:00:00,State of Sao Paulo,142.19,2406,147,7.02
+2026-05-22 00:00:00,Canton of Bern,0,1,0,0
+2026-05-22 00:00:00,Provence-Alpes-Cote d'Azur,0,2,0,0
+2026-05-22 00:00:00,Shiga,0,2,0,0
+2026-05-22 00:00:00,Federal Territory of Kuala Lumpur,0,2,0,0
+2026-05-22 00:00:00,California,0,1,0,0
+2026-05-22 00:00:00,State of Amapa,0,22,0,0
+2026-05-22 00:00:00,State of Rondonia,0.17,80,1,0
+2026-05-22 00:00:00,State of Roraima,1.04,41,2,0
+2026-05-22 00:00:00,State of Sergipe,0,76,0,0
+2026-05-22 00:00:00,State of Tocantins,1.5,85,3,0
+2026-05-22 00:00:00,State of Acre,0.01,18,0,0
+2026-05-22 00:00:00,Atacama,1.15,1,1,0
+2026-05-22 00:00:00,Somerset,0,1,0,0
+2026-05-23 00:00:00,State of Alagoas,0.3,59,2,0
+2026-05-23 00:00:00,State of Amazonas,0.26,45,2,0
+2026-05-23 00:00:00,State of Bahia,2.2,284,9,1
+2026-05-23 00:00:00,Ceara,0.34,126,6,0
+2026-05-23 00:00:00,Federal District,0.42,74,3,0
+2026-05-23 00:00:00,State of Espirito Santo,2.96,216,13,0
+2026-05-23 00:00:00,State of Goias,0.21,187,4,0
+2026-05-23 00:00:00,State of Maranhao,0.45,75,1,0
+2026-05-23 00:00:00,State of Minas Gerais,57.42,1054,59,4
+2026-05-23 00:00:00,State of Mato Grosso do Sul,11.96,262,14,1
+2026-05-23 00:00:00,State of Mato Grosso,11.46,220,14,0
+2026-05-23 00:00:00,State of Para,1.02,145,8,0
+2026-05-23 00:00:00,State of Paraiba,0.21,91,5,0
+2026-05-23 00:00:00,State of Pernambuco,13.86,309,20,0.99
+2026-05-23 00:00:00,State of Piaui,0.35,37,1,0
+2026-05-23 00:00:00,State of Parana,105.56,1034,81,7.5
+2026-05-23 00:00:00,State of Rio de Janeiro,3.77,423,18,0
+2026-05-23 00:00:00,State of Rio Grande do Norte,0.88,63,3,0
+2026-05-23 00:00:00,State of Rio Grande do Sul,2.37,432,14,1
+2026-05-23 00:00:00,State of Santa Catarina,6.22,437,13,0
+2026-05-23 00:00:00,State of Sao Paulo,145.43,1962,164,16.98
+2026-05-23 00:00:00,State of Amapa,0,13,0,0
+2026-05-23 00:00:00,State of Rondonia,0.22,56,2,1.78
+2026-05-23 00:00:00,State of Roraima,0,8,0,0
+2026-05-23 00:00:00,State of Sergipe,0.45,47,2,0
+2026-05-23 00:00:00,State of Tocantins,0.85,34,3,1
+2026-05-23 00:00:00,State of Acre,0.41,14,2,0
+2026-05-23 00:00:00,Rocha Department,0.53,2,1,0
+2026-05-23 00:00:00,Maputo,0,1,0,0
+2026-05-24 00:00:00,State of Alagoas,0.02,62,0,0
+2026-05-24 00:00:00,State of Amazonas,0.56,78,3,0
+2026-05-24 00:00:00,State of Bahia,4.16,461,15,0.99
+2026-05-24 00:00:00,Ceara,1.3,172,5,1
+2026-05-24 00:00:00,Federal District,1.41,116,4,0
+2026-05-24 00:00:00,State of Espirito Santo,4.3,284,12,0
+2026-05-24 00:00:00,State of Goias,2.1,258,13,1
+2026-05-24 00:00:00,State of Maranhao,1.51,137,6,1
+2026-05-24 00:00:00,State of Minas Gerais,89.51,1386,89,8
+2026-05-24 00:00:00,State of Mato Grosso do Sul,14.05,212,13,0
+2026-05-24 00:00:00,State of Mato Grosso,7.23,254,7,0.5
+2026-05-24 00:00:00,State of Para,2.63,239,8,0
+2026-05-24 00:00:00,State of Paraiba,1.09,118,7,0
+2026-05-24 00:00:00,State of Pernambuco,19.25,354,17,0
+2026-05-24 00:00:00,State of Piaui,0.13,58,1,0
+2026-05-24 00:00:00,State of Parana,129.74,1166,112,9.5
+2026-05-24 00:00:00,State of Rio de Janeiro,4.36,464,14,0
+2026-05-24 00:00:00,State of Rio Grande do Norte,1.19,97,2,0
+2026-05-24 00:00:00,State of Rio Grande do Sul,7.12,495,23,0
+2026-05-24 00:00:00,State of Santa Catarina,5.04,561,23,0
+2026-05-24 00:00:00,State of Sao Paulo,147.9,2024,160,14
+2026-05-24 00:00:00,Catalonia,0,1,0,0
+2026-05-24 00:00:00,England,0,4,0,0
+2026-05-24 00:00:00,Guarda District,0,1,0,0
+2026-05-24 00:00:00,State of Amapa,0,17,0,0
+2026-05-24 00:00:00,State of Rondonia,2.5,73,6,0.22
+2026-05-24 00:00:00,State of Roraima,0,12,0,0
+2026-05-24 00:00:00,State of Sergipe,0.4,69,3,0
+2026-05-24 00:00:00,State of Tocantins,0.1,52,1,0
+2026-05-24 00:00:00,State of Acre,0,1,0,0
+2026-05-24 00:00:00,Wallonia,0,1,0,0
+2026-05-24 00:00:00,Comarca Metropolitana de Sevilla,0,1,0,0
+2026-05-25 00:00:00,State of Alagoas,0.09,32,0,0
+2026-05-25 00:00:00,State of Amazonas,0.44,23,1,0
+2026-05-25 00:00:00,State of Bahia,1.78,144,10,0
+2026-05-25 00:00:00,Ceara,0.35,75,2,0
+2026-05-25 00:00:00,Federal District,3.46,60,5,0
+2026-05-25 00:00:00,State of Espirito Santo,0.89,98,9,0
+2026-05-25 00:00:00,State of Goias,1.19,82,9,0
+2026-05-25 00:00:00,State of Maranhao,0.51,40,1,0
+2026-05-25 00:00:00,State of Minas Gerais,66.44,633,54,6
+2026-05-25 00:00:00,State of Mato Grosso do Sul,12.91,157,15,3
+2026-05-25 00:00:00,State of Mato Grosso,6.52,168,9,1.5
+2026-05-25 00:00:00,State of Para,0.45,65,5,0
+2026-05-25 00:00:00,State of Paraiba,2.36,45,3,0
+2026-05-25 00:00:00,State of Pernambuco,4.03,211,8,0
+2026-05-25 00:00:00,State of Piaui,1.71,15,1,0
+2026-05-25 00:00:00,State of Parana,100.61,774,76,4
+2026-05-25 00:00:00,State of Rio de Janeiro,2.91,216,10,0
+2026-05-25 00:00:00,State of Rio Grande do Norte,0.14,44,2,0
+2026-05-25 00:00:00,State of Rio Grande do Sul,1.31,223,13,0
+2026-05-25 00:00:00,State of Santa Catarina,5.69,233,16,0
+2026-05-25 00:00:00,State of Sao Paulo,104.14,965,96,9
+2026-05-25 00:00:00,Quebec,0,1,0,0
+2026-05-25 00:00:00,Shizuoka,1.75,1,1,0
+2026-05-25 00:00:00,State of Amapa,0.21,4,2,0
+2026-05-25 00:00:00,State of Rondonia,1.24,27,4,1
+2026-05-25 00:00:00,State of Roraima,0.1,6,1,0
+2026-05-25 00:00:00,State of Sergipe,1.25,19,3,0
+2026-05-25 00:00:00,State of Tocantins,0.24,15,3,0
+2026-05-25 00:00:00,State of Acre,0.07,6,0,0
+2026-05-26 00:00:00,Buenos Aires,0,2,0,0
+2026-05-26 00:00:00,State of Alagoas,0,15,0,0
+2026-05-26 00:00:00,State of Amazonas,0.48,17,4,0
+2026-05-26 00:00:00,State of Bahia,2.57,43,5,1
+2026-05-26 00:00:00,Ceara,0.22,17,1,0
+2026-05-26 00:00:00,Federal District,0,12,0,0
+2026-05-26 00:00:00,State of Espirito Santo,2.49,47,4,0
+2026-05-26 00:00:00,State of Goias,0.16,40,2,0
+2026-05-26 00:00:00,State of Maranhao,0.92,23,2,0
+2026-05-26 00:00:00,State of Minas Gerais,47.4,282,35,2
+2026-05-26 00:00:00,State of Mato Grosso do Sul,10.42,84,7,0
+2026-05-26 00:00:00,State of Mato Grosso,2.89,62,3,0
+2026-05-26 00:00:00,State of Para,0.44,24,2,0
+2026-05-26 00:00:00,State of Paraiba,0.36,19,2,0
+2026-05-26 00:00:00,State of Pernambuco,10.49,70,10,0
+2026-05-26 00:00:00,State of Piaui,0.01,3,0,0
+2026-05-26 00:00:00,State of Parana,70.72,420,54,2
+2026-05-26 00:00:00,State of Rio de Janeiro,0.73,84,10,0
+2026-05-26 00:00:00,State of Rio Grande do Norte,0,15,0,0
+2026-05-26 00:00:00,State of Rio Grande do Sul,1.01,91,8,1
+2026-05-26 00:00:00,State of Santa Catarina,1.77,89,6,0
+2026-05-26 00:00:00,State of Sao Paulo,83.37,574,74,6
+2026-05-26 00:00:00,State of Amapa,0,2,0,0
+2026-05-26 00:00:00,State of Rondonia,0,10,0,0
+2026-05-26 00:00:00,State of Roraima,0,3,0,0
+2026-05-26 00:00:00,State of Sergipe,0,2,0,0
+2026-05-26 00:00:00,State of Tocantins,0.64,3,1,0
+2026-05-26 00:00:00,State of Acre,0,6,0,0
+2026-05-27 00:00:00,State of Alagoas,0.83,12,2,0
+2026-05-27 00:00:00,State of Amazonas,0.44,15,1,0
+2026-05-27 00:00:00,State of Bahia,1.84,81,5,0
+2026-05-27 00:00:00,Ceara,0.06,27,2,0
+2026-05-27 00:00:00,Federal District,0.04,24,1,0
+2026-05-27 00:00:00,State of Espirito Santo,0.63,71,4,1
+2026-05-27 00:00:00,State of Goias,0.09,53,2,0
+2026-05-27 00:00:00,State of Maranhao,0,21,0,0
+2026-05-27 00:00:00,State of Minas Gerais,30.9,305,25,0
+2026-05-27 00:00:00,State of Mato Grosso do Sul,6.41,66,4,0
+2026-05-27 00:00:00,State of Mato Grosso,5.1,95,7,0
+2026-05-27 00:00:00,State of Para,0.65,34,4,1
+2026-05-27 00:00:00,State of Paraiba,1.55,36,2,0
+2026-05-27 00:00:00,State of Pernambuco,2.56,81,3,0
+2026-05-27 00:00:00,State of Piaui,0,9,0,0
+2026-05-27 00:00:00,State of Parana,91.79,338,43,5
+2026-05-27 00:00:00,State of Rio de Janeiro,0.47,90,5,0
+2026-05-27 00:00:00,State of Rio Grande do Norte,0.94,20,1,0
+2026-05-27 00:00:00,State of Rio Grande do Sul,0.7,130,7,0
+2026-05-27 00:00:00,State of Santa Catarina,1.21,108,10,0
+2026-05-27 00:00:00,State of Sao Paulo,46.41,578,62,3.98
+2026-05-27 00:00:00,State of Amapa,0,2,0,0
+2026-05-27 00:00:00,State of Rondonia,0,15,0,0
+2026-05-27 00:00:00,State of Roraima,0,5,0,0
+2026-05-27 00:00:00,State of Sergipe,0,7,0,0
+2026-05-27 00:00:00,State of Tocantins,0.7,15,2,0
+2026-05-27 00:00:00,State of Acre,0,2,0,0
+2026-05-28 00:00:00,Hong Kong,0,1,0,0
+2026-05-28 00:00:00,State of Alagoas,1.8,25,5,2
+2026-05-28 00:00:00,State of Amazonas,0.5,25,3,0
+2026-05-28 00:00:00,State of Bahia,0.91,103,7,0
+2026-05-28 00:00:00,Ceara,1.21,42,4,0
+2026-05-28 00:00:00,Federal District,0.62,29,2,1
+2026-05-28 00:00:00,State of Espirito Santo,0.04,65,1,0
+2026-05-28 00:00:00,State of Goias,0,32,0,0
+2026-05-28 00:00:00,State of Maranhao,0.18,32,2,0
+2026-05-28 00:00:00,State of Minas Gerais,28.75,310,31,1.99
+2026-05-28 00:00:00,State of Mato Grosso do Sul,0.35,76,4,1
+2026-05-28 00:00:00,State of Mato Grosso,9.55,75,7,1
+2026-05-28 00:00:00,State of Para,0.46,45,5,0
+2026-05-28 00:00:00,State of Paraiba,0,29,0,0
+2026-05-28 00:00:00,State of Pernambuco,7.38,122,12,1
+2026-05-28 00:00:00,State of Piaui,0,15,0,0
+2026-05-28 00:00:00,State of Parana,54.27,302,43,9
+2026-05-28 00:00:00,State of Rio de Janeiro,0.17,84,2,0
+2026-05-28 00:00:00,State of Rio Grande do Norte,0.18,26,1,0
+2026-05-28 00:00:00,State of Rio Grande do Sul,0.4,99,5,1
+2026-05-28 00:00:00,State of Santa Catarina,0.4,114,2,0
+2026-05-28 00:00:00,State of Sao Paulo,50.31,661,65,5
+2026-05-28 00:00:00,State of Amapa,0,6,0,0
+2026-05-28 00:00:00,State of Rondonia,0,9,0,0
+2026-05-28 00:00:00,State of Roraima,0,2,0,0
+2026-05-28 00:00:00,State of Sergipe,0.04,8,1,0
+2026-05-28 00:00:00,State of Tocantins,0.28,7,1,0
+2026-05-28 00:00:00,State of Acre,0.08,1,1,0
+2026-05-29 00:00:00,State of Alagoas,0.51,21,2,1
+2026-05-29 00:00:00,State of Amazonas,0,17,0,0
+2026-05-29 00:00:00,State of Bahia,0.46,73,4,0
+2026-05-29 00:00:00,Ceara,0,29,0,0
+2026-05-29 00:00:00,Federal District,0.6,36,5,1
+2026-05-29 00:00:00,State of Espirito Santo,1.21,87,10,0
+2026-05-29 00:00:00,State of Goias,0.44,57,2,0
+2026-05-29 00:00:00,State of Maranhao,0.23,18,2,0
+2026-05-29 00:00:00,State of Minas Gerais,16.67,298,22,0
+2026-05-29 00:00:00,State of Mato Grosso do Sul,2.41,74,4,1
+2026-05-29 00:00:00,State of Mato Grosso,5.83,58,8,0
+2026-05-29 00:00:00,State of Para,0,37,0,0
+2026-05-29 00:00:00,State of Paraiba,0,23,0,0
+2026-05-29 00:00:00,State of Pernambuco,8.09,76,11,0
+2026-05-29 00:00:00,State of Piaui,0,11,0,0
+2026-05-29 00:00:00,State of Parana,32.2,361,35,4
+2026-05-29 00:00:00,State of Rio de Janeiro,0.47,94,7,0
+2026-05-29 00:00:00,State of Rio Grande do Norte,0,11,0,0
+2026-05-29 00:00:00,State of Rio Grande do Sul,0.7,171,11,0
+2026-05-29 00:00:00,State of Santa Catarina,1.1,148,7,0
+2026-05-29 00:00:00,State of Sao Paulo,52.17,674,68,6
+2026-05-29 00:00:00,Aichi,0.86,1,1,0
+2026-05-29 00:00:00,State of Amapa,0,3,0,0
+2026-05-29 00:00:00,State of Rondonia,0,7,0,0
+2026-05-29 00:00:00,State of Roraima,0,2,0,0
+2026-05-29 00:00:00,State of Sergipe,0,7,0,0
+2026-05-29 00:00:00,State of Tocantins,0.21,18,2,0
+2026-05-29 00:00:00,State of Acre,0,3,0,0
+2026-05-30 00:00:00,State of Alagoas,0,17,0,0
+2026-05-30 00:00:00,State of Amazonas,0,12,0,0
+2026-05-30 00:00:00,State of Bahia,1.08,84,4,0
+2026-05-30 00:00:00,Ceara,0,34,0,0
+2026-05-30 00:00:00,Federal District,0.45,22,4,1
+2026-05-30 00:00:00,State of Espirito Santo,3.07,43,4,0
+2026-05-30 00:00:00,State of Goias,0.1,29,2,0
+2026-05-30 00:00:00,State of Maranhao,0,26,0,0
+2026-05-30 00:00:00,State of Minas Gerais,33.47,318,34,3
+2026-05-30 00:00:00,State of Mato Grosso do Sul,3.55,64,6,0
+2026-05-30 00:00:00,State of Mato Grosso,0.74,67,2,0
+2026-05-30 00:00:00,State of Para,1.12,34,5,0
+2026-05-30 00:00:00,State of Paraiba,0.27,32,1,0
+2026-05-30 00:00:00,State of Pernambuco,7.48,86,8,0
+2026-05-30 00:00:00,State of Piaui,0,7,0,0
+2026-05-30 00:00:00,State of Parana,28.76,403,30,3.33
+2026-05-30 00:00:00,State of Rio de Janeiro,0.06,51,2,0
+2026-05-30 00:00:00,State of Rio Grande do Norte,0,10,0,0
+2026-05-30 00:00:00,State of Rio Grande do Sul,0.94,81,5,0
+2026-05-30 00:00:00,State of Santa Catarina,1.28,82,2,0
+2026-05-30 00:00:00,State of Sao Paulo,39.34,547,49,4
+2026-05-30 00:00:00,State of Rondonia,0,15,0,0
+2026-05-30 00:00:00,State of Roraima,0,2,0,0
+2026-05-30 00:00:00,State of Sergipe,1.03,5,2,0
+2026-05-30 00:00:00,State of Tocantins,0,9,0,0
+2026-05-30 00:00:00,State of Acre,0,2,0,0
+2026-05-30 00:00:00,Alto Parana Department,0,1,0,0
+2026-05-31 00:00:00,State of Alagoas,0.23,20,2,0
+2026-05-31 00:00:00,State of Amazonas,0.04,6,1,0
+2026-05-31 00:00:00,State of Bahia,1.04,89,7,0
+2026-05-31 00:00:00,Ceara,0.01,28,0,0
+2026-05-31 00:00:00,Federal District,0.01,26,0,0
+2026-05-31 00:00:00,State of Espirito Santo,1.44,70,6,1
+2026-05-31 00:00:00,State of Goias,0.5,51,4,0
+2026-05-31 00:00:00,State of Maranhao,0,25,0,0
+2026-05-31 00:00:00,State of Minas Gerais,24.28,472,29,4
+2026-05-31 00:00:00,State of Mato Grosso do Sul,3.89,86,4,0
+2026-05-31 00:00:00,State of Mato Grosso,4.69,96,7,0
+2026-05-31 00:00:00,State of Para,2.43,33,3,0
+2026-05-31 00:00:00,State of Paraiba,0,11,0,0
+2026-05-31 00:00:00,State of Pernambuco,8.49,106,8,1
+2026-05-31 00:00:00,State of Piaui,0,1,0,0
+2026-05-31 00:00:00,State of Parana,65.55,647,57,3
+2026-05-31 00:00:00,State of Rio de Janeiro,1.63,123,13,0
+2026-05-31 00:00:00,State of Rio Grande do Norte,0,12,0,0
+2026-05-31 00:00:00,State of Rio Grande do Sul,0.28,152,4,0
+2026-05-31 00:00:00,State of Santa Catarina,1.4,128,5,0
+2026-05-31 00:00:00,State of Sao Paulo,54.38,861,74,9
+2026-05-31 00:00:00,North Rhine-Westphalia,0,1,0,0
+2026-05-31 00:00:00,State of Amapa,0,2,0,0
+2026-05-31 00:00:00,State of Rondonia,0.04,17,1,0
+2026-05-31 00:00:00,State of Roraima,0,5,0,0
+2026-05-31 00:00:00,State of Sergipe,0.45,8,2,0
+2026-05-31 00:00:00,State of Tocantins,0.12,13,1,0
+2026-05-31 00:00:00,State of Acre,0,4,0,0
+2026-06-01 00:00:00,State of Alagoas,2.23,84,6,0
+2026-06-01 00:00:00,State of Amazonas,0.19,64,2,0
+2026-06-01 00:00:00,State of Bahia,3.97,376,14,1
+2026-06-01 00:00:00,Ceara,1.03,174,5,0
+2026-06-01 00:00:00,Federal District,0.44,99,5,0
+2026-06-01 00:00:00,State of Espirito Santo,2.09,220,9,2
+2026-06-01 00:00:00,State of Goias,3.88,212,13,0
+2026-06-01 00:00:00,State of Maranhao,1.31,147,8,0
+2026-06-01 00:00:00,State of Minas Gerais,61,1046,62,2
+2026-06-01 00:00:00,State of Mato Grosso do Sul,8.13,192,7,2
+2026-06-01 00:00:00,State of Mato Grosso,15.08,202,16,0
+2026-06-01 00:00:00,State of Para,2.12,147,8,1
+2026-06-01 00:00:00,State of Paraiba,1.23,113,4,0
+2026-06-01 00:00:00,State of Pernambuco,12.74,326,17,1
+2026-06-01 00:00:00,State of Piaui,1.18,51,5,0
+2026-06-01 00:00:00,State of Parana,108.9,1101,82,5
+2026-06-01 00:00:00,State of Rio de Janeiro,3.02,404,11,0
+2026-06-01 00:00:00,State of Rio Grande do Norte,0.33,60,1,0
+2026-06-01 00:00:00,State of Rio Grande do Sul,1.47,451,12,0
+2026-06-01 00:00:00,State of Santa Catarina,4.17,460,11,1
+2026-06-01 00:00:00,State of Sao Paulo,111.57,1669,126,13.01
+2026-06-01 00:00:00,State of Amapa,0,6,0,0
+2026-06-01 00:00:00,State of Rondonia,0.83,62,3,0
+2026-06-01 00:00:00,State of Roraima,0.45,21,1,0
+2026-06-01 00:00:00,State of Sergipe,0.35,33,2,0
+2026-06-01 00:00:00,State of Tocantins,0,46,0,0
+2026-06-01 00:00:00,State of Acre,0.39,12,2,0
+2026-06-01 00:00:00,Escobar Partido,0,1,0,0
+2026-06-01 00:00:00,Undefined id geoTargetConstants/9247583,0,1,0,0
+2026-06-02 00:00:00,Buenos Aires,0,2,0,0
+2026-06-02 00:00:00,State of Alagoas,0.36,33,3,0.99
+2026-06-02 00:00:00,State of Amazonas,0,48,0,0
+2026-06-02 00:00:00,State of Bahia,1.49,227,7,2
+2026-06-02 00:00:00,Ceara,0.16,98,2,0
+2026-06-02 00:00:00,Federal District,0.36,90,4,0
+2026-06-02 00:00:00,State of Espirito Santo,4.1,178,7,0
+2026-06-02 00:00:00,State of Goias,1.06,138,5,0
+2026-06-02 00:00:00,State of Maranhao,0,55,0,0
+2026-06-02 00:00:00,State of Minas Gerais,47.18,847,46,3
+2026-06-02 00:00:00,State of Mato Grosso do Sul,11.25,198,13,2
+2026-06-02 00:00:00,State of Mato Grosso,7.33,204,10,0
+2026-06-02 00:00:00,State of Para,0.27,99,4,0
+2026-06-02 00:00:00,State of Paraiba,0,55,0,0
+2026-06-02 00:00:00,State of Pernambuco,16.48,222,14,3
+2026-06-02 00:00:00,State of Piaui,0,30,0,0
+2026-06-02 00:00:00,State of Parana,119.73,813,85,10.03
+2026-06-02 00:00:00,State of Rio de Janeiro,1.72,316,13,1
+2026-06-02 00:00:00,State of Rio Grande do Norte,0.08,44,2,0
+2026-06-02 00:00:00,State of Rio Grande do Sul,4.7,340,16,2
+2026-06-02 00:00:00,State of Santa Catarina,1.37,327,10,0
+2026-06-02 00:00:00,State of Sao Paulo,111.74,1464,116,17.99
+2026-06-02 00:00:00,State of Amapa,0,10,0,0
+2026-06-02 00:00:00,State of Rondonia,0.4,48,3,1
+2026-06-02 00:00:00,State of Roraima,0.25,14,1,0
+2026-06-02 00:00:00,State of Sergipe,0.05,38,1,0
+2026-06-02 00:00:00,State of Tocantins,0,26,0,0
+2026-06-02 00:00:00,State of Acre,0.07,10,1,0
+2026-06-02 00:00:00,Comuna 2,0,1,0,0
+2026-06-03 00:00:00,State of Alagoas,1.76,105,4,0
+2026-06-03 00:00:00,State of Amazonas,0.47,111,5,1
+2026-06-03 00:00:00,State of Bahia,2.46,609,12,1.99
+2026-06-03 00:00:00,Ceara,1.47,268,5,1
+2026-06-03 00:00:00,Federal District,1.45,192,7,0
+2026-06-03 00:00:00,State of Espirito Santo,1.14,335,9,1
+2026-06-03 00:00:00,State of Goias,1.2,350,9,2.5
+2026-06-03 00:00:00,State of Maranhao,0.92,194,5,0
+2026-06-03 00:00:00,State of Minas Gerais,66.53,1439,83,12.95
+2026-06-03 00:00:00,State of Mato Grosso do Sul,13.19,311,16,0
+2026-06-03 00:00:00,State of Mato Grosso,8.19,340,16,1
+2026-06-03 00:00:00,State of Para,2.14,288,10,2
+2026-06-03 00:00:00,State of Paraiba,0.91,124,5,0
+2026-06-03 00:00:00,State of Pernambuco,20.29,488,22,2
+2026-06-03 00:00:00,State of Piaui,1.26,82,5,1
+2026-06-03 00:00:00,State of Parana,105.49,1389,88,11.97
+2026-06-03 00:00:00,State of Rio de Janeiro,3.48,624,15,1
+2026-06-03 00:00:00,State of Rio Grande do Norte,0.5,131,2,0
+2026-06-03 00:00:00,State of Rio Grande do Sul,2.5,721,18,1
+2026-06-03 00:00:00,State of Santa Catarina,8.78,627,18,2
+2026-06-03 00:00:00,State of Sao Paulo,118.04,2170,117,21
+2026-06-03 00:00:00,Lisbon,0,1,0,0
+2026-06-03 00:00:00,Setubal,0.94,1,1,1
+2026-06-03 00:00:00,State of Amapa,0.15,21,1,0
+2026-06-03 00:00:00,State of Rondonia,0.53,121,4,0
+2026-06-03 00:00:00,State of Roraima,0.34,21,1,0
+2026-06-03 00:00:00,State of Sergipe,0.13,78,1,0
+2026-06-03 00:00:00,State of Tocantins,0.52,100,2,1
+2026-06-03 00:00:00,State of Acre,0.02,29,0,0
+2026-06-04 00:00:00,State of Alagoas,0.59,55,2,0
+2026-06-04 00:00:00,State of Amazonas,0.17,54,1,0
+2026-06-04 00:00:00,State of Bahia,3.08,316,12,2
+2026-06-04 00:00:00,Ceara,1.28,102,5,0
+2026-06-04 00:00:00,Federal District,1.92,84,6,1
+2026-06-04 00:00:00,State of Espirito Santo,4.49,241,14,0
+2026-06-04 00:00:00,State of Goias,1.65,195,10,1.5
+2026-06-04 00:00:00,State of Maranhao,1.04,78,1,0
+2026-06-04 00:00:00,State of Minas Gerais,68.77,884,73,5
+2026-06-04 00:00:00,State of Mato Grosso do Sul,7.3,203,8,1
+2026-06-04 00:00:00,State of Mato Grosso,20.9,277,18,1
+2026-06-04 00:00:00,State of Para,1.08,128,4,0
+2026-06-04 00:00:00,State of Paraiba,1.37,69,3,0
+2026-06-04 00:00:00,State of Pernambuco,14.63,235,13,1
+2026-06-04 00:00:00,State of Piaui,1.5,39,4,0
+2026-06-04 00:00:00,State of Parana,87.92,954,71,4.67
+2026-06-04 00:00:00,State of Rio de Janeiro,3.07,419,13,0
+2026-06-04 00:00:00,State of Rio Grande do Norte,1.13,51,4,1
+2026-06-04 00:00:00,State of Rio Grande do Sul,3.22,427,24,2
+2026-06-04 00:00:00,State of Santa Catarina,6.04,438,28,2
+2026-06-04 00:00:00,State of Sao Paulo,104.09,1350,115,16
+2026-06-04 00:00:00,Faro District,0,1,0,0
+2026-06-04 00:00:00,State of Amapa,0,5,0,0
+2026-06-04 00:00:00,State of Rondonia,0.84,66,5,1
+2026-06-04 00:00:00,State of Roraima,0,19,0,0
+2026-06-04 00:00:00,State of Sergipe,0.06,35,1,0
+2026-06-04 00:00:00,State of Tocantins,0.02,38,0,0
+2026-06-04 00:00:00,State of Acre,0,10,0,0
+2026-06-05 00:00:00,State of Alagoas,0.2,96,4,0
+2026-06-05 00:00:00,State of Amazonas,0.22,66,2,0
+2026-06-05 00:00:00,State of Bahia,2.44,314,12,3
+2026-06-05 00:00:00,Ceara,0.49,176,5,0
+2026-06-05 00:00:00,Federal District,1.01,99,7,1
+2026-06-05 00:00:00,State of Espirito Santo,0.92,186,5,0
+2026-06-05 00:00:00,State of Goias,2.01,207,10,0
+2026-06-05 00:00:00,State of Maranhao,0.79,109,2,0
+2026-06-05 00:00:00,State of Minas Gerais,66.9,784,54,2
+2026-06-05 00:00:00,State of Mato Grosso do Sul,11.19,197,16,2
+2026-06-05 00:00:00,State of Mato Grosso,19.17,240,19,3
+2026-06-05 00:00:00,State of Para,0.51,154,6,0
+2026-06-05 00:00:00,State of Paraiba,0.95,79,2,0
+2026-06-05 00:00:00,State of Pernambuco,9.89,275,14,0
+2026-06-05 00:00:00,State of Piaui,0.1,60,2,0
+2026-06-05 00:00:00,State of Parana,123.21,841,77,12
+2026-06-05 00:00:00,State of Rio de Janeiro,5.46,337,21,1
+2026-06-05 00:00:00,State of Rio Grande do Norte,0.21,60,3,0
+2026-06-05 00:00:00,State of Rio Grande do Sul,1.77,362,16,1
+2026-06-05 00:00:00,State of Santa Catarina,6.24,317,22,0
+2026-06-05 00:00:00,State of Sao Paulo,142.04,1299,137,13.67
+2026-06-05 00:00:00,Faro District,0.68,2,1,1
+2026-06-05 00:00:00,New Jersey,0,2,0,0
+2026-06-05 00:00:00,State of Amapa,0.14,15,1,0
+2026-06-05 00:00:00,State of Rondonia,0.07,49,1,0
+2026-06-05 00:00:00,State of Roraima,0,12,0,0
+2026-06-05 00:00:00,State of Sergipe,0.81,58,5,0
+2026-06-05 00:00:00,State of Tocantins,1.05,44,2,0
+2026-06-05 00:00:00,State of Acre,0,15,0,0
+2026-06-05 00:00:00,Undefined id geoTargetConstants/9231743,0.4,2,1,1
+2026-06-06 00:00:00,State of Alagoas,2.17,101,5,2
+2026-06-06 00:00:00,State of Amazonas,0.61,75,3,0
+2026-06-06 00:00:00,State of Bahia,3.56,365,12,0
+2026-06-06 00:00:00,Ceara,0.44,167,5,0
+2026-06-06 00:00:00,Federal District,0.87,102,4,0
+2026-06-06 00:00:00,State of Espirito Santo,1.52,216,4,0
+2026-06-06 00:00:00,State of Goias,0.78,248,7,1
+2026-06-06 00:00:00,State of Maranhao,1.04,131,3,1
+2026-06-06 00:00:00,State of Minas Gerais,56.61,835,65,3
+2026-06-06 00:00:00,State of Mato Grosso do Sul,13.69,180,15,2
+2026-06-06 00:00:00,State of Mato Grosso,19.22,233,14,3
+2026-06-06 00:00:00,State of Para,0.84,170,3,1
+2026-06-06 00:00:00,State of Paraiba,2.52,100,6,1
+2026-06-06 00:00:00,State of Pernambuco,12.13,300,11,0
+2026-06-06 00:00:00,State of Piaui,0.32,49,3,0
+2026-06-06 00:00:00,State of Parana,91.65,759,66,7
+2026-06-06 00:00:00,State of Rio de Janeiro,3.56,358,23,0
+2026-06-06 00:00:00,State of Rio Grande do Norte,0.69,112,1,0
+2026-06-06 00:00:00,State of Rio Grande do Sul,2.29,403,19,1
+2026-06-06 00:00:00,State of Santa Catarina,6.15,343,13,1
+2026-06-06 00:00:00,State of Sao Paulo,120.77,1364,130,12.33
+2026-06-06 00:00:00,State of Amapa,0.55,7,1,0
+2026-06-06 00:00:00,State of Rondonia,0.47,63,2,1
+2026-06-06 00:00:00,State of Roraima,0.01,19,0,0
+2026-06-06 00:00:00,State of Sergipe,0.5,61,3,0
+2026-06-06 00:00:00,State of Tocantins,0.11,44,1,0
+2026-06-06 00:00:00,State of Acre,0,13,0,0
+2026-06-06 00:00:00,Badajoz,0,1,0,0
+2026-06-06 00:00:00,Flanders,0,1,0,0
+2026-06-06 00:00:00,Canelones Department,0,1,0,0
+2026-06-07 00:00:00,State of Alagoas,0.81,133,5,0
+2026-06-07 00:00:00,State of Amazonas,1.14,92,4,0
+2026-06-07 00:00:00,State of Bahia,6.32,454,14,4
+2026-06-07 00:00:00,Ceara,2.08,283,8,2
+2026-06-07 00:00:00,Federal District,2.3,155,8,4
+2026-06-07 00:00:00,State of Espirito Santo,2.45,227,8,0
+2026-06-07 00:00:00,State of Goias,1.18,388,12,0
+2026-06-07 00:00:00,State of Maranhao,0.5,179,6,0
+2026-06-07 00:00:00,State of Minas Gerais,66.83,1118,73,3
+2026-06-07 00:00:00,State of Mato Grosso do Sul,7.08,210,7,0
+2026-06-07 00:00:00,State of Mato Grosso,9.82,244,17,1
+2026-06-07 00:00:00,State of Para,0.74,215,3,1
+2026-06-07 00:00:00,State of Paraiba,1.12,121,6,1
+2026-06-07 00:00:00,State of Pernambuco,22.93,338,22,2
+2026-06-07 00:00:00,State of Piaui,3.22,86,5,2
+2026-06-07 00:00:00,State of Parana,111.36,883,77,12
+2026-06-07 00:00:00,State of Rio de Janeiro,2.65,438,15,0
+2026-06-07 00:00:00,State of Rio Grande do Norte,0.63,104,4,0
+2026-06-07 00:00:00,State of Rio Grande do Sul,2.37,486,14,0
+2026-06-07 00:00:00,State of Santa Catarina,5.43,482,30,3
+2026-06-07 00:00:00,State of Sao Paulo,122.82,1624,127,15
+2026-06-07 00:00:00,England,0,1,0,0
+2026-06-07 00:00:00,State of Amapa,0.49,25,1,0
+2026-06-07 00:00:00,State of Rondonia,0.38,89,1,1
+2026-06-07 00:00:00,State of Roraima,0,19,0,0
+2026-06-07 00:00:00,State of Sergipe,0.05,95,1,0
+2026-06-07 00:00:00,State of Tocantins,0.14,83,1,0
+2026-06-07 00:00:00,State of Acre,0,16,0,0
+2026-06-07 00:00:00,Alto Parana Department,0,2,0,0
+2026-06-08 00:00:00,State of Alagoas,1.83,15,4,0
+2026-06-08 00:00:00,State of Amazonas,0.01,19,0,0
+2026-06-08 00:00:00,State of Bahia,0.67,71,6,0
+2026-06-08 00:00:00,Ceara,0.02,19,0,0
+2026-06-08 00:00:00,Federal District,0,28,0,0
+2026-06-08 00:00:00,State of Espirito Santo,1.45,70,5,0
+2026-06-08 00:00:00,State of Goias,0.33,54,2,0
+2026-06-08 00:00:00,State of Maranhao,0,14,0,0
+2026-06-08 00:00:00,State of Minas Gerais,71.08,358,48,5.67
+2026-06-08 00:00:00,State of Mato Grosso do Sul,5.13,109,7,1
+2026-06-08 00:00:00,State of Mato Grosso,13.41,105,8,1
+2026-06-08 00:00:00,State of Para,0.31,18,1,0
+2026-06-08 00:00:00,State of Paraiba,3.44,17,4,1
+2026-06-08 00:00:00,State of Pernambuco,9.14,116,10,0
+2026-06-08 00:00:00,State of Piaui,0.45,14,2,0
+2026-06-08 00:00:00,State of Parana,139.25,483,71,13
+2026-06-08 00:00:00,State of Rio de Janeiro,0.76,85,5,0
+2026-06-08 00:00:00,State of Rio Grande do Norte,0.27,12,2,0
+2026-06-08 00:00:00,State of Rio Grande do Sul,1.43,121,10,1
+2026-06-08 00:00:00,State of Santa Catarina,0.8,97,3,0
+2026-06-08 00:00:00,State of Sao Paulo,107.02,644,80,17.5
+2026-06-08 00:00:00,Lisbon,0,1,0,0
+2026-06-08 00:00:00,Massachusetts,0.32,1,1,0
+2026-06-08 00:00:00,State of Amapa,0,3,0,0
+2026-06-08 00:00:00,State of Rondonia,0.01,18,0,0
+2026-06-08 00:00:00,State of Roraima,0,2,0,0
+2026-06-08 00:00:00,State of Sergipe,0.29,10,2,0
+2026-06-08 00:00:00,State of Tocantins,0.51,14,1,1
+2026-06-08 00:00:00,State of Acre,0,4,0,0
+2026-06-09 00:00:00,State of Bahia,1.13,1,1,0
+2026-06-09 00:00:00,Ceara,4.48,5,2,0
+2026-06-09 00:00:00,State of Minas Gerais,54.39,180,29,3.33
+2026-06-09 00:00:00,State of Mato Grosso do Sul,13.2,71,9,0
+2026-06-09 00:00:00,State of Mato Grosso,17.1,62,8,3
+2026-06-09 00:00:00,State of Paraiba,1.89,4,1,0
+2026-06-09 00:00:00,State of Pernambuco,2.97,44,2,0
+2026-06-09 00:00:00,State of Parana,122.94,551,65,11
+2026-06-09 00:00:00,State of Rio de Janeiro,0,2,0,0
+2026-06-09 00:00:00,State of Santa Catarina,0.8,7,1,0
+2026-06-09 00:00:00,State of Sao Paulo,96.05,647,78,14
+2026-06-09 00:00:00,Alto Parana Department,1.81,3,1,0
+2026-06-10 00:00:00,Chaco Province,0.82,2,1,0
+2026-06-10 00:00:00,State of Alagoas,0,1,0,0
+2026-06-10 00:00:00,State of Bahia,0.99,2,1,0
+2026-06-10 00:00:00,State of Goias,0,3,0,0
+2026-06-10 00:00:00,State of Maranhao,0,2,0,0
+2026-06-10 00:00:00,State of Minas Gerais,35.91,216,28,4
+2026-06-10 00:00:00,State of Mato Grosso do Sul,16.47,67,11,0
+2026-06-10 00:00:00,State of Mato Grosso,10.38,64,5,1
+2026-06-10 00:00:00,State of Para,0,2,0,0
+2026-06-10 00:00:00,State of Paraiba,0,1,0,0
+2026-06-10 00:00:00,State of Pernambuco,19.17,65,12,2
+2026-06-10 00:00:00,State of Piaui,0.7,2,1,0
+2026-06-10 00:00:00,State of Parana,113.99,474,63,9
+2026-06-10 00:00:00,State of Rio de Janeiro,0,2,0,0
+2026-06-10 00:00:00,State of Rio Grande do Norte,0,2,0,0
+2026-06-10 00:00:00,State of Rio Grande do Sul,2.06,1,2,0
+2026-06-10 00:00:00,State of Santa Catarina,2.2,11,1,1
+2026-06-10 00:00:00,State of Sao Paulo,101.65,625,87,15.5
+2026-06-11 00:00:00,State of Bahia,0,2,0,0
+2026-06-11 00:00:00,Ceara,0,1,0,0
+2026-06-11 00:00:00,State of Goias,1.82,1,1,0
+2026-06-11 00:00:00,State of Minas Gerais,52.4,246,31,6
+2026-06-11 00:00:00,State of Mato Grosso do Sul,11.18,68,6,2
+2026-06-11 00:00:00,State of Mato Grosso,21.13,99,13,2
+2026-06-11 00:00:00,State of Paraiba,0,3,0,0
+2026-06-11 00:00:00,State of Pernambuco,15.04,73,8,2
+2026-06-11 00:00:00,State of Piaui,0,4,0,0
+2026-06-11 00:00:00,State of Parana,93.83,438,61,7
+2026-06-11 00:00:00,State of Rio de Janeiro,0,4,0,0
+2026-06-11 00:00:00,State of Santa Catarina,0,8,0,0
+2026-06-11 00:00:00,State of Sao Paulo,94.92,645,72,13
+2026-06-11 00:00:00,Undefined id geoTargetConstants/9260109,0,1,0,0
+2026-06-12 00:00:00,State of Bahia,0,2,0,0
+2026-06-12 00:00:00,Ceara,0,2,0,0
+2026-06-12 00:00:00,State of Espirito Santo,2.52,2,2,0
+2026-06-12 00:00:00,State of Maranhao,0,1,0,0
+2026-06-12 00:00:00,State of Minas Gerais,58.24,256,40,3
+2026-06-12 00:00:00,State of Mato Grosso do Sul,10.83,46,8,0
+2026-06-12 00:00:00,State of Mato Grosso,15.42,50,9,1
+2026-06-12 00:00:00,State of Paraiba,0.9,2,1,0
+2026-06-12 00:00:00,State of Pernambuco,12.82,56,7,1
+2026-06-12 00:00:00,State of Parana,103.32,439,70,10
+2026-06-12 00:00:00,State of Rio de Janeiro,0,1,0,0
+2026-06-12 00:00:00,State of Rio Grande do Norte,0,1,0,0
+2026-06-12 00:00:00,State of Santa Catarina,0,5,0,0
+2026-06-12 00:00:00,State of Sao Paulo,88.89,571,83,15
+2026-06-13 00:00:00,State of Alagoas,0,1,0,0
+2026-06-13 00:00:00,State of Bahia,1.04,4,1,0
+2026-06-13 00:00:00,State of Espirito Santo,0,2,0,0
+2026-06-13 00:00:00,State of Goias,0,3,0,0
+2026-06-13 00:00:00,State of Minas Gerais,41.68,213,27,5
+2026-06-13 00:00:00,State of Mato Grosso do Sul,6.26,38,5,0
+2026-06-13 00:00:00,State of Mato Grosso,3.69,52,2,0
+2026-06-13 00:00:00,State of Paraiba,0.49,1,1,0
+2026-06-13 00:00:00,State of Pernambuco,2.61,60,3,0
+2026-06-13 00:00:00,State of Piaui,1.69,2,1,0
+2026-06-13 00:00:00,State of Parana,71.84,396,61,12
+2026-06-13 00:00:00,State of Sao Paulo,92.98,615,92,14
+2026-06-13 00:00:00,England,0.9,1,1,0
+2026-06-14 00:00:00,State of Bahia,0,5,0,0
+2026-06-14 00:00:00,Ceara,0,1,0,0
+2026-06-14 00:00:00,State of Espirito Santo,0,3,0,0
+2026-06-14 00:00:00,State of Goias,0,3,0,0
+2026-06-14 00:00:00,State of Minas Gerais,50,233,37,6
+2026-06-14 00:00:00,State of Mato Grosso do Sul,12.04,67,9,0
+2026-06-14 00:00:00,State of Mato Grosso,13.59,55,10,3
+2026-06-14 00:00:00,State of Para,1.59,2,1,0
+2026-06-14 00:00:00,State of Pernambuco,19.38,76,15,3
+2026-06-14 00:00:00,State of Parana,58.93,460,64,11
+2026-06-14 00:00:00,State of Rio de Janeiro,0,3,0,0
+2026-06-14 00:00:00,State of Rio Grande do Norte,0,3,0,0
+2026-06-14 00:00:00,State of Santa Catarina,3.08,11,3,1
+2026-06-14 00:00:00,State of Sao Paulo,138.22,860,121,15
+2026-06-14 00:00:00,Alto Parana Department,0,1,0,0
+2026-06-15 00:00:00,State of Bahia,0.87,1,1,0
+2026-06-15 00:00:00,Ceara,2.1,5,1,0
+2026-06-15 00:00:00,Federal District,1.07,1,1,0
+2026-06-15 00:00:00,State of Espirito Santo,2.17,3,1,0
+2026-06-15 00:00:00,State of Goias,0,5,0,0
+2026-06-15 00:00:00,State of Minas Gerais,72.43,321,42,6
+2026-06-15 00:00:00,State of Mato Grosso do Sul,28.26,77,18,3
+2026-06-15 00:00:00,State of Mato Grosso,13.44,94,7,1
+2026-06-15 00:00:00,State of Para,1.59,2,1,0
+2026-06-15 00:00:00,State of Paraiba,1.09,5,1,0
+2026-06-15 00:00:00,State of Pernambuco,14.97,77,8,2
+2026-06-15 00:00:00,State of Piaui,1.15,3,1,0
+2026-06-15 00:00:00,State of Parana,174,681,85,9
+2026-06-15 00:00:00,State of Rio de Janeiro,0,3,0,0
+2026-06-15 00:00:00,State of Santa Catarina,0.73,7,1,0
+2026-06-15 00:00:00,State of Sao Paulo,118.05,641,83,20
+2026-06-15 00:00:00,Bogota,0,1,0,0
+2026-06-16 00:00:00,State of Alagoas,2.85,5,1,0
+2026-06-16 00:00:00,Ceara,0,2,0,0
+2026-06-16 00:00:00,State of Espirito Santo,0,1,0,0
+2026-06-16 00:00:00,State of Maranhao,0,1,0,0
+2026-06-16 00:00:00,State of Minas Gerais,52.96,226,30,3
+2026-06-16 00:00:00,State of Mato Grosso do Sul,10.38,41,5,1
+2026-06-16 00:00:00,State of Mato Grosso,2.47,46,2,0
+2026-06-16 00:00:00,State of Para,0,1,0,0
+2026-06-16 00:00:00,State of Paraiba,1.48,4,1,0
+2026-06-16 00:00:00,State of Pernambuco,7.49,64,6,2
+2026-06-16 00:00:00,State of Parana,147.49,571,84,14
+2026-06-16 00:00:00,State of Rio de Janeiro,0.75,4,1,0
+2026-06-16 00:00:00,State of Rio Grande do Norte,7.9,1,2,0
+2026-06-16 00:00:00,State of Santa Catarina,1.83,18,1,1
+2026-06-16 00:00:00,State of Sao Paulo,93.78,632,73,9
+2026-06-16 00:00:00,Central Department,0,1,0,0
+2026-06-16 00:00:00,Berkshire,0,1,0,0
+2026-06-17 00:00:00,State of Alagoas,1.4,21,1,0
+2026-06-17 00:00:00,Ceara,0,1,0,0
+2026-06-17 00:00:00,State of Espirito Santo,0,1,0,0
+2026-06-17 00:00:00,State of Minas Gerais,4.14,16,3,1
+2026-06-17 00:00:00,State of Mato Grosso,1.24,8,1,0
+2026-06-17 00:00:00,State of Paraiba,7.02,41,4,0
+2026-06-17 00:00:00,State of Pernambuco,8.69,70,6,1
+2026-06-17 00:00:00,State of Parana,112,453,64,6
+2026-06-17 00:00:00,State of Rio Grande do Sul,0,1,0,0
+2026-06-17 00:00:00,State of Santa Catarina,3.65,32,2,1
+2026-06-17 00:00:00,State of Sao Paulo,65.35,365,44,4
+2026-06-17 00:00:00,State of Roraima,0,1,0,0
+2026-06-18 00:00:00,State of Alagoas,18.36,40,8,2
+2026-06-18 00:00:00,State of Bahia,0,2,0,0
+2026-06-18 00:00:00,Federal District,0,1,0,0
+2026-06-18 00:00:00,State of Minas Gerais,6.7,22,5,0
+2026-06-18 00:00:00,State of Mato Grosso,0,11,0,0
+2026-06-18 00:00:00,State of Paraiba,7.54,36,4,0
+2026-06-18 00:00:00,State of Pernambuco,19.87,76,9,1
+2026-06-18 00:00:00,State of Parana,112.62,362,54,10
+2026-06-18 00:00:00,State of Rio de Janeiro,0,4,0,0
+2026-06-18 00:00:00,State of Rio Grande do Sul,0,2,0,0
+2026-06-18 00:00:00,State of Santa Catarina,18.06,79,9,0
+2026-06-18 00:00:00,State of Sao Paulo,118.28,617,65,14
+2026-06-18 00:00:00,State of Rondonia,0,1,0,0
+2026-06-18 00:00:00,State of Roraima,0,1,0,0
+2026-06-19 00:00:00,State of Alagoas,22.18,35,7,2
+2026-06-19 00:00:00,State of Bahia,1.32,7,1,0
+2026-06-19 00:00:00,State of Espirito Santo,0,3,0,0
+2026-06-19 00:00:00,State of Goias,0,2,0,0
+2026-06-19 00:00:00,State of Maranhao,0,1,0,0
+2026-06-19 00:00:00,State of Minas Gerais,6.61,25,5,1
+2026-06-19 00:00:00,State of Mato Grosso do Sul,0,3,0,0
+2026-06-19 00:00:00,State of Mato Grosso,5.51,5,3,0
+2026-06-19 00:00:00,State of Para,0,1,0,0
+2026-06-19 00:00:00,State of Paraiba,17.29,30,6,1
+2026-06-19 00:00:00,State of Pernambuco,59.14,107,21,1
+2026-06-19 00:00:00,State of Parana,88.06,337,49,6
+2026-06-19 00:00:00,State of Rio de Janeiro,4.53,12,2,0
+2026-06-19 00:00:00,State of Rio Grande do Norte,0,1,0,0
+2026-06-19 00:00:00,State of Rio Grande do Sul,0,3,0,0
+2026-06-19 00:00:00,State of Santa Catarina,18.31,87,9,0
+2026-06-19 00:00:00,State of Sao Paulo,130.32,492,69,13
+2026-06-19 00:00:00,State of Tocantins,1.08,2,1,0
+2026-06-20 00:00:00,State of Alagoas,5.64,30,3,2
+2026-06-20 00:00:00,State of Minas Gerais,16.57,21,6,1
+2026-06-20 00:00:00,State of Mato Grosso do Sul,1.77,1,1,1
+2026-06-20 00:00:00,State of Mato Grosso,12.75,21,6,0
+2026-06-20 00:00:00,State of Paraiba,14.05,41,4,3
+2026-06-20 00:00:00,State of Pernambuco,39.3,109,16,0
+2026-06-20 00:00:00,State of Parana,143.84,397,79,15
+2026-06-20 00:00:00,State of Rio de Janeiro,0,1,0,0
+2026-06-20 00:00:00,State of Rio Grande do Norte,0,5,0,0
+2026-06-20 00:00:00,State of Santa Catarina,41.05,162,18,0
+2026-06-20 00:00:00,State of Sao Paulo,134.58,609,85,8
+2026-06-20 00:00:00,Toledo,0,1,0,0
+2026-06-20 00:00:00,Fukui,0,2,0,0
+2026-06-20 00:00:00,Braga,1.91,1,1,0
+2026-06-21 00:00:00,State of Alagoas,27.12,19,6,1
+2026-06-21 00:00:00,State of Bahia,0,2,0,0
+2026-06-21 00:00:00,Ceara,0,2,0,0
+2026-06-21 00:00:00,State of Minas Gerais,4.29,18,3,0
+2026-06-21 00:00:00,State of Mato Grosso do Sul,0,1,0,0
+2026-06-21 00:00:00,State of Mato Grosso,0,3,0,0
+2026-06-21 00:00:00,State of Paraiba,19.52,39,5,0
+2026-06-21 00:00:00,State of Pernambuco,80.31,92,21,3
+2026-06-21 00:00:00,State of Parana,117.09,331,64,9.7
+2026-06-21 00:00:00,State of Rio de Janeiro,0,1,0,0
+2026-06-21 00:00:00,State of Rio Grande do Sul,0,1,0,0
+2026-06-21 00:00:00,State of Santa Catarina,33.71,111,12,1
+2026-06-21 00:00:00,State of Sao Paulo,124.5,467,76,3
+2026-06-21 00:00:00,Lisbon,0,1,0,0
+2026-06-21 00:00:00,Viseu District,0,1,0,0
+2026-06-22 00:00:00,State of Alagoas,16.93,35,6,1
+2026-06-22 00:00:00,State of Bahia,0.74,2,1,1
+2026-06-22 00:00:00,Federal District,0,1,0,0
+2026-06-22 00:00:00,State of Espirito Santo,0,1,0,0
+2026-06-22 00:00:00,State of Goias,0,1,0,0
+2026-06-22 00:00:00,State of Minas Gerais,4,19,2,0
+2026-06-22 00:00:00,State of Mato Grosso,4.32,4,1,0
+2026-06-22 00:00:00,State of Paraiba,37.11,36,8,2
+2026-06-22 00:00:00,State of Pernambuco,29.08,85,11,3
+2026-06-22 00:00:00,State of Parana,131.94,490,64,10.3
+2026-06-22 00:00:00,State of Rio de Janeiro,0,2,0,0
+2026-06-22 00:00:00,State of Santa Catarina,33.13,89,7,2
+2026-06-22 00:00:00,State of Sao Paulo,118.13,546,72,13
+2026-06-22 00:00:00,British Columbia,0,1,0,0
+2026-06-23 00:00:00,State of Alagoas,24.53,34,7,3
+2026-06-23 00:00:00,State of Bahia,1.31,1,1,0
+2026-06-23 00:00:00,Federal District,0,1,0,0
+2026-06-23 00:00:00,State of Goias,0,1,0,0
+2026-06-23 00:00:00,State of Minas Gerais,3.1,15,3,0
+2026-06-23 00:00:00,State of Mato Grosso do Sul,0,1,0,0
+2026-06-23 00:00:00,State of Mato Grosso,4.14,15,1,0
+2026-06-23 00:00:00,State of Paraiba,14.27,38,5,1
+2026-06-23 00:00:00,State of Pernambuco,15.12,76,4,0
+2026-06-23 00:00:00,State of Parana,128.29,460,57,12
+2026-06-23 00:00:00,State of Rio de Janeiro,0,2,0,0
+2026-06-23 00:00:00,State of Rio Grande do Sul,0,3,0,0
+2026-06-23 00:00:00,State of Santa Catarina,27.53,60,11,0
+2026-06-23 00:00:00,State of Sao Paulo,107.24,531,71,14
+2026-06-23 00:00:00,Canterbury Region,0,1,0,0
+2026-06-24 00:00:00,State of Alagoas,39.03,43,10,0
+2026-06-24 00:00:00,State of Bahia,1.22,2,1,1
+2026-06-24 00:00:00,State of Minas Gerais,4.83,18,3,1
+2026-06-24 00:00:00,State of Mato Grosso,2.42,7,1,0
+2026-06-24 00:00:00,State of Paraiba,9.22,39,4,1
+2026-06-24 00:00:00,State of Pernambuco,17.71,42,7,3
+2026-06-24 00:00:00,State of Parana,122.66,367,51,2
+2026-06-24 00:00:00,State of Rio de Janeiro,6,2,3,1
+2026-06-24 00:00:00,State of Rio Grande do Norte,0,1,0,0
+2026-06-24 00:00:00,State of Santa Catarina,16.28,96,6,0
+2026-06-24 00:00:00,State of Sao Paulo,94.89,472,57,8
+2026-06-25 00:00:00,Vorarlberg,0,1,0,0
+2026-06-25 00:00:00,State of Alagoas,12.36,22,5,1
+2026-06-25 00:00:00,State of Minas Gerais,1.31,14,1,0
+2026-06-25 00:00:00,State of Mato Grosso,0,9,0,0
+2026-06-25 00:00:00,State of Para,0,1,0,0
+2026-06-25 00:00:00,State of Paraiba,8.53,44,4,1
+2026-06-25 00:00:00,State of Pernambuco,48.53,109,18,2
+2026-06-25 00:00:00,State of Parana,153.61,382,51,12
+2026-06-25 00:00:00,State of Rio de Janeiro,0,2,0,0
+2026-06-25 00:00:00,State of Rio Grande do Norte,0,1,0,0
+2026-06-25 00:00:00,State of Rio Grande do Sul,3.34,7,1,0
+2026-06-25 00:00:00,State of Santa Catarina,21.91,82,6,1
+2026-06-25 00:00:00,State of Sao Paulo,101.99,519,79,8
+2026-06-26 00:00:00,State of Alagoas,11.22,35,5,1
+2026-06-26 00:00:00,State of Bahia,0,1,0,0
+2026-06-26 00:00:00,State of Goias,0,1,0,0
+2026-06-26 00:00:00,State of Minas Gerais,4.49,18,3,0
+2026-06-26 00:00:00,State of Mato Grosso,2.47,9,1,0
+2026-06-26 00:00:00,State of Para,1.31,2,1,0
+2026-06-26 00:00:00,State of Paraiba,19.5,43,6,1
+2026-06-26 00:00:00,State of Pernambuco,29.31,79,10,2
+2026-06-26 00:00:00,State of Parana,84.12,268,38,9
+2026-06-26 00:00:00,State of Rio Grande do Sul,0.9,2,1,0
+2026-06-26 00:00:00,State of Santa Catarina,8.9,44,4,1
+2026-06-26 00:00:00,State of Sao Paulo,129.55,464,68,8
+2026-06-26 00:00:00,Braga,0,1,0,0
+2026-06-27 00:00:00,State of Alagoas,20.22,27,8,1
+2026-06-27 00:00:00,State of Espirito Santo,0,1,0,0
+2026-06-27 00:00:00,State of Goias,0,1,0,0
+2026-06-27 00:00:00,State of Minas Gerais,0,11,0,0
+2026-06-27 00:00:00,State of Mato Grosso do Sul,0,1,0,0
+2026-06-27 00:00:00,State of Mato Grosso,3.31,11,2,0
+2026-06-27 00:00:00,State of Paraiba,14.16,55,8,1
+2026-06-27 00:00:00,State of Pernambuco,8.96,92,6,1
+2026-06-27 00:00:00,State of Parana,79.33,313,47,7
+2026-06-27 00:00:00,State of Rio de Janeiro,0,1,0,0
+2026-06-27 00:00:00,State of Rio Grande do Norte,0,1,0,0
+2026-06-27 00:00:00,State of Rio Grande do Sul,0,4,0,0
+2026-06-27 00:00:00,State of Santa Catarina,23.77,111,14,0
+2026-06-27 00:00:00,State of Sao Paulo,106.21,503,77,6
+2026-06-28 00:00:00,State of Alagoas,2.88,14,2,0
+2026-06-28 00:00:00,State of Bahia,0,1,0,0
+2026-06-28 00:00:00,Federal District,0.6,1,1,0
+2026-06-28 00:00:00,State of Espirito Santo,0,2,0,0
+2026-06-28 00:00:00,State of Minas Gerais,1.31,31,2,0
+2026-06-28 00:00:00,State of Mato Grosso do Sul,0,1,0,0
+2026-06-28 00:00:00,State of Mato Grosso,2.83,9,2,0
+2026-06-28 00:00:00,State of Paraiba,27.14,59,14,0
+2026-06-28 00:00:00,State of Pernambuco,15.83,92,9,0
+2026-06-28 00:00:00,State of Parana,107.83,367,70,11.5
+2026-06-28 00:00:00,State of Rio de Janeiro,2.72,8,2,0
+2026-06-28 00:00:00,State of Rio Grande do Norte,0,2,0,0
+2026-06-28 00:00:00,State of Rio Grande do Sul,0,8,0,0
+2026-06-28 00:00:00,State of Santa Catarina,19.15,83,12,1
+2026-06-28 00:00:00,State of Sao Paulo,121.78,768,99,9
+2026-06-28 00:00:00,Bavaria,0,2,0,0
+2026-06-28 00:00:00,Kanagawa,0,2,0,0
+2026-06-28 00:00:00,Shizuoka,1,3,1,1
+2026-06-28 00:00:00,Leiria District,0,2,0,0
+2026-06-28 00:00:00,Alto Parana Department,0,2,0,0
+2026-06-29 00:00:00,State of Alagoas,4.02,9,1,0
+2026-06-29 00:00:00,State of Minas Gerais,0.02,3,1,0
+2026-06-29 00:00:00,State of Mato Grosso,2.88,4,2,0
+2026-06-29 00:00:00,State of Paraiba,0,7,0,0
+2026-06-29 00:00:00,State of Pernambuco,9.06,45,3,1
+2026-06-29 00:00:00,State of Parana,19.04,110,9,2.5
+2026-06-29 00:00:00,State of Rio Grande do Sul,0,1,0,0
+2026-06-29 00:00:00,State of Santa Catarina,11.72,51,5,0
+2026-06-29 00:00:00,State of Sao Paulo,15.92,82,10,1
