@@ -16,18 +16,3 @@ O que foi desconsiderado na análise:
 Pedidos duplicados
 Pedidos com quantidades expressas em decimais
 
-Data	Transação	Cod Produto	Produto	QTD	Vl. Unitliquido	Vl Liquido
-2016-09-12	14655183	195267	john deere 7200f	2	100.63	201.26
-2016-09-12	14655183	190458	valtra pj200	2	201.43	402.86
-2016-09-12	14656401	195185	valtra pj200	2	167.83	335.66
-2016-09-12	14656401	180055	valtra pj200	2	5.02	10.05
-2016-09-12	14656401	152175	valtra pj200	2	41.83	83.66
-
-Data	Transação	Cod Produto	Produto	QTD	Vl. Unitliquido	Vl Liquido
-2016-09-09	14642758	151967	John Deere 9500	1,3	218,25	283,72
-2016-09-10	14646013	36074	Valtra BF	4,2	67,03	281,53
-2016-09-10	14646013	36079	Valtra BF	4,4	67,03	294,94
-2016-09-10	14646013	141100	Valtra BF	4,4	67,03	294,94
-2016-09-10	14646013	191988	Valtra BF	4,4	67,03	294,94
-2016-09-10	14647140	141105	Valtra BF	4,6	67,03	308,35
-
